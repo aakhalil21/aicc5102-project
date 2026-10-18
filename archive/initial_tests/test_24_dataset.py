@@ -35,7 +35,7 @@ def bfs(initial):
     return None, expanded
 
 
-with (ROOT / "data" / "24.csv").open(
+with (ROOT / "data" / "game24" / "24.csv").open(
     encoding="utf-8-sig", newline=""
 ) as file:
     puzzles = list(csv.DictReader(file))
