@@ -1,0 +1,4 @@
+import math
+
+def is_goal(state):
+    return len(state) == 1 and math.isclose(state[0], 24)
