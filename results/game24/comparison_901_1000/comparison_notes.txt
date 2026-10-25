@@ -1,0 +1,20 @@
+Game24 comparison: dataset IDs 901–1000
+
+- Five fresh ToS implementations are reported separately; no best-run selection.
+- ToS generation costs are one-time costs per implementation. They are
+  reported in full, separately from search on the selected 100 puzzles.
+- ToS search uses no API calls. Search time measures BFS only and excludes
+  expression reconstruction and validation.
+- ToT is an adapted implementation. Initial and recovered results are
+  reported separately. Recovery usage adds only additional requests/tokens,
+  avoiding double-counting inherited cached responses.
+- API timings are recorded request durations, not complete elapsed runtime.
+  ToT request_seconds may omit failed API-call durations.
+- Token totals exclude unknown usage for API failures without usage records.
+- CoT uses one sample per puzzle. Its original automatic score was 95/100.
+  Offline formatting review accepted puzzle 942's LaTeX-wrapped answer.
+  Puzzle 987's incorrect unsolvability claim counts as an incorrect answer.
+- Final expressions are evaluated; intermediate reasoning is not validated.
+- Unresolved outcomes remain in the 100-puzzle denominator.
+- These are results for the chosen model, implementations, and dataset subset;
+  they do not establish that one method is universally better.
