@@ -1,0 +1,600 @@
+{
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n12 13 15\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "e483d1661351fcfdcfc700f0d51b60c161f203c316c48258fd28edec17b0df61",
+      "569df71893230b4038fc96099bb82d0427b93ff8dc7478724339c2df1fefcb32",
+      "611adf3c270fd8d8dcd9cfbaf89eea81a36b2ec69f33597b5107919406524193"
+    ],
+    "score": 60
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n2 12 13\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "69f5be28ecdcd7db32e66e1ddf6918662916d41d266d0b78d6137b88a73d4e48",
+      "efa9ab30fb43d2f1f5d2627ffeb74914fb0be7ed5af278801f5a814f6f41994e",
+      "44c257982186d1a99df09086b809aa48e630f21356a076d913074a882c76cc11"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n12 13 50\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "likely",
+      "likely",
+      "impossible"
+    ],
+    "response_keys": [
+      "87c62371fd8cf5f8bd2bea248ea6d199d5d056bff72306590a844fc45b37281e",
+      "e3fd73102a04d729da8ad5ba9dac88dfa25dc677f9b80847d5c08fe45907409e",
+      "a8846041897798c4228af4cc81ad29fcd21fef936eb79369d1e2d58ec8d6c28a"
+    ],
+    "score": 2.001
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 12 13\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "likely",
+      "impossible",
+      "likely"
+    ],
+    "response_keys": [
+      "7cf6123cbd79164d39d7029d9ed6fda6a892a2a85c7c6a2ebcc27bc7a02c5dba",
+      "f0a131458b83fdabf98b4a1acb2e30da26f5f95076351a9d67a59f9e3408ec3e",
+      "5966afd502b42f54fba4baa2975f1be6f080fc778e2c1e38166c45a8dc924c60"
+    ],
+    "score": 2.001
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n10 13 17\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "b6817110c96920f71c7b7f0516d9bd6cffff69691ca81086eaa0ac7cca9cfec1",
+      "705c7e792740bb87f15a3d46ce0cc41d9c1fd8d06674e5cdf6267222cf664298",
+      "245485923905ff882f3acb0b44c388bb70d10a7fd9517f215f22e50d48c7c7e6"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n10 13 60\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "likely",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "7eb241673db2c29852f70cb7d1e10f35da231e80836daedaac1ce23fa9d16be1",
+      "af188a5528780d2394e5478295c5bd3669611772a9355442a37b9ff61c406d36",
+      "67adf4144e6d2b76bd52a1193b4c3f7ac10313cc8d022d375afd2e6afee7e64d"
+    ],
+    "score": 1.0019999999999998
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n7 10 13\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "likely",
+      "likely",
+      "likely"
+    ],
+    "response_keys": [
+      "a76329609a7ccf370da55c931ea78588313efa7d3f4b86b257c899eb5db143ab",
+      "780b2964408c04745cd6a9e8185c7b3ad6853fec185f5ecd668723273c534e4c",
+      "4588899939b5c776694b0231747dcf46286059cbc5a869b9a68eb51bde9a8b71"
+    ],
+    "score": 3
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n10 12 18\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "88ebcc39019f3e54c6b696bdbb595fb8d61e1680290673d85aab595e1111cc5a",
+      "49741360133fa1226c3dd5ec52d7db10d5bfe3214d6ed7f0d3411a130b2b61b7",
+      "6a1db18d988ca4bd2fb6b3340ca57be2ccb77618cfe4eb33cb4adad0c590e1b4"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n10 12 65\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "f7a67a94d1c50d6575ff1e1149bb036c18bad71c5719544a7eaafca290c49708",
+      "c816a123bd5c07b7dac60f769beb47afae73a3cf6101777b55629532c85668ae",
+      "d1d2116b237600cd622a545e1958210f7203d18fd6a4dde4998587e2b7a9628d"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n8 10 12\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "711dc3e16cc5a2f163eadb454c03bfb8f2207b490b4040e32742a8068c942446",
+      "ce44e20fa2058bfc1667bdfed027b19a801a0e511da04437ffcfed46d5c54195",
+      "34ad12025577563d07dd20ac3499e266c381bf4b0e01de70f2511677d9dc8d2a"
+    ],
+    "score": 60
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 13 22\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "likely",
+      "likely",
+      "impossible"
+    ],
+    "response_keys": [
+      "cb0b137eff7f1f80ad77e0027fa630436484a29bed4cb70ff746b6095b5646dc",
+      "9acba2a43900ff281ab7419b554b9bb7f686cc6a6fa1e0dc2b3af5ba14a8948b",
+      "77267f560d57082d4f9835d3f12007c2e0cf28d74650679c4e20aeb85b6d58cf"
+    ],
+    "score": 2.001
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 13 120\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "f3cabf4930318ae96a0cdbffdb6d08c4b46cca87b7c48c60ae4fa44e1b20f0ca",
+      "f024601ccf34ffa54c17ffe30ddd31ba0da1b7d34c051f57928d8bbd67e4d8d7",
+      "f401469559c6a96624aeddddd1eb16b24ebc942ab8d1294c23a79eb6f4668a62"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n2 5 13\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "likely",
+      "likely"
+    ],
+    "response_keys": [
+      "f3e51bcf4b53c2271825dc7f81e208e60750e8970dbe04722fe78e9f9f38b86f",
+      "db2b1039d90ef4fa0b8c24a570ba3ccecedf229d24b0d88a459739e6d8636468",
+      "71df1558984bf904f6dd68ed05bc31b97cf0ca457539aa47f467acf27e8e987e"
+    ],
+    "score": 2.001
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 12 23\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "870d2a8d74acdf142676b6560832740c670eb327ddfc1c2325ee8431df5dbab0",
+      "1641551af2146fc68530bd7bfcb5e3f56606242da22f6180348030e8b9bf0fe4",
+      "dc15386b0f978512aabbf6643caa264fc96bc91023bf9aff977c1b67f6a777ae"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 12 130\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "3065212d1af0bdc0a8c604f0b36a3ede59710f1ca7481a8005a3e351765dac8a",
+      "8c8a974926dc5380767b1d74cffeb65b6f5cef999c25e884d6cdcc0fea73ef42",
+      "090dccdc688b881a43b02fda46ee96b911843ee2e238a885efeeebb61a61863e"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n3 5 12\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "32fa8715d6b231d289415c75b2ead6c04d575ac34c18bc3faac4403df74b296e",
+      "64822cd382072e12c7f4eaabe7e56e3b35d803f0de6b997e99a33c29b558e03b",
+      "8eb5bbe69452bf2d95c1c69167d3c9dd9f21d02aa3e64e713220f227c1aa3730"
+    ],
+    "score": 60
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 10 25\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "likely"
+    ],
+    "response_keys": [
+      "8e52a81a20350385fedecbf43965cfb8053935b00288c8860f4520083df9b1af",
+      "20872d2be0147279b42019ddaae44310659225a92baae86a93eab252c257f0f8",
+      "60e280c1bbca4bb088517bd13bb491df00e7761baef9b56a1fa871c3adad6f12"
+    ],
+    "score": 1.002
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 10 156\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "f0d76ab8cd8517e24b1f8f8f6256c2dd91008fe2a8771dfdc1f072f80be3ef94",
+      "45dd7cab8b43953490a6ed6b9f8da7336e84f922abfdd9f9bb82c280ecf9171d",
+      "3bfc3b4d2fde245e3bcdbfb564571a0f54eebbbb96771d834ab0e0f07f86345b"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n1 5 10\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "likely",
+      "likely",
+      "likely"
+    ],
+    "response_keys": [
+      "c20e7c3088dca1229697d4b69a9c56f6b91b9bd232ff05fc08c28c5fb76fa77f",
+      "8d22d7f6cae9d7a75d25ee847dfe61193ad74679f217cdb852ce1ef6a7141c71",
+      "048c9189a71c69347752034931933bbad2fe88764ef65d2369eea1b0d807f46c"
+    ],
+    "score": 3
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n1 15\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "likely",
+      "impossible"
+    ],
+    "response_keys": [
+      "a4c0dd95923aeb68f3aa9332e36a847e26f93695529b5b2ce0f80e4b947262c6",
+      "a49ed80543ba9eca069214e84cac8473655f53da200877e5cabb7e8d8485a288",
+      "d5524fe6b863f9fb1e561b7cbd68f826f526d8c40156bce7a88b0585a0893832"
+    ],
+    "score": 1.0019999999999998
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n3 13\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "6b4768a04ce2d07853d2d46f1b1a1689856bcf85ada813f89ace1e103876e094",
+      "93f4e25f04a325fa84cd28f1ad76fc89a8f51ba343e6b9d40e627cd6f89283b3",
+      "f779c351d0b343a00aed19922197202fda7af8d2c2336db24cc2cf6451ac5663"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n2 12\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "d6e8193be2d3aad9a2b18ec7579991e1cd8adcb3645cd31bb5f54bb99dc432db",
+      "77fa022abbbb6791efcd2eb2d3d47a5fdc99aff32d6604fe545e30dbf8251c7d",
+      "90d3302d21bd875c25a201caef74c18c0c365b7d9cfd6640d33ab3220ea8aad8"
+    ],
+    "score": 60
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n13 17\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "46f11af9709bf8c40a84e8be3667295d637123f00354a18c4f4f022507a74900",
+      "e57f0de36e24df89531efc72174330e7e9524da3f355e3f4c72476a9c85cdd26",
+      "9b31ea4a632599d38a16d7a476ee584a9755c55881a8e4565da1e62c4b54e5e2"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n10 20\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "dc773e2d99128eb02052123ea212050d709cfd68ad0f813ea8226bb854f47f3b",
+      "738d284176c3c708e76dd01002e2a9456e5a2a962e67bd24f9d75468e5c0bae2",
+      "b377268d4c0306f548c5c5289888a371957df5a9a27e778768ea63eff308226d"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n6 10\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "fa3124a54ec3df5f1909a2da665c080ff1f46fbb66038ababbb53159ef5c290d",
+      "f1453f62ff9d42b45068293b2e11027198215dcbd8db21abd65ac1e290e92ce6",
+      "7a9fc027704b9b0fc0243c33ef48200b7ecf2662b27e396392ffbb08ed1c15a8"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n7 23\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "be15fd9e2721a18bb5dbb0d1c3ee30a3661b46afa5f5807ef26e96eacc941142",
+      "f332e72d0e6d5c6a8dbdf11678a12ba0bfa10fcc0f7fdc564159040b4fbef00e",
+      "30c2cf6e374139027112286ee608ade11daebd87f42fe75dd281b6fc113b81f2"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n3 7\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "74c11d220cc564f89293bba658830b17626d02c5b41050dc1bdf8b3c4b9fc097",
+      "362f7822a725556c1945e7469a680364ddf5d6d7d41ff72b10dc6cf5add8eea9",
+      "b0a638e29ee83044b2cc753f4d7cdbaaa38c4a5f79afb9c6515007fddc71c52d"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n4 10\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "likely",
+      "impossible"
+    ],
+    "response_keys": [
+      "6eb843272af5bea304f3e4e31637532a0af403cf0c101d6cb96f7abc0e32be85",
+      "ee25fe0c4b9ff74c2b6b1ca5eeac4f96e932f27376269b90424c09a710007380",
+      "091290820d1fb00f1b935beceb9de08cf1f0b826d878811fc493d03013ef22ef"
+    ],
+    "score": 1.0019999999999998
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 10\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "likely",
+      "likely"
+    ],
+    "response_keys": [
+      "974ff47a4b56e1e168091d3dfb1e84cebbb1156ba6d10dabc105b718d1baa12f",
+      "7d80a82a115118bd96a45e49b7ed03d533131f8f97abb1bf7f835afca4b88230",
+      "540134177e484f1f9cdd842a333a911786605704aa65e66c6d14efb11925b318"
+    ],
+    "score": 2.001
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 11\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "likely",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "b0a98fe17961b885f5b90e9d76155f533cbc902b08e613371bbbe4d6127213a9",
+      "be149834b5c0bb5e7ed5faac9666aade880b2dabe35be32fb730d2b5e2af2386",
+      "8068a70f4d69d684ce579203c7807022aad8abd9c4752a65877bb14db1fa01f6"
+    ],
+    "score": 1.0019999999999998
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5 9\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "likely"
+    ],
+    "response_keys": [
+      "027dea272541411a514c4f8f46984e483939cb025a44a7ce59747e917b8b1c87",
+      "d6204659809889442c7d6736037d0dae477a548ef997f403345c2ed6a7b861c0",
+      "0270a66929a6acd08150daf58b61d3b47a804b6f27aab7815b2743efbe860b1f"
+    ],
+    "score": 1.002
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n1 5\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "d28228851cdcc6e3e61bccfad9cd81be296bc8648a25da9c279ceb83f28c1b79",
+      "f90ab1d2d25537bf1a599413069f9942f31ba8575a39f07074d1956e99f3e2c9",
+      "e73ccb3ef9e863aa8166b865fb4739745c0c743115c69c5c05469bd3ee0cb621"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n1 50\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "ea2e7841e7e5b64487c74341b3d3214da0a54e4f150170cdf9d572471a61c133",
+      "acc10ebdebbaf92d3a7839457c1160f39922050372d06196aa4ebc6b89f2c71d",
+      "70d0ca09456248e69a8b5cc6455e702e73da87be2feb009f55328db12d7b4c77"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n1 2\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "e74406316f1734073ef236e240cfd836e4fb1fd653e8e0864d04a7de74880bb5",
+      "48a04d94743c2c0192b294cc0479d33e7aa72712f7be4460a6f6cd675c7c78c9",
+      "05c90b73ca9f981f8a7350ff114c8462c5163c755323af74d4cf44810c1f1a17"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n14\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "795363afd39a234090b8112ec226e4b087210d3aaa1fecc33bcc23c9417d1407",
+      "4f517d88bb496976c50b8923bc078ba62aab4bc1912eb78ad09001d528ad7ee9",
+      "7fa5f9b350707be6050dac0cfe58f576502a9f57ec258ecbf4c0a10b20e1c364"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n10\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "a39f68b41ef70cb55cd78b2c35a2deeced7575da3bff9384b8652734456d208c",
+      "33e13ef8dd02b9ce0f756bfcb95b271e4dae1fd6ea06e1065830f8c5deff0dca",
+      "12868eef4554b861837f5f5b1e90d0d6c051e76f8f2b037b39e58de37e314157"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n24\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "fdc08b2a380bde4489a1379be42a2ed90dd46f2e961919067f25855b928d5a1e",
+      "ab5275771f9a293b5af8236a0590385c844082b15ed94b477a0c21f4d5718af0",
+      "56e23820730a24abd3e9a181daffa29a80ad4a2af5af37d19d55540a490d7eba"
+    ],
+    "score": 60
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n6\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "11859e07fc29b78247397150b3f3016c10443ec81f1eef199be8d98e6abc989e",
+      "e057d8b39daee9164e83cff1a96bd2fa8909cd812ad403952369311f1f9528cb",
+      "648383338ce6b9bc1c03a1cc7cad45052be4659f0d0b19873028999ceb1715c1"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n15\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "72555a32b9d6061794f7d95f814290fceb6932fb9f8d5e5d3dfca93a39b77830",
+      "31714d448e8b5c71fc542c135c78e3fd7f798f12ad6454b5d80de5418d0fabf2",
+      "a50660e88d877a5ea8eaff09566aa81938500e7dfc00df546dc9ea8e1054f4f6"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n5\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "e6e6c7cd785b3570c5c1200450dbab7695e43a30f6c199721ee1bdf9a19cd024",
+      "1f78702db29c2f8c0d0449190dbcb687be854f7e02176f8c2cb3f5c6b1bdd0e8",
+      "3e46cb6429eaa2613b4aa78683fdbaefa195a815bb566fe7e7ed8ac1f34f6bfb"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n50\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "2c86c06b77c6bd8c9139a70da75b913e7c6ec1800fe3aca0ad5048704fd42afa",
+      "73cb5ac5a133c22348a47e789bd560e11e595e4bbc5c7c19e4ed0237010ac1b9",
+      "a339fa0825c704cd907f28c09f98353dd66d8b22554a4b55dbc9344deeb2098a"
+    ],
+    "score": 0.003
+  },
+  "Evaluate if given numbers can reach 24 (sure/likely/impossible)\n10 14\n10 + 14 = 24\nsure\n11 12\n11 + 12 = 23\n12 - 11 = 1\n11 * 12 = 132\n11 / 12 = 0.91\nimpossible\n4 4 10\n4 + 4 + 10 = 8 + 10 = 18\n4 * 10 - 4 = 40 - 4 = 36\n(10 - 4) * 4 = 6 * 4 = 24\nsure\n4 9 11\n9 + 11 + 4 = 20 + 4 = 24\nsure\n5 7 8\n5 + 7 + 8 = 12 + 8 = 20\n(8 - 5) * 7 = 3 * 7 = 21\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n5 6 6\n5 + 6 + 6 = 17\n(6 - 5) * 6 = 1 * 6 = 6\nI cannot obtain 24 now, but numbers are within a reasonable range\nlikely\n10 10 11\n10 + 10 + 11 = 31\n(11 - 10) * 10 = 10\n10 10 10 are all too big\nimpossible\n1 3 3\n1 * 3 * 3 = 9\n(1 + 3) * 3 = 12\n1 3 3 are all too small\nimpossible\n2\n\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure, likely or impossible. No explanation or example corrections.": {
+    "labels": [
+      "impossible",
+      "impossible",
+      "impossible"
+    ],
+    "response_keys": [
+      "3d8ee7ef4673a1702ec9d97d8eef778799fbc6e111f1c3f134bfa4c1b62d0a0f",
+      "85f42c9aba603dff7f46b7e5c461e74afa7c9362e0790fe9b8f30beeb99fdaa7",
+      "7b25eb7146cb1b6a9b92a8d7ecac8067049f83beabdd0805b3b62a89b60027ed"
+    ],
+    "score": 0.003
+  },
+  "Use numbers and basic arithmetic operations (+ - * /) to obtain 24. Given an input and an answer, give a judgement (sure/impossible) if the answer is correct, i.e. it uses each input exactly once and no other numbers, and reach 24.\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) = 24\nJudge: \nsure\nInput: 2 9 10 12\nAnswer: 2 * 12 * (10 - 9) = 24\nJudge: \nsure\nInput: 4 9 10 13\nAnswer: (13 - 9) * (10 - 4) = 24\nJudge: \nsure\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) + 1 = 25\nJudge: \nimpossible\nInput: 2 9 10 12\nAnswer: 2 * (12 - 10) = 24\nJudge: \nimpossible\nInput: 4 9 10 13\nAnswer: (13 - 4) * (10 - 9) = 24\nJudge: \nimpossible\nInput: 5 10 12 13\nAnswer: ((5 + 10) - 13) * 12 = 24.\nJudge:\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "6b98c86837406fc4e0fc62b349dd592f7a910dfec9d28c1d9a36e14973f9a00b",
+      "3c5a8bc0b9c1a6856e4de94ddead6dac456f833cf9b7184bd1f8ae86dc44ce71",
+      "0d5fdeb588eda65c8082eb509ee9a5d10c812ce451120f927c0ff7d6c0627cf7"
+    ],
+    "score": 60
+  },
+  "Use numbers and basic arithmetic operations (+ - * /) to obtain 24. Given an input and an answer, give a judgement (sure/impossible) if the answer is correct, i.e. it uses each input exactly once and no other numbers, and reach 24.\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) = 24\nJudge: \nsure\nInput: 2 9 10 12\nAnswer: 2 * 12 * (10 - 9) = 24\nJudge: \nsure\nInput: 4 9 10 13\nAnswer: (13 - 9) * (10 - 4) = 24\nJudge: \nsure\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) + 1 = 25\nJudge: \nimpossible\nInput: 2 9 10 12\nAnswer: 2 * (12 - 10) = 24\nJudge: \nimpossible\nInput: 4 9 10 13\nAnswer: (13 - 4) * (10 - 9) = 24\nJudge: \nimpossible\nInput: 5 10 12 13\nAnswer: 12 * (10 - (13 - 5)) = 24.\nJudge:\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "7a34aafe4c869c8c89e62b88cd8ebdb2bc09ec558e1f8a14008365e4d05aaa79",
+      "93252a1c2ae7da27a537908919dd50bfd73d43c16b1fdf32ab327c33e3f5549b",
+      "6350424ed6c5b2347f3aa1d2953d659e3a37fb408ee6897185a53be451d5f1bb"
+    ],
+    "score": 60
+  },
+  "Use numbers and basic arithmetic operations (+ - * /) to obtain 24. Given an input and an answer, give a judgement (sure/impossible) if the answer is correct, i.e. it uses each input exactly once and no other numbers, and reach 24.\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) = 24\nJudge: \nsure\nInput: 2 9 10 12\nAnswer: 2 * 12 * (10 - 9) = 24\nJudge: \nsure\nInput: 4 9 10 13\nAnswer: (13 - 9) * (10 - 4) = 24\nJudge: \nsure\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) + 1 = 25\nJudge: \nimpossible\nInput: 2 9 10 12\nAnswer: 2 * (12 - 10) = 24\nJudge: \nimpossible\nInput: 4 9 10 13\nAnswer: (13 - 4) * (10 - 9) = 24\nJudge: \nimpossible\nInput: 5 10 12 13\nAnswer: 12 * (5 - (13 - 10)) = 24\nJudge:\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "43d6c814151866f1523653e21efcf8af59e4238ed5a597b8ac33e653a0a0a916",
+      "9eb3e1e75b9ac021c32eb2d69e80ef635723371cf21880de395117a8d0a80108",
+      "c324de89b27b7e318d8b03e1ac730fbee8488e12901d27d4b25b61c2b7d12716"
+    ],
+    "score": 60
+  },
+  "Use numbers and basic arithmetic operations (+ - * /) to obtain 24. Given an input and an answer, give a judgement (sure/impossible) if the answer is correct, i.e. it uses each input exactly once and no other numbers, and reach 24.\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) = 24\nJudge: \nsure\nInput: 2 9 10 12\nAnswer: 2 * 12 * (10 - 9) = 24\nJudge: \nsure\nInput: 4 9 10 13\nAnswer: (13 - 9) * (10 - 4) = 24\nJudge: \nsure\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) + 1 = 25\nJudge: \nimpossible\nInput: 2 9 10 12\nAnswer: 2 * (12 - 10) = 24\nJudge: \nimpossible\nInput: 4 9 10 13\nAnswer: (13 - 4) * (10 - 9) = 24\nJudge: \nimpossible\nInput: 5 10 12 13\nAnswer: 12 * (10 + 5 - 13) = 24.\nJudge:\nEvaluate ONLY the last input/answer above. Return exactly one lowercase label: sure or impossible. No explanation or example corrections.": {
+    "labels": [
+      "sure",
+      "sure",
+      "sure"
+    ],
+    "response_keys": [
+      "53677ee8f51c32169023ed97457fa2b52b6c4927de6b775878bbc1487227b1be",
+      "ba02796186ee5c1b60595aba9b5c8d9d2018109da2f301a0b5ee029923e359d3",
+      "4ed11ba38ed157491efdb55bb2a27a55824f0331a9344b8b1f35baee350ff662"
+    ],
+    "score": 60
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "puzzle_id": 932,
+  "outcome": "COMPLETED",
+  "error": null,
+  "settings": {
+    "settings": {
+      "version": "game24-tot-adapter-v2",
+      "beam_width": 5,
+      "evaluation_samples": 3,
+      "rounds": 4,
+      "max_completion_tokens": 16384,
+      "max_requests": 300
+    },
+    "problem": {
+      "id": 932,
+      "numbers": [
+        2,
+        5,
+        10,
+        10
+      ]
+    },
+    "prompts_sha256": "efae36e90ea2cc10b742f05866dd5382a2f5f3f5d6d392268c9969a1e321f068"
+  },
+  "final_answers": [
+    {
+      "rank": 1,
+      "expression": "(10 + 2) * (10 / 5)",
+      "trajectory": "2 + 10 = 12 (left: 5 10 10)\n10 / 5 = 2 (left: 2 10)\n2 * 10 = 20 (left: 20)\nAnswer: (10 + 2) * (10 / 5) = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 2,
+      "expression": "(10 + 2) * (10 / 5)",
+      "trajectory": "2 + 10 = 12 (left: 5 10 10)\n10 + 10 = 20 (left: 5 20)\n5 + 20 = 25 (left: 25)\nAnswer: (10 + 2) * (10 / 5) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 3,
+      "expression": "(10 + 2) * (10 / 5)",
+      "trajectory": "2 + 10 = 12 (left: 5 10 10)\n10 + 10 = 20 (left: 5 20)\n5 * 20 = 100 (left: 100)\nAnswer: (10 + 2) * (10 / 5) = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 4,
+      "expression": "(10 + 2) * (10 / 5)",
+      "trajectory": "2 + 10 = 12 (left: 5 10 10)\n10 + 10 = 20 (left: 5 20)\n20 - 5 = 15 (left: 15)\nAnswer: (10 + 2) * (10 / 5) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 5,
+      "expression": "(10 + 2) * (10 / 5)",
+      "trajectory": "2 + 10 = 12 (left: 5 10 10)\n10 + 10 = 20 (left: 5 20)\n20 / 5 = 4 (left: 4)\nAnswer: (10 + 2) * (10 / 5) = 24.\n",
+      "valid": true
+    }
+  ],
+  "top1_valid": true,
+  "any_retained_answer_valid": true,
+  "validation_scope": "Final expressions only; no arithmetic filtering during search",
+  "saved_responses": 84,
+  "attempted_requests": 84,
+  "missing_usage": 0,
+  "input_tokens": 31699,
+  "output_tokens": 23954,
+  "total_tokens": 55653,
+  "request_seconds": 222.58064459997695,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ]
+}

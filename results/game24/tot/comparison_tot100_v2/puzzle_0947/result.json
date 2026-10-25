@@ -1,0 +1,70 @@
+{
+  "puzzle_id": 947,
+  "outcome": "COMPLETED",
+  "error": null,
+  "settings": {
+    "settings": {
+      "version": "game24-tot-adapter-v2",
+      "beam_width": 5,
+      "evaluation_samples": 3,
+      "rounds": 4,
+      "max_completion_tokens": 16384,
+      "max_requests": 300
+    },
+    "problem": {
+      "id": 947,
+      "numbers": [
+        1,
+        4,
+        4,
+        11
+      ]
+    },
+    "prompts_sha256": "efae36e90ea2cc10b742f05866dd5382a2f5f3f5d6d392268c9969a1e321f068"
+  },
+  "final_answers": [
+    {
+      "rank": 1,
+      "expression": "(11 - (1 + 4)) * 4",
+      "trajectory": "1 + 4 = 5 (left: 4 5 11)\n11 - 5 = 6 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: (11 - (1 + 4)) * 4 = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 2,
+      "expression": "4 * ((11 - 4) - 1)",
+      "trajectory": "11 - 4 = 7 (left: 1 4 7)\n7 - 1 = 6 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: 4 * ((11 - 4) - 1) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 3,
+      "expression": "4 * ((11 - 1) - 4)",
+      "trajectory": "11 - 1 = 10 (left: 4 4 10)\n10 - 4 = 6 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: 4 * ((11 - 1) - 4) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 4,
+      "expression": "4 * (11 - 4 - 1)",
+      "trajectory": "1 + 4 = 5 (left: 4 5 11)\n11 - 5 = 6 (left: 4 6)\n4 + 6 = 10 (left: 10)\nAnswer: 4 * (11 - 4 - 1) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 5,
+      "expression": "4 * (11 - 4 - 1)",
+      "trajectory": "1 + 4 = 5 (left: 4 5 11)\n11 - 5 = 6 (left: 4 6)\n6 - 4 = 2 (left: 2)\nAnswer: 4 * (11 - 4 - 1) = 24.\n",
+      "valid": true
+    }
+  ],
+  "top1_valid": true,
+  "any_retained_answer_valid": true,
+  "validation_scope": "Final expressions only; no arithmetic filtering during search",
+  "saved_responses": 107,
+  "attempted_requests": 107,
+  "missing_usage": 0,
+  "input_tokens": 40369,
+  "output_tokens": 21730,
+  "total_tokens": 62099,
+  "request_seconds": 235.85343419996207,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "puzzle_id": 901,
+  "outcome": "COMPLETED",
+  "error": null,
+  "settings": {
+    "settings": {
+      "version": "game24-tot-adapter-v2",
+      "beam_width": 5,
+      "evaluation_samples": 3,
+      "rounds": 4,
+      "max_completion_tokens": 16384,
+      "max_requests": 300
+    },
+    "problem": {
+      "id": 901,
+      "numbers": [
+        4,
+        5,
+        6,
+        10
+      ]
+    },
+    "prompts_sha256": "efae36e90ea2cc10b742f05866dd5382a2f5f3f5d6d392268c9969a1e321f068"
+  },
+  "final_answers": [
+    {
+      "rank": 1,
+      "expression": "(4 * 5) + (10 - 6)",
+      "trajectory": "4 * 5 = 20 (left: 6 10 20)\n10 - 6 = 4 (left: 4 20)\n4 + 20 = 24 (left: 24)\nAnswer: (4 * 5) + (10 - 6) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 2,
+      "expression": "10 + (4 * 5 - 6)",
+      "trajectory": "4 * 5 = 20 (left: 6 10 20)\n20 - 6 = 14 (left: 10 14)\n10 + 14 = 24 (left: 24)\nAnswer: 10 + (4 * 5 - 6) = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 3,
+      "expression": "(4 * 5 + 10) - 6",
+      "trajectory": "4 * 5 = 20 (left: 6 10 20)\n20 + 10 = 30 (left: 6 30)\n30 - 6 = 24 (left: 24)\nAnswer: (4 * 5 + 10) - 6 = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 4,
+      "expression": "4 + (10 - 6) * 5",
+      "trajectory": "10 - 6 = 4 (left: 4 4 5)\n4 * 5 = 20 (left: 4 20)\n4 + 20 = 24 (left: 24)\nAnswer: 4 + (10 - 6) * 5 = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 5,
+      "expression": "4 * 5 - (6 - 10)",
+      "trajectory": "4 * 5 = 20 (left: 6 10 20)\n10 - 6 = 4 (left: 4 20)\n20 - 4 = 16 (left: 16)\nAnswer: 4 * 5 - (6 - 10) = 24.\n",
+      "valid": true
+    }
+  ],
+  "top1_valid": true,
+  "any_retained_answer_valid": true,
+  "validation_scope": "Final expressions only; no arithmetic filtering during search",
+  "saved_responses": 159,
+  "attempted_requests": 159,
+  "missing_usage": 0,
+  "input_tokens": 59998,
+  "output_tokens": 52496,
+  "total_tokens": 112494,
+  "request_seconds": 531.5225874000171,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ]
+}

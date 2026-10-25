@@ -1,0 +1,25 @@
+{
+  "puzzle_id": 1,
+  "outcome": "BUDGET_EXHAUSTED",
+  "error_message": null,
+  "settings": {
+    "beam_width": 5,
+    "evaluation_samples": 3,
+    "search_rounds": 4,
+    "max_saved_api_responses": 60,
+    "new_request_max_completion_tokens": 16384,
+    "generation_parameters": "Resumed development pilot: earlier saved responses used a 4096-token allowance; the reviewed retry and new requests use 16384. Other generation parameters remain at API defaults.",
+    "formatting_adaptation": "Remove blank lines and exact 'Possible next steps:' headings.",
+    "arithmetic_filtering": false,
+    "evaluation_sampling": "Three separate requests per uncached value prompt.",
+    "usage_accounting": "Includes original truncated response and successful retry."
+  },
+  "successful_api_requests": 60,
+  "usage_missing_records": 0,
+  "total_tokens": 68183,
+  "total_request_seconds": 373.6154072000645,
+  "final_answers": [],
+  "top1_valid": null,
+  "any_retained_answer_valid": null,
+  "validation_scope": "Final expressions only; trajectories not validated."
+}

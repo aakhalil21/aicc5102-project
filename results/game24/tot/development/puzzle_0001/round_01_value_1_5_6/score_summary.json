@@ -1,0 +1,25 @@
+{
+  "candidate_line": "1 + 4 = 5 (left: 1 5 6)",
+  "current_numbers": "1 5 6",
+  "evaluations": [
+    {
+      "sample": 1,
+      "label": "sure",
+      "score": 20,
+      "finish_reason": "stop"
+    },
+    {
+      "sample": 2,
+      "label": "- **1, 5, 6 \u2014 Sure:** \\((5-1)\\times6=24\\)",
+      "score": 0,
+      "finish_reason": "stop"
+    },
+    {
+      "sample": 3,
+      "label": "sure",
+      "score": 20,
+      "finish_reason": "stop"
+    }
+  ],
+  "total_score": 40
+}

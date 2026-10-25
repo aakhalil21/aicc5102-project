@@ -1,0 +1,70 @@
+{
+  "puzzle_id": 980,
+  "outcome": "COMPLETED",
+  "error": null,
+  "settings": {
+    "settings": {
+      "version": "game24-tot-adapter-v2",
+      "beam_width": 5,
+      "evaluation_samples": 3,
+      "rounds": 4,
+      "max_completion_tokens": 16384,
+      "max_requests": 300
+    },
+    "problem": {
+      "id": 980,
+      "numbers": [
+        2,
+        3,
+        10,
+        12
+      ]
+    },
+    "prompts_sha256": "efae36e90ea2cc10b742f05866dd5382a2f5f3f5d6d392268c9969a1e321f068"
+  },
+  "final_answers": [
+    {
+      "rank": 1,
+      "expression": "12 * (10 / (2 + 3))",
+      "trajectory": "2 + 3 = 5 (left: 5 10 12)\n10 / 5 = 2 (left: 2 12)\n2 * 12 = 24 (left: 24)\nAnswer: 12 * (10 / (2 + 3)) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 2,
+      "expression": "(10 * 12) / (2 + 3)",
+      "trajectory": "2 + 3 = 5 (left: 5 10 12)\n10 * 12 = 120 (left: 5 120)\n120 / 5 = 24 (left: 24)\nAnswer: (10 * 12) / (2 + 3) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 3,
+      "expression": "3 * (2 + 10) - 12",
+      "trajectory": "2 + 10 = 12 (left: 3 12 12)\n3 * 12 = 36 (left: 12 36)\n36 - 12 = 24 (left: 24)\nAnswer: 3 * (2 + 10) - 12 = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 4,
+      "expression": "(2 * 10) + (12 / 3)",
+      "trajectory": "2 * 10 = 20 (left: 3 12 20)\n12 / 3 = 4 (left: 4 20)\n4 + 20 = 24 (left: 24)\nAnswer: (2 * 10) + (12 / 3) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 5,
+      "expression": "3 * (2 * 10 - 12)",
+      "trajectory": "2 * 10 = 20 (left: 3 12 20)\n20 - 12 = 8 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: 3 * (2 * 10 - 12) = 24\n",
+      "valid": true
+    }
+  ],
+  "top1_valid": true,
+  "any_retained_answer_valid": true,
+  "validation_scope": "Final expressions only; no arithmetic filtering during search",
+  "saved_responses": 226,
+  "attempted_requests": 226,
+  "missing_usage": 0,
+  "input_tokens": 86007,
+  "output_tokens": 61508,
+  "total_tokens": 147515,
+  "request_seconds": 645.9774940000207,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ]
+}

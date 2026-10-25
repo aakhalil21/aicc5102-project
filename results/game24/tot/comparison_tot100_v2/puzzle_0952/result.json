@@ -1,0 +1,70 @@
+{
+  "puzzle_id": 952,
+  "outcome": "COMPLETED",
+  "error": null,
+  "settings": {
+    "settings": {
+      "version": "game24-tot-adapter-v2",
+      "beam_width": 5,
+      "evaluation_samples": 3,
+      "rounds": 4,
+      "max_completion_tokens": 16384,
+      "max_requests": 300
+    },
+    "problem": {
+      "id": 952,
+      "numbers": [
+        1,
+        3,
+        6,
+        11
+      ]
+    },
+    "prompts_sha256": "efae36e90ea2cc10b742f05866dd5382a2f5f3f5d6d392268c9969a1e321f068"
+  },
+  "final_answers": [
+    {
+      "rank": 1,
+      "expression": "(1 + 11) * (6 / 3)",
+      "trajectory": "1 + 11 = 12 (left: 3 6 12)\n6 / 3 = 2 (left: 2 12)\n2 * 12 = 24 (left: 24)\nAnswer: (1 + 11) * (6 / 3) = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 2,
+      "expression": "6 * ((1 + 11) / 3)",
+      "trajectory": "1 + 11 = 12 (left: 3 6 12)\n12 / 3 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: 6 * ((1 + 11) / 3) = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 3,
+      "expression": "(6 / 3) * (1 + 11)",
+      "trajectory": "6 / 3 = 2 (left: 1 2 11)\n1 + 11 = 12 (left: 2 12)\n2 * 12 = 24 (left: 24)\nAnswer: (6 / 3) * (1 + 11) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 4,
+      "expression": "(11 + 1) * (6 / 3)",
+      "trajectory": "1 + 11 = 12 (left: 3 6 12)\n6 / 3 = 2 (left: 2 12)\n2 + 12 = 14 (left: 14)\nAnswer: (11 + 1) * (6 / 3) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 5,
+      "expression": "(11 + 1) * (6 / 3)",
+      "trajectory": "1 + 11 = 12 (left: 3 6 12)\n6 / 3 = 2 (left: 2 12)\n12 / 2 = 6 (left: 6)\nAnswer: (11 + 1) * (6 / 3) = 24\n",
+      "valid": true
+    }
+  ],
+  "top1_valid": true,
+  "any_retained_answer_valid": true,
+  "validation_scope": "Final expressions only; no arithmetic filtering during search",
+  "saved_responses": 80,
+  "attempted_requests": 80,
+  "missing_usage": 0,
+  "input_tokens": 29984,
+  "output_tokens": 18215,
+  "total_tokens": 48199,
+  "request_seconds": 185.35325830004876,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ]
+}

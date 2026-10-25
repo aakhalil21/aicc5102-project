@@ -1,0 +1,22 @@
+{
+  "puzzle_id": 1,
+  "outcome": "STOPPED_FOR_REVIEW",
+  "error_message": "Response ended with 'length'; inspect it before continuing.",
+  "settings": {
+    "beam_width": 5,
+    "evaluation_samples": 3,
+    "search_rounds": 4,
+    "max_successful_requests": 60,
+    "generation_parameters": "API defaults except max_completion_tokens=4096",
+    "formatting_adaptation": "Remove blank lines and exact 'Possible next steps:' headings.",
+    "arithmetic_filtering": false,
+    "evaluation_sampling": "Three separate requests per uncached value prompt."
+  },
+  "successful_api_requests": 30,
+  "total_tokens": 38014,
+  "total_request_seconds": 210.7428647000197,
+  "final_answers": [],
+  "top1_valid": null,
+  "any_retained_answer_valid": null,
+  "validation_scope": "Final expressions only; trajectories not validated."
+}

@@ -1,0 +1,10 @@
+{
+  "beam_width": 5,
+  "evaluation_samples": 3,
+  "search_rounds": 4,
+  "max_successful_requests": 60,
+  "generation_parameters": "API defaults except max_completion_tokens=4096",
+  "formatting_adaptation": "Remove blank lines and exact 'Possible next steps:' headings.",
+  "arithmetic_filtering": false,
+  "evaluation_sampling": "Three separate requests per uncached value prompt."
+}

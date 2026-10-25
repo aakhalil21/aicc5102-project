@@ -1,0 +1,89 @@
+[
+  {
+    "round": 1,
+    "parents": [
+      ""
+    ],
+    "candidates": [
+      "5 + 8 = 13 (left: 8 8 13)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "fe48a69026e6091c7d73e5986adf1433b184e31579396145c74e51cc8af4c6d9",
+        "lines": []
+      }
+    ],
+    "scores": [
+      2.001,
+      20.002000000000002
+    ],
+    "selected": [
+      "8 - 5 = 3 (left: 3 8 8)\n",
+      "5 + 8 = 13 (left: 8 8 13)\n"
+    ]
+  },
+  {
+    "round": 2,
+    "parents": [
+      "8 - 5 = 3 (left: 3 8 8)\n",
+      "5 + 8 = 13 (left: 8 8 13)\n"
+    ],
+    "candidates": [
+      "8 - 5 = 3 (left: 3 8 8)\n3 + 8 = 11 (left: 8 11)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n3 * 8 = 24 (left: 8 24)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n8 - 3 = 5 (left: 5 8)\n",
+      "5 + 8 = 13 (left: 8 8 13)\n8 + 13 = 21 (left: 8 21)\n",
+      "5 + 8 = 13 (left: 8 8 13)\n13 - 8 = 5 (left: 5 8)\n",
+      "5 + 8 = 13 (left: 8 8 13)\n8 * 13 = 104 (left: 8 104)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "f8a568a7dd13b50f38527a316175e036858240d79cc8a1406e555649f400515c",
+        "lines": []
+      },
+      {
+        "response_key": "82a586e977e9e2645d7fae9fe4c35b7581607c9c53233eb502b6c2861ed0fa03",
+        "lines": []
+      }
+    ],
+    "scores": [
+      0.003,
+      0.003,
+      0.003,
+      1.002,
+      0.003,
+      0.003
+    ],
+    "selected": [
+      "5 + 8 = 13 (left: 8 8 13)\n8 + 13 = 21 (left: 8 21)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n3 + 8 = 11 (left: 8 11)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n3 * 8 = 24 (left: 8 24)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n8 - 3 = 5 (left: 5 8)\n",
+      "5 + 8 = 13 (left: 8 8 13)\n13 - 8 = 5 (left: 5 8)\n"
+    ]
+  },
+  {
+    "round": 3,
+    "parents": [
+      "5 + 8 = 13 (left: 8 8 13)\n8 + 13 = 21 (left: 8 21)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n3 + 8 = 11 (left: 8 11)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n3 * 8 = 24 (left: 8 24)\n",
+      "8 - 5 = 3 (left: 3 8 8)\n8 - 3 = 5 (left: 5 8)\n",
+      "5 + 8 = 13 (left: 8 8 13)\n13 - 8 = 5 (left: 5 8)\n"
+    ],
+    "candidates": [
+      "5 + 8 = 13 (left: 8 8 13)\n8 + 13 = 21 (left: 8 21)\n21 - 8 = 13 (left: 13)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "99b45ebfc3d6a720bcb742e1805d90c3d048f459f2bec4951f3c555ed213f0f2",
+        "lines": [
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 21 - 8 = 13 (left: )"
+        ]
+      }
+    ],
+    "scores": [],
+    "selected": []
+  }
+]

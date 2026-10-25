@@ -1,0 +1,295 @@
+[
+  {
+    "round": 1,
+    "parents": [
+      ""
+    ],
+    "candidates": [
+      "5 + 8 = 13 (left: 5 10 13)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n",
+      "10 - 5 = 5 (left: 5 5 8)\n",
+      "8 + 10 = 18 (left: 5 5 18)\n",
+      "10 - 8 = 2 (left: 2 5 5)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "2eb03e371f567c6a24a6e9653aaf48f3cd4e7dd9b46b4d197e8d9a2dddbc49b1",
+        "lines": []
+      }
+    ],
+    "scores": [
+      3,
+      3,
+      60,
+      60,
+      1.0019999999999998,
+      2.001,
+      3
+    ],
+    "selected": [
+      "5 + 10 = 15 (left: 5 8 15)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n",
+      "10 - 8 = 2 (left: 2 5 5)\n"
+    ]
+  },
+  {
+    "round": 2,
+    "parents": [
+      "5 + 10 = 15 (left: 5 8 15)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n",
+      "10 - 8 = 2 (left: 2 5 5)\n"
+    ],
+    "candidates": [
+      "5 + 10 = 15 (left: 5 8 15)\n5 + 8 = 13 (left: 13 15)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 - 5 = 3 (left: 3 15)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n5 * 8 = 40 (left: 15 40)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n5 + 15 = 20 (left: 8 20)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 - 5 = 10 (left: 8 10)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n5 * 15 = 75 (left: 8 75)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 + 15 = 23 (left: 5 23)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 - 8 = 7 (left: 5 7)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n2 + 5 = 7 (left: 7 8)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n2 * 5 = 10 (left: 8 10)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n2 + 8 = 10 (left: 5 10)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n2 * 8 = 16 (left: 5 16)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n8 - 2 = 6 (left: 5 6)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n8 / 2 = 4 (left: 4 5)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 + 8 = 13 (left: 2 13)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 * 8 = 40 (left: 2 40)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n8 - 5 = 3 (left: 2 3)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n5 + 10 = 15 (left: 13 15)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n10 / 5 = 2 (left: 2 13)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n13 + 5 = 18 (left: 10 18)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n10 - 5 = 5 (left: 5 13)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n13 - 10 = 3 (left: 3 5)\n",
+      "5 + 8 = 13 (left: 5 10 13)\n13 - 5 = 8 (left: 8 10)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n3 + 5 = 8 (left: 8 10)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n10 / 5 = 2 (left: 2 3)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 + 10 = 15 (left: 3 15)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n3 * 5 = 15 (left: 10 15)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n10 - 3 = 7 (left: 5 7)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n10 - 5 = 5 (left: 3 5)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 - 3 = 2 (left: 2 10)\n",
+      "10 - 8 = 2 (left: 2 5 5)\n2 + 5 = 7 (left: 5 7)\n",
+      "10 - 8 = 2 (left: 2 5 5)\n5 - 2 = 3 (left: 3 5)\n",
+      "10 - 8 = 2 (left: 2 5 5)\n2 * 5 = 10 (left: 5 10)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "920c8f14053ea3228fc12d599124b2f0b8ab03db68c920cd93f79690d13af75c",
+        "lines": []
+      },
+      {
+        "response_key": "ef352ccbd537f8c8da6a735120fab30dabf9e1d1d4bea41d7263a78f41afe9c6",
+        "lines": []
+      },
+      {
+        "response_key": "db9b3d908e8893edd86faca3b4060bc27a4889782ea703ce72ae189bb9b99919",
+        "lines": []
+      },
+      {
+        "response_key": "acacb6bf0b298f30d379a474396e9db8b5cf4cc81ebe2a8a383be889a6e38a64",
+        "lines": []
+      },
+      {
+        "response_key": "9a6dad82c477ee2704844e73f81ff9bbfefba69717f9dad5dbdb8f499a1820da",
+        "lines": []
+      }
+    ],
+    "scores": [
+      0.003,
+      1.0019999999999998,
+      0.003,
+      0.003,
+      0.003,
+      1.0019999999999998,
+      60,
+      1.0019999999999998,
+      1.0019999999999998,
+      60,
+      1.0019999999999998,
+      0.003,
+      60,
+      0.003,
+      1.0019999999999998,
+      1.0019999999999998,
+      0.003,
+      1.0019999999999998,
+      0.003,
+      0.003,
+      0.003,
+      1.0019999999999998,
+      0.003,
+      1.0019999999999998,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      1.0019999999999998,
+      1.0019999999999998,
+      1.0019999999999998,
+      0.003,
+      2.001,
+      1.0019999999999998,
+      0.003,
+      0.003
+    ],
+    "selected": [
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 - 3 = 2 (left: 2 10)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 - 5 = 3 (left: 3 15)\n"
+    ]
+  },
+  {
+    "round": 3,
+    "parents": [
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 - 3 = 2 (left: 2 10)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 - 5 = 3 (left: 3 15)\n"
+    ],
+    "candidates": [
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n120 / 5 = 24 (left: 24)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 - 3 = 2 (left: 2 10)\n2 + 10 = 12 (left: 12)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 - 3 = 2 (left: 2 10)\n10 - 2 = 8 (left: 8)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 - 3 = 2 (left: 2 10)\n2 * 10 = 20 (left: 20)\n",
+      "8 - 5 = 3 (left: 3 5 10)\n5 - 3 = 2 (left: 2 10)\n10 / 2 = 5 (left: 5)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 - 5 = 3 (left: 3 15)\n3 + 15 = 18 (left: 18)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 - 5 = 3 (left: 3 15)\n15 - 3 = 12 (left: 12)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 - 5 = 3 (left: 3 15)\n3 * 15 = 45 (left: 45)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 - 5 = 3 (left: 3 15)\n15 / 3 = 5 (left: 5)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "9f0c0836ea5515adff03b0ef5330653d776d0c0f51a2436733486998b39ec497",
+        "lines": [
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 3 + 8 = 11 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 8 - 3 = 5 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 3 * 8 = 24 (left: )"
+        ]
+      },
+      {
+        "response_key": "6f75cf320a061f3f3b3d21415ca812cc3a8099c04fef2bc0ee689fff3358d572",
+        "lines": [
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 120 / 5 = 24 (left: )"
+        ]
+      },
+      {
+        "response_key": "9f0c0836ea5515adff03b0ef5330653d776d0c0f51a2436733486998b39ec497",
+        "lines": [
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 3 + 8 = 11 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 8 - 3 = 5 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 3 * 8 = 24 (left: )"
+        ]
+      },
+      {
+        "response_key": "50136c4e5d7ebbdd50be993ceb41f7b118e9fa9c585259bb49df84604468e5f8",
+        "lines": []
+      },
+      {
+        "response_key": "acf9403990a026cdb84c9e489dfb7706156c71c25a13d63def044e582e682f87",
+        "lines": [
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 3 + 15 = 18 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 15 - 3 = 12 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 3 * 15 = 45 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 15 / 3 = 5 (left: )"
+        ]
+      }
+    ],
+    "scores": [
+      0.003,
+      0.003,
+      60,
+      60,
+      0.003,
+      0.003,
+      60,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      0.003
+    ],
+    "selected": [
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n120 / 5 = 24 (left: 24)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\n"
+    ]
+  },
+  {
+    "round": 4,
+    "parents": [
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n120 / 5 = 24 (left: 24)\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\n"
+    ],
+    "candidates": [
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: ((5 + 10) / 5) * 8 = 24.\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n120 / 5 = 24 (left: 24)\nAnswer: (8 * (5 + 10)) / 5 = 24.\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: (5 - 10 / 5) * 8 = 24\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)\nAnswer: 8 * (5 - 10 / 5) = 24.\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\nAnswer: 8 * ((10 + 5) / 5) = 24.\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "af6b0c4d55235628dd177bf9f8cd35498b30a5d43904e79c1d2f30d7ac1407a8",
+        "lines": []
+      },
+      {
+        "response_key": "49ccedf06d0d5717ab3f6dd158fbbb1e80eaa460fd88ee9b09159e3838936866",
+        "lines": []
+      },
+      {
+        "response_key": "2a0fc8821eecbe663b040ead330d1dff26304ca59f3c73e38da8dbe2e7326ad6",
+        "lines": []
+      },
+      {
+        "response_key": "935fb3e92fa548f44ddf1f480d5f997f1de120f7b02460bc14595cf615329197",
+        "lines": []
+      },
+      {
+        "response_key": "0f5744c82f3566845fafe29fc545f93a8e39e40c18d06cbfd72a53e95ee35d12",
+        "lines": []
+      }
+    ],
+    "scores": [
+      60,
+      60,
+      60,
+      60,
+      60
+    ],
+    "selected": [
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: ((5 + 10) / 5) * 8 = 24.\n",
+      "5 + 10 = 15 (left: 5 8 15)\n8 * 15 = 120 (left: 5 120)\n120 / 5 = 24 (left: 24)\nAnswer: (8 * (5 + 10)) / 5 = 24.\n",
+      "10 / 5 = 2 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: (5 - 10 / 5) * 8 = 24\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)\nAnswer: 8 * (5 - 10 / 5) = 24.\n",
+      "5 + 10 = 15 (left: 5 8 15)\n15 / 5 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\nAnswer: 8 * ((10 + 5) / 5) = 24.\n"
+    ]
+  }
+]

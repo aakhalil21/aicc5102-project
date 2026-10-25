@@ -1,0 +1,310 @@
+[
+  {
+    "round": 1,
+    "parents": [
+      ""
+    ],
+    "candidates": [
+      "1 + 2 = 3 (left: 3 6 10)\n",
+      "2 / 1 = 2 (left: 2 6 10)\n",
+      "1 * 2 = 2 (left: 2 6 10)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n",
+      "6 - 1 = 5 (left: 2 5 10)\n",
+      "1 + 10 = 11 (left: 2 6 11)\n",
+      "10 / 1 = 10 (left: 2 6 10)\n",
+      "1 * 10 = 10 (left: 2 6 10)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n",
+      "2 + 6 = 8 (left: 8 10 8)\n",
+      "6 / 2 = 3 (left: 3 10 3)\n",
+      "2 * 6 = 12 (left: 10 12 12)\n",
+      "6 - 2 = 4 (left: 4 10 4)\n",
+      "2 + 10 = 12 (left: 6 12 12)\n",
+      "10 / 2 = 5 (left: 5 6 5)\n",
+      "2 * 10 = 20 (left: 6 20 20)\n",
+      "10 - 2 = 8 (left: 6 8 8)\n",
+      "6 + 10 = 16 (left: 2 16 16)\n",
+      "10 - 6 = 4 (left: 2 4 4)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "ff3c510bd2fe2ec4b18a3d5d5db544b8c92473bd255cbcd0c59a1700ada6371b",
+        "lines": []
+      }
+    ],
+    "scores": [
+      60,
+      2.001,
+      2.001,
+      60,
+      60,
+      60,
+      2.001,
+      1.002,
+      2.001,
+      2.001,
+      60,
+      21.001,
+      0.003,
+      60,
+      60,
+      60,
+      1.002,
+      1.0019999999999998,
+      22,
+      60,
+      60
+    ],
+    "selected": [
+      "1 + 2 = 3 (left: 3 6 10)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n"
+    ]
+  },
+  {
+    "round": 2,
+    "parents": [
+      "1 + 2 = 3 (left: 3 6 10)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n"
+    ],
+    "candidates": [
+      "1 + 2 = 3 (left: 3 6 10)\n3 + 6 = 9 (left: 9 10)\n",
+      "1 + 2 = 3 (left: 3 6 10)\n6 / 3 = 2 (left: 2 10)\n",
+      "1 + 2 = 3 (left: 3 6 10)\n6 - 3 = 3 (left: 3 10)\n",
+      "1 + 2 = 3 (left: 3 6 10)\n3 + 10 = 13 (left: 6 13)\n",
+      "1 + 2 = 3 (left: 3 6 10)\n10 - 3 = 7 (left: 6 7)\n",
+      "1 + 2 = 3 (left: 3 6 10)\n6 + 10 = 16 (left: 3 16)\n",
+      "1 + 2 = 3 (left: 3 6 10)\n10 - 6 = 4 (left: 3 4)\n",
+      "1 + 2 = 3 (left: 3 6 10)\n3 * 6 = 18 (left: 10 18)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n7 + 2 = 9 (left: 9 10)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n7 - 2 = 5 (left: 5 10)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n10 + 2 = 12 (left: 7 12)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n10 / 2 = 5 (left: 5 7)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n10 - 2 = 8 (left: 7 8)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n7 + 10 = 17 (left: 2 17)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n10 - 7 = 3 (left: 2 3)\n",
+      "1 + 6 = 7 (left: 7 2 10)\n2 * 10 = 20 (left: 7 20)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n2 + 6 = 8 (left: 6 8)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 / 2 = 3 (left: 3 6)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n2 * 6 = 12 (left: 6 12)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n2 + 6 = 8 (left: 6 8)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 / 2 = 3 (left: 3 6)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n2 * 6 = 12 (left: 6 12)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 + 6 = 8 (left: 8 9)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 6 = 12 (left: 9 12)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n9 - 2 = 7 (left: 6 7)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 / 2 = 3 (left: 3 9)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n9 - 6 = 3 (left: 2 3)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 + 9 = 11 (left: 6 11)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 + 9 = 15 (left: 2 15)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 * 9 = 54 (left: 2 54)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "e419228d48bf1d99d12b84f89d5aee89e625141b35ac449af6c04653eb3ac944",
+        "lines": []
+      },
+      {
+        "response_key": "100392c75910c13cf9702af4a9a1cdc60a4ad4770defb153e3b0b47f31c109fe",
+        "lines": []
+      },
+      {
+        "response_key": "2c91a5b128d99869ba73c471a2ab582209570f7828ce5fd98800f0f31de68181",
+        "lines": []
+      },
+      {
+        "response_key": "2c91a5b128d99869ba73c471a2ab582209570f7828ce5fd98800f0f31de68181",
+        "lines": []
+      },
+      {
+        "response_key": "8792738ca28cbb57a2c1700e19c4fbb2797f6756d34d63615c8ceaac439c6aa3",
+        "lines": []
+      }
+    ],
+    "scores": [
+      0.003,
+      1.0019999999999998,
+      0.003,
+      0.003,
+      1.002,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      60,
+      0.003,
+      1.0019999999999998,
+      0.003,
+      1.0019999999999998,
+      1.0019999999999998,
+      0.003,
+      0.003,
+      1.0019999999999998,
+      0.003,
+      0.003,
+      60,
+      1.0019999999999998,
+      0.003,
+      0.003,
+      60,
+      0.003,
+      1.002,
+      1.002,
+      1.002,
+      0.003,
+      1.002,
+      60,
+      2.001,
+      0.003
+    ],
+    "selected": [
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 + 9 = 15 (left: 2 15)\n"
+    ]
+  },
+  {
+    "round": 3,
+    "parents": [
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 + 9 = 15 (left: 2 15)\n"
+    ],
+    "candidates": [
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n10 + 14 = 24 (left: 24)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 + 6 = 10 (left: 10)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n6 - 4 = 2 (left: 2)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 + 6 = 10 (left: 10)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n6 - 4 = 2 (left: 2)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n6 + 18 = 24 (left: 24)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n18 - 6 = 12 (left: 12)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n6 * 18 = 108 (left: 108)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n18 / 6 = 3 (left: 3)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 + 9 = 15 (left: 2 15)\n2 + 15 = 17 (left: 17)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 + 9 = 15 (left: 2 15)\n15 - 2 = 13 (left: 13)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n6 + 9 = 15 (left: 2 15)\n2 * 15 = 30 (left: 30)\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "9d45662a5efe00ca233e232d672626c3f21f86cf8d95297a419d9439d682844f",
+        "lines": []
+      },
+      {
+        "response_key": "78cc20db5fec22fe514a04ac65aa016374bf46f6004c85cf608287c7be19cbb3",
+        "lines": [
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 4 + 6 = 10 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 4 * 6 = 24 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 6 - 4 = 2 (left: )"
+        ]
+      },
+      {
+        "response_key": "78cc20db5fec22fe514a04ac65aa016374bf46f6004c85cf608287c7be19cbb3",
+        "lines": [
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 4 + 6 = 10 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 4 * 6 = 24 (left: )",
+          "FORMAT REPAIR — empty/none left replaced with model-stated result: 6 - 4 = 2 (left: )"
+        ]
+      },
+      {
+        "response_key": "f264beb808deb96979b2d6602d33be6c5fa10992a01687a88891666344223cd1",
+        "lines": []
+      },
+      {
+        "response_key": "bf8c1d8fa5ed72022db44e31067514286b4904276ea21ab776253d97353708cf",
+        "lines": []
+      }
+    ],
+    "scores": [
+      60,
+      0.003,
+      60,
+      0.003,
+      0.003,
+      60,
+      0.003,
+      60,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      0.003
+    ],
+    "selected": [
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n10 + 14 = 24 (left: 24)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n6 + 18 = 24 (left: 24)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 + 6 = 10 (left: 10)\n"
+    ]
+  },
+  {
+    "round": 4,
+    "parents": [
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n10 + 14 = 24 (left: 24)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n6 + 18 = 24 (left: 24)\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 + 6 = 10 (left: 10)\n"
+    ],
+    "candidates": [
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n10 + 14 = 24 (left: 24)\nAnswer: 10 + ((1 + 6) * 2) = 24.\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: 6 + 2 * (10 - 1) = 24\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: ((6 + 1) * 2) + 10 = 24.\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n6 + 18 = 24 (left: 24)\nAnswer: 6 + 2 * (10 - 1) = 24.\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 + 6 = 10 (left: 10)\nAnswer: No solution exists for 1, 2, 6, 10 using +, -, *, / exactly once each.\n"
+    ],
+    "rejected_lines": [
+      {
+        "response_key": "a6390e6c6033a2028cbd281e4660cfdc8d9586f586b2c2f1f4f5d1b80aa5384a",
+        "lines": []
+      },
+      {
+        "response_key": "8f9bac98eec0b97db06ecfe3d469f1d2a76cb4800fc2e8ce13e1d84338c5f0c5",
+        "lines": []
+      },
+      {
+        "response_key": "b9520d69149f2c697aaf4930f21f12cd577063c008147f869fd229a17cd56c16",
+        "lines": []
+      },
+      {
+        "response_key": "6d60d14c4c5463ee41011261beab22a74581154c5973af20f99c975a9d8669dc",
+        "lines": []
+      },
+      {
+        "response_key": "108480ef8a29de3662d3969f38f75f6dba33cb9237b948db9656cec80e462cc4",
+        "lines": []
+      }
+    ],
+    "scores": [
+      60,
+      60,
+      60,
+      60,
+      20.002
+    ],
+    "selected": [
+      "1 + 6 = 7 (left: 7 2 10)\n7 * 2 = 14 (left: 10 14)\n10 + 14 = 24 (left: 24)\nAnswer: 10 + ((1 + 6) * 2) = 24.\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: 6 + 2 * (10 - 1) = 24\n",
+      "1 * 6 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\nAnswer: ((6 + 1) * 2) + 10 = 24.\n",
+      "10 - 1 = 9 (left: 2 6 9)\n2 * 9 = 18 (left: 6 18)\n6 + 18 = 24 (left: 24)\nAnswer: 6 + 2 * (10 - 1) = 24.\n",
+      "6 / 1 = 6 (left: 2 6 6)\n6 - 2 = 4 (left: 4 6)\n4 + 6 = 10 (left: 10)\nAnswer: No solution exists for 1, 2, 6, 10 using +, -, *, / exactly once each.\n"
+    ]
+  }
+]

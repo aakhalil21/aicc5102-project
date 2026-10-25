@@ -1,0 +1,62 @@
+{
+  "puzzle_id": 1,
+  "outcome": "COMPLETED",
+  "error_message": null,
+  "settings": {
+    "beam_width": 5,
+    "evaluation_samples": 3,
+    "search_rounds": 4,
+    "max_saved_api_responses": 200,
+    "new_request_max_completion_tokens": 16384,
+    "generation_parameters": "Resumed development pilot: earlier saved responses used a 4096-token allowance; the reviewed retry and new requests use 16384. Other generation parameters remain at API defaults.",
+    "formatting_adaptation": "Remove blank lines and exact 'Possible next steps:' headings.",
+    "arithmetic_filtering": false,
+    "evaluation_sampling": "Three separate requests per uncached value prompt.",
+    "usage_accounting": "Includes original truncated response and successful retry.",
+    "continuation_note": "Development request budget increased from 60 to 200. Previously saved responses reused. Search and scoring unchanged."
+  },
+  "successful_api_requests": 170,
+  "usage_missing_records": 0,
+  "total_tokens": 151678,
+  "total_request_seconds": 763.0486768000264,
+  "final_answers": [
+    {
+      "rank": 1,
+      "trajectory": "4 / 1 = 4 (left: 1 4 6)\n6 / 1 = 6 (left: 4 6)\nInput: 4 6  \nInput: 4 6  \n",
+      "expression": "Input: 4 6",
+      "valid": false,
+      "validation_message": "Invalid expression or division by zero."
+    },
+    {
+      "rank": 2,
+      "trajectory": "4 / 1 = 4 (left: 1 4 6)\n1 * 6 = 6 (left: 4 6)\nInput: 4 6  \nInput: 4 6  \n",
+      "expression": "Input: 4 6",
+      "valid": false,
+      "validation_message": "Invalid expression or division by zero."
+    },
+    {
+      "rank": 3,
+      "trajectory": "4 / 1 = 4 (left: 1 4 6)\n4 / 1 = 4 (left: 4 6)\nInput: 4 6  \n4 + 6 = 10 (left: 10)\n",
+      "expression": "4 + 6",
+      "valid": false,
+      "validation_message": "The input numbers were not used exactly once."
+    },
+    {
+      "rank": 4,
+      "trajectory": "4 / 1 = 4 (left: 1 4 6)\n4 / 1 = 4 (left: 4 6)\nInput: 4 6  \n6 - 4 = 2 (left: 2)\n",
+      "expression": "6 - 4",
+      "valid": false,
+      "validation_message": "The input numbers were not used exactly once."
+    },
+    {
+      "rank": 5,
+      "trajectory": "4 / 1 = 4 (left: 1 4 6)\n4 / 1 = 4 (left: 4 6)\nInput: 4 6  \n4 * 6 = 24 (left: 24)\n",
+      "expression": "4 * 6",
+      "valid": false,
+      "validation_message": "The input numbers were not used exactly once."
+    }
+  ],
+  "top1_valid": false,
+  "any_retained_answer_valid": false,
+  "validation_scope": "Final expressions only; trajectories not validated."
+}

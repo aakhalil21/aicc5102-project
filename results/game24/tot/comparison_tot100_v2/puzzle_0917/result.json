@@ -1,0 +1,70 @@
+{
+  "puzzle_id": 917,
+  "outcome": "COMPLETED",
+  "error": null,
+  "settings": {
+    "settings": {
+      "version": "game24-tot-adapter-v2",
+      "beam_width": 5,
+      "evaluation_samples": 3,
+      "rounds": 4,
+      "max_completion_tokens": 16384,
+      "max_requests": 300
+    },
+    "problem": {
+      "id": 917,
+      "numbers": [
+        2,
+        4,
+        8,
+        9
+      ]
+    },
+    "prompts_sha256": "efae36e90ea2cc10b742f05866dd5382a2f5f3f5d6d392268c9969a1e321f068"
+  },
+  "final_answers": [
+    {
+      "rank": 1,
+      "expression": "(9 - (2 + 4)) * 8",
+      "trajectory": "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: (9 - (2 + 4)) * 8 = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 2,
+      "expression": "(9 - 2 - 4) * 8",
+      "trajectory": "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: (9 - 2 - 4) * 8 = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 3,
+      "expression": "((9 - 4) - 2) * 8",
+      "trajectory": "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)\nAnswer: ((9 - 4) - 2) * 8 = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 4,
+      "expression": "8 * (9 - (4 + 2))",
+      "trajectory": "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)\nAnswer: 8 * (9 - (4 + 2)) = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 5,
+      "expression": "8 * (9 - (2 + 4))",
+      "trajectory": "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\nAnswer: 8 * (9 - (2 + 4)) = 24.\n",
+      "valid": true
+    }
+  ],
+  "top1_valid": true,
+  "any_retained_answer_valid": true,
+  "validation_scope": "Final expressions only; no arithmetic filtering during search",
+  "saved_responses": 179,
+  "attempted_requests": 179,
+  "missing_usage": 0,
+  "input_tokens": 68027,
+  "output_tokens": 51620,
+  "total_tokens": 119647,
+  "request_seconds": 493.3818651000329,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ]
+}

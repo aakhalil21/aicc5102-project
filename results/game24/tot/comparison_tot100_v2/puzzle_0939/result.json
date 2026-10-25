@@ -1,0 +1,70 @@
+{
+  "puzzle_id": 939,
+  "outcome": "COMPLETED",
+  "error": null,
+  "settings": {
+    "settings": {
+      "version": "game24-tot-adapter-v2",
+      "beam_width": 5,
+      "evaluation_samples": 3,
+      "rounds": 4,
+      "max_completion_tokens": 16384,
+      "max_requests": 300
+    },
+    "problem": {
+      "id": 939,
+      "numbers": [
+        2,
+        7,
+        12,
+        13
+      ]
+    },
+    "prompts_sha256": "efae36e90ea2cc10b742f05866dd5382a2f5f3f5d6d392268c9969a1e321f068"
+  },
+  "final_answers": [
+    {
+      "rank": 1,
+      "expression": "2 * (13 - 7) + 12",
+      "trajectory": "12 + 2 = 14 (left: 7 13 14)\n14 - 7 = 7 (left: 7 13)\n7 + 13 = 20 (left: 20)\nAnswer: 2 * (13 - 7) + 12 = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 2,
+      "expression": "12 + 2 * (13 - 7)",
+      "trajectory": "12 + 2 = 14 (left: 7 13 14)\n14 / 7 = 2 (left: 2 13)\n2 + 13 = 15 (left: 15)\nAnswer: 12 + 2 * (13 - 7) = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 3,
+      "expression": "12 + (13 - 7) * 2",
+      "trajectory": "12 + 2 = 14 (left: 7 13 14)\n14 / 7 = 2 (left: 2 13)\n2 * 13 = 26 (left: 26)\nAnswer: 12 + (13 - 7) * 2 = 24\n",
+      "valid": true
+    },
+    {
+      "rank": 4,
+      "expression": "12 + (13 - 7) * 2",
+      "trajectory": "12 + 2 = 14 (left: 7 13 14)\n14 - 7 = 7 (left: 7 13)\n7 * 13 = 91 (left: 91)\nAnswer: 12 + (13 - 7) * 2 = 24.\n",
+      "valid": true
+    },
+    {
+      "rank": 5,
+      "expression": "No solution exists for 2, 7, 12, 13 using +, -, *, and /.",
+      "trajectory": "12 + 2 = 14 (left: 7 13 14)\n14 / 7 = 2 (left: 2 13)\n13 - 2 = 11 (left: 11)\nAnswer: No solution exists for 2, 7, 12, 13 using +, -, *, and /.\n",
+      "valid": false
+    }
+  ],
+  "top1_valid": true,
+  "any_retained_answer_valid": true,
+  "validation_scope": "Final expressions only; no arithmetic filtering during search",
+  "saved_responses": 198,
+  "attempted_requests": 198,
+  "missing_usage": 0,
+  "input_tokens": 75205,
+  "output_tokens": 82537,
+  "total_tokens": 157742,
+  "request_seconds": 698.9994402999728,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ]
+}
