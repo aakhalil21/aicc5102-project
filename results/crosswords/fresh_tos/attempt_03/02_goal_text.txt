@@ -1,0 +1,35 @@
+def _is_goal_word(word):
+    return (
+        isinstance(word, str)
+        and len(word) == 5
+        and word.isascii()
+        and all("A" <= char <= "Z" for char in word)
+    )
+
+
+def is_goal(board, candidates):
+    if (
+        not isinstance(board, (tuple, list))
+        or len(board) != 5
+        or not all(_is_goal_word(row) for row in board)
+        or not isinstance(candidates, dict)
+    ):
+        return False
+
+    slots = []
+    slots.extend((f"h{i + 1}", board[i]) for i in range(5))
+    slots.extend(
+        (f"v{i + 1}", "".join(board[row][i] for row in range(5)))
+        for i in range(5)
+    )
+
+    for key, word in slots:
+        if key not in candidates:
+            return False
+        try:
+            if not any(candidate == word for candidate in candidates[key]):
+                return False
+        except TypeError:
+            return False
+
+    return True

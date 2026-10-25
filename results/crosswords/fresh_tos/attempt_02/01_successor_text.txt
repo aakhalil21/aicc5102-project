@@ -1,0 +1,60 @@
+def generate_successors(board, candidates):
+    if not isinstance(board, tuple) or len(board) != 5:
+        return []
+
+    for row in board:
+        if not isinstance(row, str) or len(row) != 5:
+            return []
+        if any(ch != "_" and not ("A" <= ch <= "Z") for ch in row):
+            return []
+
+    successors = []
+    seen = set()
+
+    slots = [(f"h{i + 1}", "h", i) for i in range(5)]
+    slots += [(f"v{i + 1}", "v", i) for i in range(5)]
+
+    for key, direction, index in slots:
+        slot = (
+            board[index]
+            if direction == "h"
+            else "".join(board[row][index] for row in range(5))
+        )
+        if "_" not in slot:
+            continue
+
+        try:
+            words = candidates.get(key, ())
+        except AttributeError:
+            words = ()
+
+        try:
+            iterator = iter(words)
+        except TypeError:
+            continue
+
+        for word in iterator:
+            if (
+                not isinstance(word, str)
+                or len(word) != 5
+                or any(not ("A" <= ch <= "Z") for ch in word)
+            ):
+                continue
+
+            if any(old != "_" and old != new for old, new in zip(slot, word)):
+                continue
+
+            updated = list(board)
+            if direction == "h":
+                updated[index] = word
+            else:
+                for row in range(5):
+                    if board[row][index] == "_":
+                        updated[row] = updated[row][:index] + word[row] + updated[row][index + 1 :]
+
+            successor = tuple(updated)
+            if successor != board and successor not in seen:
+                seen.add(successor)
+                successors.append(successor)
+
+    return successors

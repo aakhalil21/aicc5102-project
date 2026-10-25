@@ -1,0 +1,115 @@
+{
+  "saved_at_utc": "2026-10-25T17:46:57.799155+00:00",
+  "request_seconds": 6.32676110000466,
+  "full_response": {
+    "id": "chatcmpl-EcwaxrVAN5kwUADicWiXPetdo5b6E",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "def is_goal(board, candidates):\n    if not isinstance(board, (tuple, list)) or len(board) != 5:\n        return False\n\n    if any(\n        not isinstance(row, str)\n        or len(row) != 5\n        or any(not (\"A\" <= char <= \"Z\") for char in row)\n        for row in board\n    ):\n        return False\n\n    if not isinstance(candidates, dict):\n        return False\n\n    words = {\n        **{f\"h{i + 1}\": board[i] for i in range(5)},\n        **{\n            f\"v{i + 1}\": \"\".join(board[row][i] for row in range(5))\n            for i in range(5)\n        },\n    }\n\n    for key, word in words.items():\n        if key not in candidates:\n            return False\n        try:\n            if word not in candidates[key]:\n                return False\n        except TypeError:\n            return False\n\n    return True",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1792950411,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 661,
+      "prompt_tokens": 953,
+      "total_tokens": 1614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 6,
+        "engine_ttft_ms": 303,
+        "engine_ttlt_ms": 4477,
+        "pre_inference_ms": 337,
+        "service_tbt_ms": 6,
+        "service_ttft_ms": 1468,
+        "service_ttlt_ms": 5588,
+        "user_visible_ttft_ms": 1131
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025045739-53cc6cc8-prefill-r0-dp0-prefill"
+    }
+  }
+}

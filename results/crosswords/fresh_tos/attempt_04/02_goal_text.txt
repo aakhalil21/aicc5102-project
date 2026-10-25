@@ -1,0 +1,35 @@
+from collections.abc import Sequence
+
+
+def is_goal(board, candidates):
+    if not isinstance(board, (tuple, list)) or len(board) != 5:
+        return False
+
+    if any(
+        not isinstance(row, str)
+        or len(row) != 5
+        or any(not ("A" <= char <= "Z") for char in row)
+        for row in board
+    ):
+        return False
+
+    if not isinstance(candidates, dict):
+        return False
+
+    slots = []
+    slots.extend((f"h{i + 1}", board[i]) for i in range(5))
+    slots.extend(
+        (f"v{i + 1}", "".join(board[row][i] for row in range(5)))
+        for i in range(5)
+    )
+
+    for key, word in slots:
+        if key not in candidates:
+            return False
+        words = candidates[key]
+        if not isinstance(words, Sequence) or isinstance(words, (str, bytes)):
+            return False
+        if word not in words:
+            return False
+
+    return True

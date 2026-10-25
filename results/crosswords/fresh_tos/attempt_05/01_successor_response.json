@@ -1,0 +1,115 @@
+{
+  "saved_at_utc": "2026-10-25T18:02:44.420857+00:00",
+  "request_seconds": 5.975966099998914,
+  "full_response": {
+    "id": "chatcmpl-EcwqEMmQBPRd7EeDmeChtyktNQ8J8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "def _valid_board(board):\n    return (\n        isinstance(board, tuple)\n        and len(board) == 5\n        and all(\n            isinstance(row, str)\n            and len(row) == 5\n            and all(\"A\" <= char <= \"Z\" or char == \"_\" for char in row)\n            for row in board\n        )\n    )\n\n\ndef _valid_word(word):\n    return (\n        isinstance(word, str)\n        and len(word) == 5\n        and all(\"A\" <= char <= \"Z\" for char in word)\n    )\n\n\ndef generate_successors(board, candidates):\n    if not _valid_board(board):\n        return []\n\n    result = []\n    seen = set()\n\n    slots = []\n    for row in range(5):\n        slots.append((f\"h{row + 1}\", [(row, col) for col in range(5)]))\n    for col in range(5):\n        slots.append((f\"v{col + 1}\", [(row, col) for row in range(5)]))\n\n    for key, cells in slots:\n        if not any(board[row][col] == \"_\" for row, col in cells):\n            continue\n\n        try:\n            words = candidates.get(key, ()) if isinstance(candidates, dict) else ()\n            iterator = iter(words)\n        except TypeError:\n            continue\n\n        for word in iterator:\n            if not _valid_word(word):\n                continue\n            if any(\n                board[row][col] != \"_\" and board[row][col] != word[index]\n                for index, (row, col) in enumerate(cells)\n            ):\n                continue\n\n            updated = [list(row) for row in board]\n            for index, (row, col) in enumerate(cells):\n                updated[row][col] = word[index]\n\n            successor = tuple(\"\".join(row) for row in updated)\n            if successor != board and successor not in seen:\n                seen.add(successor)\n                result.append(successor)\n\n    return result",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1792951358,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 746,
+      "prompt_tokens": 394,
+      "total_tokens": 1140,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 324,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 6,
+        "engine_ttft_ms": 181,
+        "engine_ttlt_ms": 4480,
+        "pre_inference_ms": 100,
+        "service_tbt_ms": 6,
+        "service_ttft_ms": 720,
+        "service_ttlt_ms": 4993,
+        "user_visible_ttft_ms": 620
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025045739-53cc6cc8-prefill-r0-dp0-prefill"
+    }
+  }
+}

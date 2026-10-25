@@ -1,0 +1,64 @@
+def _is_ascii_uppercase_word(value):
+    return (
+        isinstance(value, str)
+        and len(value) == 5
+        and all("A" <= char <= "Z" for char in value)
+    )
+
+
+def generate_successors(board, candidates):
+    if (
+        not isinstance(board, tuple)
+        or len(board) != 5
+        or any(
+            not isinstance(row, str)
+            or len(row) != 5
+            or any(char != "_" and not ("A" <= char <= "Z") for char in row)
+            for row in board
+        )
+    ):
+        return []
+
+    if not isinstance(candidates, dict):
+        return []
+
+    successors = []
+    seen = set()
+
+    for prefix in ("h", "v"):
+        for index in range(1, 6):
+            key = f"{prefix}{index}"
+            slot = (
+                board[index - 1]
+                if prefix == "h"
+                else "".join(board[row][index - 1] for row in range(5))
+            )
+
+            if "_" not in slot:
+                continue
+
+            try:
+                words = candidates.get(key, ())
+                iterator = iter(words)
+            except TypeError:
+                continue
+
+            for word in iterator:
+                if not _is_ascii_uppercase_word(word):
+                    continue
+                if any(old != "_" and old != new for old, new in zip(slot, word)):
+                    continue
+
+                grid = [list(row) for row in board]
+                if prefix == "h":
+                    grid[index - 1] = list(word)
+                else:
+                    for row in range(5):
+                        grid[row][index - 1] = word[row]
+
+                successor = tuple("".join(row) for row in grid)
+                if successor not in seen:
+                    seen.add(successor)
+                    successors.append(successor)
+
+    return successors

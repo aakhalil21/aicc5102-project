@@ -1,0 +1,65 @@
+def _valid_board(board):
+    return (
+        isinstance(board, tuple)
+        and len(board) == 5
+        and all(
+            isinstance(row, str)
+            and len(row) == 5
+            and all(char == "_" or "A" <= char <= "Z" for char in row)
+            for row in board
+        )
+    )
+
+
+def _valid_word(word):
+    return (
+        isinstance(word, str)
+        and len(word) == 5
+        and all("A" <= char <= "Z" for char in word)
+    )
+
+
+def generate_successors(board, candidates):
+    if not _valid_board(board):
+        return []
+
+    successors = []
+    seen = set()
+
+    for prefix in ("h", "v"):
+        for index in range(5):
+            key = f"{prefix}{index + 1}"
+            slot = (
+                board[index]
+                if prefix == "h"
+                else "".join(board[row][index] for row in range(5))
+            )
+
+            if "_" not in slot:
+                continue
+
+            words = candidates.get(key, ())
+            try:
+                iterator = iter(words)
+            except TypeError:
+                continue
+
+            for word in iterator:
+                if not _valid_word(word):
+                    continue
+                if any(old != "_" and old != new for old, new in zip(slot, word)):
+                    continue
+
+                rows = list(board)
+                if prefix == "h":
+                    rows[index] = word
+                else:
+                    for row in range(5):
+                        rows[row] = rows[row][:index] + word[row] + rows[row][index + 1:]
+
+                successor = tuple(rows)
+                if successor not in seen:
+                    seen.add(successor)
+                    successors.append(successor)
+
+    return successors

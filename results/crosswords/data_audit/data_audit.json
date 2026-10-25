@@ -1,0 +1,42 @@
+{
+  "version": "crossword-data-audit-v1",
+  "puzzle_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "puzzles": 20,
+  "clues": 200,
+  "candidate_entries_per_clue": 10,
+  "reference_answers_present": 200,
+  "wrong_length_entries": 431,
+  "duplicate_entries_within_lists": 137,
+  "files_sha256": {
+    "mini0505_0_100_5.json": "ed0d5c5110b8864a2b8629a615762d0068150ea29a82f6c2e455c9676e01b0c6",
+    "crossworld.csv": "fdc7b570e9349a63b463718a4a9ffa5116fc106162866563805c015c77866892"
+  },
+  "candidate_policy": "Uppercase and trim outer whitespace only. Preserve order, duplicates, and wrong-length entries. Only five-letter A-Z words may be placed on the board. No reference-answer-based filtering or candidate insertion.",
+  "provenance": {
+    "puzzles": "ToT repository, pinned commit 8050e67...",
+    "candidates": "IBM AutoToS repository, commit 0c47349...",
+    "qualification": "Candidate file verified against AutoToS; exact identity with original ToS experiment candidate lists is unconfirmed."
+  },
+  "evaluation": "Letter accuracy, word accuracy, exact-board accuracy, and candidate consistency are reported separately."
+}

@@ -1,0 +1,33 @@
+def is_goal(board, candidates):
+    if not isinstance(board, (tuple, list)) or len(board) != 5:
+        return False
+
+    if any(
+        not isinstance(row, str)
+        or len(row) != 5
+        or any(not ("A" <= char <= "Z") for char in row)
+        for row in board
+    ):
+        return False
+
+    if not isinstance(candidates, dict):
+        return False
+
+    words = {
+        **{f"h{i + 1}": board[i] for i in range(5)},
+        **{
+            f"v{i + 1}": "".join(board[row][i] for row in range(5))
+            for i in range(5)
+        },
+    }
+
+    for key, word in words.items():
+        if key not in candidates:
+            return False
+        try:
+            if word not in candidates[key]:
+                return False
+        except TypeError:
+            return False
+
+    return True

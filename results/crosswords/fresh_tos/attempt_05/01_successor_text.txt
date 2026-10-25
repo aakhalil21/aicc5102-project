@@ -1,0 +1,63 @@
+def _valid_board(board):
+    return (
+        isinstance(board, tuple)
+        and len(board) == 5
+        and all(
+            isinstance(row, str)
+            and len(row) == 5
+            and all("A" <= char <= "Z" or char == "_" for char in row)
+            for row in board
+        )
+    )
+
+
+def _valid_word(word):
+    return (
+        isinstance(word, str)
+        and len(word) == 5
+        and all("A" <= char <= "Z" for char in word)
+    )
+
+
+def generate_successors(board, candidates):
+    if not _valid_board(board):
+        return []
+
+    result = []
+    seen = set()
+
+    slots = []
+    for row in range(5):
+        slots.append((f"h{row + 1}", [(row, col) for col in range(5)]))
+    for col in range(5):
+        slots.append((f"v{col + 1}", [(row, col) for row in range(5)]))
+
+    for key, cells in slots:
+        if not any(board[row][col] == "_" for row, col in cells):
+            continue
+
+        try:
+            words = candidates.get(key, ()) if isinstance(candidates, dict) else ()
+            iterator = iter(words)
+        except TypeError:
+            continue
+
+        for word in iterator:
+            if not _valid_word(word):
+                continue
+            if any(
+                board[row][col] != "_" and board[row][col] != word[index]
+                for index, (row, col) in enumerate(cells)
+            ):
+                continue
+
+            updated = [list(row) for row in board]
+            for index, (row, col) in enumerate(cells):
+                updated[row][col] = word[index]
+
+            successor = tuple("".join(row) for row in updated)
+            if successor != board and successor not in seen:
+                seen.add(successor)
+                result.append(successor)
+
+    return result
