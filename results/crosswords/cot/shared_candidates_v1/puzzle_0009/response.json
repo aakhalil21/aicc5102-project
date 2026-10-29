@@ -1,0 +1,116 @@
+{
+  "request_sha256": "3a14bf3dc6467187542e9d8b075f027d988e35ff5746dbb41c7d909e9b8dcf26",
+  "saved_at_utc": "2026-10-29T15:41:27.086771+00:00",
+  "request_seconds": 20.844018600007985,
+  "full_response": {
+    "id": "chatcmpl-EeMXSXZMgMNIxKj8omWeLP6S3LX4Z",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The first column must begin with the first letter of h1. Of the h1 candidates, **ERUCT** is the only one whose first letter matches a candidate in v1. Its second letter, together with v2, narrows h2 to **VENUE**; then v1 becomes **EVADE**.\n\nWith those crossings fixed, h3 must start with A and have W as its second letter, giving **AWARN** and making v2 **REWIN**. The crossings then give h4 as **DIPSO** and h5 as **ENTER**. The remaining columns read **UNAPT**, **CURSE**, and **TENOR**, all matching their candidate lists.\n\nFINAL_BOARD:\nERUCT\nVENUE\nAWARN\nDIPSO\nENTER\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288466,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1935,
+      "prompt_tokens": 935,
+      "total_tokens": 2870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1746,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 10,
+        "engine_ttft_ms": 135,
+        "engine_ttlt_ms": 19885,
+        "pre_inference_ms": 119,
+        "service_tbt_ms": 10,
+        "service_ttft_ms": 369,
+        "service_ttlt_ms": 20109,
+        "user_visible_ttft_ms": 250
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r5-dp0-prefill"
+    }
+  }
+}

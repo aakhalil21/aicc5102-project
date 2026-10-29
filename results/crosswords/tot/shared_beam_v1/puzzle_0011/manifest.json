@@ -1,0 +1,158 @@
+{
+  "algorithm": "beam search; model proposals and grouped model scoring",
+  "settings": {
+    "beam_width": 5,
+    "proposals_per_parent": 5,
+    "max_rounds": 10,
+    "max_requests": 60,
+    "max_completion_tokens": 16384,
+    "timeout_seconds": 240,
+    "automatic_retries": 0
+  },
+  "inputs": {
+    "clues": {
+      "h1": "A crowd; a mob",
+      "h2": "To get a fresh crew",
+      "h3": "An American Indian tribe",
+      "h4": "A tribal emblem",
+      "h5": "A room for storing ewers",
+      "v1": "To chafe or rub",
+      "v2": "To sow again",
+      "v3": "To subdue; to terrify; a Central American timber tree",
+      "v4": "An electronic message device",
+      "v5": "A foe"
+    },
+    "candidates": {
+      "h1": [
+        "THRONG",
+        "FRAPE",
+        "HORDE",
+        "MOB",
+        "SWARM",
+        "MASS",
+        "HEAPS",
+        "PARTY",
+        "MULT",
+        "SWATH"
+      ],
+      "h2": [
+        "RECRU",
+        "RECRE",
+        "REPLA",
+        "REFIT",
+        "RENEW",
+        "RECON",
+        "RESEA",
+        "RETRI",
+        "REFRE",
+        "REMAN"
+      ],
+      "h3": [
+        "SIOUX",
+        "OSAGE",
+        "APACH",
+        "CREEK",
+        "ALGON",
+        "MOHAW",
+        "LAKOT",
+        "IROQU",
+        "NATIV",
+        "TRIBE"
+      ],
+      "h4": [
+        "TOTEM",
+        "BADGE",
+        "CREST",
+        "EMBLA",
+        "SEAL",
+        "EMBLE",
+        "INSIG",
+        "SHIELD",
+        "SYMBO",
+        "HERAL"
+      ],
+      "h5": [
+        "EWERY",
+        "CELLA",
+        "VAULT",
+        "CUPBO",
+        "STORE",
+        "BARN",
+        "SHRIN",
+        "CRYPT",
+        "LOCKER",
+        "CLOSET"
+      ],
+      "v1": [
+        "GRATE",
+        "ABRAD",
+        "FROTE",
+        "SCOUR",
+        "CHAFE",
+        "SCRAP",
+        "RUB",
+        "SCUFF",
+        "RUB",
+        "SCOUR"
+      ],
+      "v2": [
+        "RESOW",
+        "RENEW",
+        "RECAS",
+        "REGRO",
+        "REGRA",
+        "RESOW",
+        "REFOR",
+        "RENEW",
+        "RESOW",
+        "REFOR"
+      ],
+      "v3": [
+        "COWTR",
+        "AMATE",
+        "TREEM",
+        "WOOD",
+        "JUNGL",
+        "TIMBE",
+        "TIMBE",
+        "TIMBE",
+        "TIMBE",
+        "TIMBE"
+      ],
+      "v4": [
+        "EMAIL",
+        "PAGER",
+        "RADIO",
+        "NET",
+        "PHONE",
+        "FAX",
+        "TELE",
+        "PAGER",
+        "RADIO",
+        "CALL"
+      ],
+      "v5": [
+        "ENEMY",
+        "RIVAL",
+        "OPPOS",
+        "ADVER",
+        "FOE",
+        "NEMESIS",
+        "OPPON",
+        "ADVER",
+        "RIVAL",
+        "ENEMY"
+      ]
+    }
+  },
+  "proposal_prompt": "Solve a 5x5 crossword using the supplied clues and candidate lists.\nh1..h5 are rows top to bottom; v1..v5 are columns left to right.\nUnderscores are empty cells.\n\nPropose up to five promising alternative NEXT placements.\nEach alternative places ONE word in ONE slot with at least one empty cell.\nUse only five-letter uppercase ASCII words from that slot's candidate list.\nEvery existing crossing letter must agree; never overwrite a filled letter.\nDuplicates and wrong-length candidate entries may occur.\nWords may repeat across different slots.\n\nReturn only JSON:\n{\"placements\": [{\"slot\": \"h1\", \"word\": \"ABCDE\"}]}\n\nReplace the example with your actual choices.\nDo not return a whole solution or multiple sequential moves.\nIf no placement is available, return {\"placements\": []}.",
+  "value_prompt": "Evaluate partial 5x5 crossword boards using the supplied clues and\ncandidate lists. h1..h5 are rows; v1..v5 are columns.\nUnderscores are unknown letters.\n\nFor EACH supplied board ID, estimate how promising it is for reaching\na complete grid whose ten words belong to the corresponding candidate\nlists and whose crossing letters agree.\n\nUse an integer score from 0 to 100:\n0 = appears impossible to complete;\n100 = complete and consistent, or extremely promising.\nConsider remaining candidate compatibility, crossings, and clue fit.\nDo not reward a board merely for having more filled cells.\nDo not solve by returning a replacement board.\n\nReturn only JSON:\n{\"scores\": [{\"id\": 0, \"score\": 75}, {\"id\": 1, \"score\": 20}]}\n\nInclude every supplied ID exactly once.",
+  "deployment": "gpt-6-luna-2",
+  "api_version": "2024-12-01-preview",
+  "endpoint": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+  "generation_parameters": "provider defaults except recorded token limit",
+  "legality": "Reject illegal placements; no reference-based pruning",
+  "terminal_policy": "First candidate-consistent complete generated board",
+  "score_policy": "Stable descending score; retain width 5, including zeros",
+  "parser_version": 1
+}

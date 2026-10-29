@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 1,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "1b7f48588eab3da28d748e233b3323bf43deea2a3c30245788d59416218049d3",
+  "board": [
+    "AREFY",
+    "REVIE",
+    "IGALA",
+    "SEDER",
+    "ETERN"
+  ],
+  "path": [
+    {
+      "slot": "v1",
+      "word": "ARISE"
+    },
+    {
+      "slot": "h1",
+      "word": "AREFY"
+    },
+    {
+      "slot": "v4",
+      "word": "FILER"
+    },
+    {
+      "slot": "v5",
+      "word": "YEARN"
+    },
+    {
+      "slot": "h3",
+      "word": "IGALA"
+    },
+    {
+      "slot": "v3",
+      "word": "EVADE"
+    },
+    {
+      "slot": "v2",
+      "word": "REGET"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 37,
+  "saved_responses": 37,
+  "input_tokens": 31010,
+  "output_tokens": 60885,
+  "total_tokens": 91895,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 589.6243090999924,
+  "this_execution_seconds": 590.4220743000042,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

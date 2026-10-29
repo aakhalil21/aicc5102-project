@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 5,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "5c6fe1e0787888fd9de47f3ccb0cbb86e0fad61ff19657cfcf22063416b66f55",
+  "board": [
+    "CHESE",
+    "REBIA",
+    "ULLET",
+    "SLIVE",
+    "HOSER"
+  ],
+  "path": [
+    {
+      "slot": "v2",
+      "word": "HELLO"
+    },
+    {
+      "slot": "v4",
+      "word": "SIEVE"
+    },
+    {
+      "slot": "v1",
+      "word": "CRUSH"
+    },
+    {
+      "slot": "h3",
+      "word": "ULLET"
+    },
+    {
+      "slot": "h5",
+      "word": "HOSER"
+    },
+    {
+      "slot": "v5",
+      "word": "EATER"
+    },
+    {
+      "slot": "v3",
+      "word": "EBLIS"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 34,
+  "saved_responses": 34,
+  "input_tokens": 29600,
+  "output_tokens": 78010,
+  "total_tokens": 107610,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 816.204878900011,
+  "this_execution_seconds": 816.720407300003,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

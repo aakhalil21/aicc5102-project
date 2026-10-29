@@ -1,0 +1,116 @@
+{
+  "request_sha256": "f9e386a2396f02797adccce99e357c23e70a88150933e239cf6350e7371b0cfb",
+  "saved_at_utc": "2026-10-29T15:40:38.898864+00:00",
+  "request_seconds": 23.27055620000465,
+  "full_response": {
+    "id": "chatcmpl-EeMWdGQuwxeS01JkiU2BvmFOXrqD9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The three-person, 40-card game in h3 is **OMBRE**, which also means shade. Its third letter gives the crossing in v2; **LIMMA** is a semitone. That crossing makes h1’s second letter L, h2’s second letter I, h4’s second letter M, and h5’s second letter A.\n\nFor v3, **IMBAR** means to exclude or bar. Its crossing letters then give h1’s third letter I, h2’s third letter M, h4’s third letter A, and h5’s third letter R. These crossings select **CLING**, **RIMER**, **AMATE**, and **KARST** for the other rows.\n\nThe resulting columns are **CROAK**, **LIMMA**, **IMBAR**, **NERTS**, and **GREET**, each matching its clue and candidate list.\n\nFINAL_BOARD:\nCLING\nRIMER\nOMBRE\nAMATE\nKARST\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288415,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 2080,
+      "prompt_tokens": 950,
+      "total_tokens": 3030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1851,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 104,
+        "engine_ttlt_ms": 22580,
+        "pre_inference_ms": 68,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 257,
+        "service_ttlt_ms": 22726,
+        "user_visible_ttft_ms": 189
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r4-dp0-prefill"
+    }
+  }
+}

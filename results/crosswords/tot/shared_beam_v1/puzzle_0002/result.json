@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 2,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "d3216f0ae880a8e7e6d72daf3a297d32980926e36062edf094466b056c91d82f",
+  "board": [
+    "BEBOP",
+    "URENA",
+    "FRIAR",
+    "FONGE",
+    "ORGAL"
+  ],
+  "path": [
+    {
+      "slot": "v4",
+      "word": "ONAGA"
+    },
+    {
+      "slot": "v1",
+      "word": "BUFFO"
+    },
+    {
+      "slot": "h1",
+      "word": "BEBOP"
+    },
+    {
+      "slot": "h2",
+      "word": "URENA"
+    },
+    {
+      "slot": "h3",
+      "word": "FRIAR"
+    },
+    {
+      "slot": "h4",
+      "word": "FONGE"
+    },
+    {
+      "slot": "h5",
+      "word": "ORGAL"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 33,
+  "saved_responses": 33,
+  "input_tokens": 28950,
+  "output_tokens": 47364,
+  "total_tokens": 76314,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 460.75878289999673,
+  "this_execution_seconds": 461.2554548999906,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

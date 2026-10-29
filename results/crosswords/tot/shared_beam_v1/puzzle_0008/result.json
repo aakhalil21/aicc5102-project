@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 8,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "bd2a57f3451c8d52bd4e1e517f7ca61b51304ba9b640aef78f671d2279b6fbe8",
+  "board": [
+    "DISCO",
+    "UNHAT",
+    "OVERT",
+    "MANSE",
+    "ORDER"
+  ],
+  "path": [
+    {
+      "slot": "v1",
+      "word": "DUOMO"
+    },
+    {
+      "slot": "h1",
+      "word": "DISCO"
+    },
+    {
+      "slot": "h2",
+      "word": "UNHAT"
+    },
+    {
+      "slot": "v2",
+      "word": "INVAR"
+    },
+    {
+      "slot": "h3",
+      "word": "OVERT"
+    },
+    {
+      "slot": "h4",
+      "word": "MANSE"
+    },
+    {
+      "slot": "h5",
+      "word": "ORDER"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 33,
+  "saved_responses": 33,
+  "input_tokens": 28172,
+  "output_tokens": 39837,
+  "total_tokens": 68009,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 386.4153309999965,
+  "this_execution_seconds": 386.9105561000033,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

@@ -1,0 +1,116 @@
+{
+  "request_sha256": "cf4d3e2e3f5c6b1f4cd02d7089c272764592f5f210bb339c2aa6ce8c0cb4f1dd",
+  "saved_at_utc": "2026-10-29T15:39:49.696907+00:00",
+  "request_seconds": 39.484987600008026,
+  "full_response": {
+    "id": "chatcmpl-EeMVaRahlC9vdn3q6tY1mCzoRBC2L",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The five-letter candidates for h1 that can also start a listed v1 answer leave **CHESE** as the only fit. Then h2 must start with H, so **HELIX** fits; its second letter makes v1 start CH, and the crossings select **CHESS**.\n\nWith those letters fixed, v2 is **HERON**, v3 is **ELOPE**, v4 is **SISER**, and v5 is **EXERT**. Their crossings give h3 **EROSE**, h4 **SOPER**, and h5 **SNERT**.\n\nFINAL_BOARD:\nCHESE\nHELIX\nEROSE\nSOPER\nSNERT\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288350,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 3594,
+      "prompt_tokens": 943,
+      "total_tokens": 4537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 3408,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 98,
+        "engine_ttlt_ms": 38746,
+        "pre_inference_ms": 71,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 260,
+        "service_ttlt_ms": 38906,
+        "user_visible_ttft_ms": 189
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r5-dp0-prefill"
+    }
+  }
+}

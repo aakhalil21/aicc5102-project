@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 0,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "ecaab73d5c6a4dd0c86d147dde355fa9702e6c879e5f8fe1f5501e89fc23ee14",
+  "board": [
+    "AGEND",
+    "MOTOR",
+    "ARTSY",
+    "SALLE",
+    "SLEER"
+  ],
+  "path": [
+    {
+      "slot": "v1",
+      "word": "AMASS"
+    },
+    {
+      "slot": "h1",
+      "word": "AGEND"
+    },
+    {
+      "slot": "h3",
+      "word": "ARTSY"
+    },
+    {
+      "slot": "v3",
+      "word": "ETTLE"
+    },
+    {
+      "slot": "v5",
+      "word": "DRYER"
+    },
+    {
+      "slot": "v2",
+      "word": "GORAL"
+    },
+    {
+      "slot": "v4",
+      "word": "NOSLE"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 33,
+  "saved_responses": 33,
+  "input_tokens": 28883,
+  "output_tokens": 50846,
+  "total_tokens": 79729,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 550.5702428000222,
+  "this_execution_seconds": 551.3313733999967,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

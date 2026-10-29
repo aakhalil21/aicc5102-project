@@ -1,0 +1,116 @@
+{
+  "request_sha256": "0de16c8078e0528370fc18968b720eef773a6f90414fdd57966d78cad8c8e6a1",
+  "saved_at_utc": "2026-10-29T15:42:00.809492+00:00",
+  "request_seconds": 21.331583199993474,
+  "full_response": {
+    "id": "chatcmpl-EeMXzSEl40XWCJDYQv2nDHWz3yx0K",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The crossings determine the rows in sequence:\n\n- At h1, the second letter must be R because v2 is RESOW. FRAPE is the fitting candidate, and its first letter also allows v1 to be FROTE.\n- FROTE and RESOW then require h3 to begin OS and h4 to begin TO; the candidates are OSAGE and TOTEM. Their final crossings with v1 and v2 require h5 to be EWERY.\n- These fixed rows give v3 the pattern A _ A T E, which fits AMATE and sets h2’s third letter to M. v4 fits PAGER, setting h2’s fourth letter to A, and v5 fits ENEMY, setting its fifth letter to N. The resulting h2 is REMAN.\n\nFINAL_BOARD:\nFRAPE\nREMAN\nOSAGE\nTOTEM\nEWERY\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288499,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1715,
+      "prompt_tokens": 930,
+      "total_tokens": 2645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1514,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 12,
+        "engine_ttft_ms": 110,
+        "engine_ttlt_ms": 20703,
+        "pre_inference_ms": 122,
+        "service_tbt_ms": 12,
+        "service_ttft_ms": 299,
+        "service_ttlt_ms": 20887,
+        "user_visible_ttft_ms": 177
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r4-dp0-prefill"
+    }
+  }
+}

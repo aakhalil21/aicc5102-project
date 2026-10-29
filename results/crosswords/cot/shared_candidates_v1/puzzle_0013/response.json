@@ -1,0 +1,116 @@
+{
+  "request_sha256": "449abbab91d28eb93dfba78005013a89c8cc3a4832763e74fe88b8868d45ffad",
+  "saved_at_utc": "2026-10-29T15:43:07.905615+00:00",
+  "request_seconds": 48.272841900005005,
+  "full_response": {
+    "id": "chatcmpl-EeMYehOr3lcGa2YFkRL9bNASbX1nK",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The first column narrows the top two rows to either **GLADE/REMEX** with **GRUMP** or **GROAN**, or **BRUSH/BLADE** with **BEEFS** or **BLEAT**. The latter pair conflicts with the second-column candidates. **GROAN** would require row 3 to start with O, which no row-3 candidate does, so the first column is **GRUMP** and row 3 starts with U.\n\nThe second column then forces **LEVEL**, giving **GLADE** and **REMEX** in the first two rows and **UVULA** in the third. The remaining crossings force **MESAL** and **PLEYT**; they complete the vertical answers **AMUSE**, **DELAY**, and **EXALT**. Note that **PLEYT** is in the candidate list, but does not appear to fit the clue “A river boat.”\n\nFINAL_BOARD:\nGLADE\nREMEX\nUVULA\nMESAL\nPLEYT\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288540,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 4393,
+      "prompt_tokens": 935,
+      "total_tokens": 5328,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 4127,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 63,
+        "engine_ttlt_ms": 47192,
+        "pre_inference_ms": 287,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 517,
+        "service_ttlt_ms": 47640,
+        "user_visible_ttft_ms": 230
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r0-dp0-prefill"
+    }
+  }
+}
