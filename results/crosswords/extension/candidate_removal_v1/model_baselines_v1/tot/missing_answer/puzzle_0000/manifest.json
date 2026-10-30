@@ -1,0 +1,157 @@
+{
+  "algorithm": "beam search; model proposals and grouped model scoring",
+  "settings": {
+    "beam_width": 5,
+    "proposals_per_parent": 5,
+    "max_rounds": 10,
+    "max_requests": 60,
+    "max_completion_tokens": 16384,
+    "timeout_seconds": 240,
+    "automatic_retries": 0
+  },
+  "inputs": {
+    "clues": {
+      "h1": "An agendum; something to be done",
+      "h2": "An engine",
+      "h3": "Pretentious; flowery",
+      "h4": "A salon; a hall",
+      "h5": "To mock; to sneer",
+      "v1": "To heap",
+      "v2": "An Indian antelope",
+      "v3": "To intend; to plan; to devise; a nettle; to guess",
+      "v4": "A nozzle",
+      "v5": "Desiccator; more dry"
+    },
+    "candidates": {
+      "h1": [
+        "TASKS",
+        "GOALS",
+        "PLANS",
+        "CHORES",
+        "WORKS",
+        "DEEDS",
+        "ITEMS",
+        "LISTS",
+        "BRIEF"
+      ],
+      "h2": [
+        "MOTOR",
+        "POWER",
+        "DRIVE",
+        "DIESEL",
+        "STEAM",
+        "PUMPS",
+        "CRANK",
+        "GEARS",
+        "TURBN",
+        "MOTOR"
+      ],
+      "h3": [
+        "GRAND",
+        "ARTSY",
+        "SHOWY",
+        "ORNATE",
+        "FANCY",
+        "VAIN",
+        "PROUD",
+        "VOGUE",
+        "SWANK",
+        "LUXUS"
+      ],
+      "h4": [
+        "VENUE",
+        "SALLE",
+        "FORUM",
+        "ATRIA",
+        "LOBBY",
+        "PARLS",
+        "COURT",
+        "MALLS",
+        "MALL",
+        "LOBBY"
+      ],
+      "h5": [
+        "JEER",
+        "SCOFF",
+        "SLEER",
+        "DERIS",
+        "SNEER",
+        "SCORN",
+        "DERID",
+        "GIBES",
+        "GIBED",
+        "FLOUT"
+      ],
+      "v1": [
+        "AMASS",
+        "STACK",
+        "HOARD",
+        "PILE",
+        "STORE",
+        "HEAPS",
+        "MASSY",
+        "GATHE",
+        "LUMPS",
+        "MOUND"
+      ],
+      "v2": [
+        "NILGA",
+        "GORAL",
+        "ELAND",
+        "LEPUS",
+        "GAZAL",
+        "KUDU",
+        "ORYX",
+        "GNU",
+        "IMPS",
+        "CARB"
+      ],
+      "v3": [
+        "SCHEME",
+        "DESIGN",
+        "ETTLE",
+        "NETTLE",
+        "STING",
+        "WILES",
+        "PLANS",
+        "IDEAS",
+        "PLOTS",
+        "COCKS"
+      ],
+      "v4": [
+        "SPOUT",
+        "NOSLE",
+        "SNOUT",
+        "MOUTH",
+        "NOSTR",
+        "PORTS",
+        "INLET",
+        "VENTS",
+        "OUTLT",
+        "BEAKS"
+      ],
+      "v5": [
+        "DRIER",
+        "ARID",
+        "SERE",
+        "PARCH",
+        "DRYER",
+        "WRING",
+        "DREAR",
+        "SEAR",
+        "PALL",
+        "LACK"
+      ]
+    }
+  },
+  "proposal_prompt": "Solve a 5x5 crossword using the supplied clues and candidate lists.\nh1..h5 are rows top to bottom; v1..v5 are columns left to right.\nUnderscores are empty cells.\n\nPropose up to five promising alternative NEXT placements.\nEach alternative places ONE word in ONE slot with at least one empty cell.\nUse only five-letter uppercase ASCII words from that slot's candidate list.\nEvery existing crossing letter must agree; never overwrite a filled letter.\nDuplicates and wrong-length candidate entries may occur.\nWords may repeat across different slots.\n\nReturn only JSON:\n{\"placements\": [{\"slot\": \"h1\", \"word\": \"ABCDE\"}]}\n\nReplace the example with your actual choices.\nDo not return a whole solution or multiple sequential moves.\nIf no placement is available, return {\"placements\": []}.",
+  "value_prompt": "Evaluate partial 5x5 crossword boards using the supplied clues and\ncandidate lists. h1..h5 are rows; v1..v5 are columns.\nUnderscores are unknown letters.\n\nFor EACH supplied board ID, estimate how promising it is for reaching\na complete grid whose ten words belong to the corresponding candidate\nlists and whose crossing letters agree.\n\nUse an integer score from 0 to 100:\n0 = appears impossible to complete;\n100 = complete and consistent, or extremely promising.\nConsider remaining candidate compatibility, crossings, and clue fit.\nDo not reward a board merely for having more filled cells.\nDo not solve by returning a replacement board.\n\nReturn only JSON:\n{\"scores\": [{\"id\": 0, \"score\": 75}, {\"id\": 1, \"score\": 20}]}\n\nInclude every supplied ID exactly once.",
+  "deployment": "gpt-6-luna-2",
+  "api_version": "2024-12-01-preview",
+  "endpoint": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+  "generation_parameters": "provider defaults except recorded token limit",
+  "legality": "Reject illegal placements; no reference-based pruning",
+  "terminal_policy": "First candidate-consistent complete generated board",
+  "score_policy": "Stable descending score; retain width 5, including zeros",
+  "parser_version": 1
+}

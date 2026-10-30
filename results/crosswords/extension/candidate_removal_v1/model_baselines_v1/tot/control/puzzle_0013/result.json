@@ -1,0 +1,60 @@
+{
+  "puzzle_id": 13,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "fa4921447bb4ec82faa088aeb4fe54ab0dcf00b3e4591b8c334a79679d846dbb",
+  "board": [
+    "GLADE",
+    "REMEX",
+    "UVULA",
+    "MESAL",
+    "PLEYT"
+  ],
+  "path": [
+    {
+      "slot": "h2",
+      "word": "REMEX"
+    },
+    {
+      "slot": "h1",
+      "word": "GLADE"
+    },
+    {
+      "slot": "v2",
+      "word": "LEVEL"
+    },
+    {
+      "slot": "h3",
+      "word": "UVULA"
+    },
+    {
+      "slot": "h4",
+      "word": "MESAL"
+    },
+    {
+      "slot": "h5",
+      "word": "PLEYT"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 31,
+  "saved_responses": 31,
+  "input_tokens": 25954,
+  "output_tokens": 45411,
+  "total_tokens": 71365,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 412.0101839999843,
+  "this_execution_seconds": 412.4929437999963,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

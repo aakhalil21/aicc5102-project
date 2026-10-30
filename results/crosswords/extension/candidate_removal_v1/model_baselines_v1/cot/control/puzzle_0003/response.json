@@ -1,0 +1,116 @@
+{
+  "request_sha256": "e046d7e03270164e3547d66ea9a9d0014e9b90c8718b172fb10c591ed79c4f6e",
+  "saved_at_utc": "2026-10-30T09:55:42.766776+00:00",
+  "request_seconds": 17.113073399988934,
+  "full_response": {
+    "id": "chatcmpl-EedcT3ghXl1qrDiLTYpjLbLTDXBi6",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "h1 is **CANIS**, the genus containing dogs and wolves. Its first letters constrain the columns: v1 begins with C, v2 with A, v3 with N, v4 with I, and v5 with S. The matching candidates are **CORPS**, **ARARA**, **NOMOS**, **ICENI**, and either **SHINE** or **SHEEN**.\n\nReading the crossings, h2 becomes **OROCH**, a candidate for an Altaic language. h3 must be **RAMEE**; that requires the third letter of v5 to be E, so v5 is **SHEEN**, not SHINE. The remaining crossings give h4 **PRONE** and h5 **SASIN**. These rows reproduce all five selected column answers.\n\nFINAL_BOARD:\nCANIS\nOROCH\nRAMEE\nPRONE\nSASIN\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354125,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1078,
+      "prompt_tokens": 959,
+      "total_tokens": 2037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 874,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 14,
+        "engine_ttft_ms": 851,
+        "engine_ttlt_ms": 16354,
+        "pre_inference_ms": 127,
+        "service_tbt_ms": 14,
+        "service_ttft_ms": 1025,
+        "service_ttlt_ms": 16529,
+        "user_visible_ttft_ms": 898
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r7-dp0-prefill"
+    }
+  }
+}

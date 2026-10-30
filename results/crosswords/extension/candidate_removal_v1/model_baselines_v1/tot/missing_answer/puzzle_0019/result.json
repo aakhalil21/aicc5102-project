@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 19,
+  "outcome": "NO_CANDIDATES",
+  "error": null,
+  "manifest_sha256": "5b1fbeaf865bbcd62c2d782742552d1eaa3a1e55307fa1d725b4b030b29a663e",
+  "board": [
+    "PRESS",
+    "SIMAR",
+    "SCISE",
+    "SENSE",
+    "TREAD"
+  ],
+  "path": [
+    {
+      "slot": "h1",
+      "word": "PRESS"
+    },
+    {
+      "slot": "h5",
+      "word": "TREAD"
+    },
+    {
+      "slot": "v2",
+      "word": "RICER"
+    },
+    {
+      "slot": "v1",
+      "word": "PSSST"
+    },
+    {
+      "slot": "h2",
+      "word": "SIMAR"
+    },
+    {
+      "slot": "h3",
+      "word": "SCISE"
+    },
+    {
+      "slot": "h4",
+      "word": "SENSE"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": false,
+    "letter_accuracy": 0.88,
+    "word_accuracy": 0.6,
+    "puzzle_correct": false,
+    "error": null
+  },
+  "attempted_requests": 40,
+  "saved_responses": 40,
+  "input_tokens": 34218,
+  "output_tokens": 62736,
+  "total_tokens": 96954,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 537.9855380999506,
+  "this_execution_seconds": 538.6285837999894,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

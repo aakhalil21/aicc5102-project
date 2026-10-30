@@ -1,0 +1,116 @@
+{
+  "request_sha256": "95f0bdf36f68e5f80eeb07de59bcb8e0443ba5acc0bba99340daa91c037a254c",
+  "saved_at_utc": "2026-10-30T09:59:47.933135+00:00",
+  "request_seconds": 16.681403099995805,
+  "full_response": {
+    "id": "chatcmpl-EedgRgQo4hjCO87NCxp0xL23LfscA",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "1. The clue “A Tibetan wild horse” points to **KIANG** for v1. That fixes the first letter of each row as K, I, A, N, G.\n2. Those letters narrow the row candidates: h1 **KESAR**, h2 **INTRO**, h3 **ATIMY**, h4 **NAVEL**, and h5 **GLEDE**.\n3. The resulting columns are **ENTAL**, **STIVE**, **ARMED**, and **ROYLE** for v2–v5. Each matches its candidate list and clue, confirming all crossings.\n\nFINAL_BOARD:\nKESAR\nINTRO\nATIMY\nNAVEL\nGLEDE\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354371,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1231,
+      "prompt_tokens": 946,
+      "total_tokens": 2177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1068,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 13,
+        "engine_ttft_ms": 123,
+        "engine_ttlt_ms": 16074,
+        "pre_inference_ms": 87,
+        "service_tbt_ms": 13,
+        "service_ttft_ms": 277,
+        "service_ttlt_ms": 16211,
+        "user_visible_ttft_ms": 190
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r7-dp0-prefill"
+    }
+  }
+}

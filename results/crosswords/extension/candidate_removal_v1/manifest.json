@@ -1,0 +1,38 @@
+{
+  "experiment": "crossword-candidate-removal-v1",
+  "puzzle_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "baseline_inputs_sha256": "dc59d02ab01212027eeed6229e181fd67b94d9bbe1b4e5457942c05824020b4d",
+  "condition_sha256": {
+    "original": "dc59d02ab01212027eeed6229e181fd67b94d9bbe1b4e5457942c05824020b4d",
+    "missing_answer": "14854c24f213eb6bb35fce2c9d85d97c5aba2ed6993c6fdf5ed75aeafde5a326",
+    "control": "48e77177297e98c902a9e3a245fd534cdadda98d5f0ac2c1f91aff48f044ca86"
+  },
+  "selection_policy": "First eligible slot in h1..h5,v1..v5 order. Eligibility requires at least one reference occurrence and enough five-letter ASCII non-reference entries for matched entry-count removal.",
+  "missing_answer_policy": "Remove every reference-word occurrence from the selected slot.",
+  "control_policy": "Remove the same number of entries from the same slot, using the first eligible five-letter non-reference entries in list order.",
+  "preservation_policy": "Preserve all other entries, ordering, clues and puzzle IDs.",
+  "qualification": "Control matches removed entry count and word length, not necessarily the number of distinct words removed; unique-word counts are audited.",
+  "reference_usage": "References used for experimental input construction and evaluation only. Do not provide audit.json to a solver or model.",
+  "outcome_interpretation": "Missing-answer inputs exclude the exact reference grid. Alternative candidate-consistent grids may still exist. Resource limits and empty model proposals do not prove unsolvability."
+}

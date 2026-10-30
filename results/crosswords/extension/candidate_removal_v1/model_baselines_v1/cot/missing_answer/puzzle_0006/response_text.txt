@@ -1,0 +1,11 @@
+The top row’s first letter must match the first letter of a v1 candidate, and its last letter must match the first letter of a v5 candidate. Among the h1 candidates, only **CATCH** satisfies both conditions: it starts with C and ends with H. That forces v1 to be **CROAK**, so the remaining rows must start with R, O, A, and K.
+
+The only h2, h3, h4, and h5 candidates with those starting letters are **RIMER**, **OMBRE**, **AMATE**, and **KARST**. Their second letters, together with CATCH, spell **AIMMA** down v2. No five-letter v2 candidate is AIMMA, so the supplied constraints have no complete solution.
+
+FINAL_BOARD:
+CATCH
+R____
+O____
+A____
+K____
+END_BOARD

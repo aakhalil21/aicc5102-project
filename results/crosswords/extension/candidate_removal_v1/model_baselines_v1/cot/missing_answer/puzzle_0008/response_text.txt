@@ -1,0 +1,15 @@
+After ignoring entries that are not five letters, the crossing constraints produce a contradiction:
+
+- At row 4, column 1, the valid vertical candidates allow only **M**, **L**, or **A**. Among the horizontal candidates for h4, only **MANSE** starts with one of those letters, so h4 must be **MANSE**.
+- That makes the fourth letter of v1 **M**. Of its five-letter candidates, only **DUOMO** has M in that position.
+- **DUOMO** makes the first letter of h1 **D**, but none of h1’s candidates starts with D.
+
+So the supplied candidate lists do not permit a complete grid.
+
+FINAL_BOARD:
+_____
+_____
+_____
+_____
+_____
+END_BOARD

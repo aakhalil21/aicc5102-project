@@ -1,0 +1,116 @@
+{
+  "request_sha256": "f3a97030f35adbe7fd8485859ff2c150dd0dc31b5591c63a2333c42d24db3eff",
+  "saved_at_utc": "2026-10-30T09:55:02.416209+00:00",
+  "request_seconds": 24.380264699982945,
+  "full_response": {
+    "id": "chatcmpl-EedbiumYQng9uFyyjHCV2iMrV92pV",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The five-letter candidates that fit the horizontal clues are **AREFY** (“to dry up”), **REVIE** (“to bandy words”), **IGALA**, and **SEDER**. Together, their letters give the first four letters of the columns:\n\n- v1: ARIS → **ARISE**\n- v2: REGE → **REGET**\n- v3: EVAD → **EVADE**\n- v4: FILE → **FILER**\n- v5: YEAR → **YEARN**\n\nThose column candidates require the bottom row to be **ETERN**, which fits the clue “Eternal, everlasting.”\n\nFINAL_BOARD:\nAREFY\nREVIE\nIGALA\nSEDER\nETERN\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354078,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1479,
+      "prompt_tokens": 922,
+      "total_tokens": 2401,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1309,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 16,
+        "engine_ttft_ms": 358,
+        "engine_ttlt_ms": 23344,
+        "pre_inference_ms": 82,
+        "service_tbt_ms": 16,
+        "service_ttft_ms": 587,
+        "service_ttlt_ms": 23549,
+        "user_visible_ttft_ms": 505
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r5-dp0-prefill"
+    }
+  }
+}

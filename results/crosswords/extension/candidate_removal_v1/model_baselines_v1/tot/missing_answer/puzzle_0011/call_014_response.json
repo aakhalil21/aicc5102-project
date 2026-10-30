@@ -1,0 +1,104 @@
+{
+  "request_seconds": 68.02633079999941,
+  "full_response": {
+    "id": "chatcmpl-Eeizx0te6Iz771NaYOhdDlzLSlqvH",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"scores\":[{\"id\":0,\"score\":12},{\"id\":1,\"score\":15},{\"id\":2,\"score\":42},{\"id\":3,\"score\":42},{\"id\":4,\"score\":44},{\"id\":5,\"score\":23},{\"id\":6,\"score\":10},{\"id\":7,\"score\":18},{\"id\":8,\"score\":20},{\"id\":9,\"score\":20},{\"id\":10,\"score\":20},{\"id\":11,\"score\":23},{\"id\":12,\"score\":22},{\"id\":13,\"score\":21},{\"id\":14,\"score\":32},{\"id\":15,\"score\":21},{\"id\":16,\"score\":20},{\"id\":17,\"score\":32},{\"id\":18,\"score\":14},{\"id\":19,\"score\":5}]}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_result": {
+          "error": {
+            "code": "content_filter_error",
+            "message": "The contents are not filtered"
+          }
+        },
+        "content_filter_results": {
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          }
+        }
+      }
+    ],
+    "created": 1793374801,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 7509,
+      "prompt_tokens": 1361,
+      "total_tokens": 8870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 7249,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1358,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 9,
+        "engine_ttft_ms": 91,
+        "engine_ttlt_ms": 66214,
+        "pre_inference_ms": 142,
+        "service_tbt_ms": 9,
+        "service_ttft_ms": 636,
+        "service_ttlt_ms": 66753,
+        "user_visible_ttft_ms": 494
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025045739-63c54a48-prefill-r7-dp0-prefill"
+    }
+  }
+}

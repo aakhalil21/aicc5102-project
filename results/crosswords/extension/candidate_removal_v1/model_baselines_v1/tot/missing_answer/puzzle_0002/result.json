@@ -1,0 +1,72 @@
+{
+  "puzzle_id": 2,
+  "outcome": "NO_CANDIDATES",
+  "error": null,
+  "manifest_sha256": "f1f97a734c4b4b3dca8e496eda83cdd3b2b2de4a0ed0cbf4f93610b3d04709c1",
+  "board": [
+    "BEBOP",
+    "URENA",
+    "FRIAR",
+    "FONGE",
+    "ORGAL"
+  ],
+  "path": [
+    {
+      "slot": "h2",
+      "word": "URENA"
+    },
+    {
+      "slot": "v3",
+      "word": "BEING"
+    },
+    {
+      "slot": "h3",
+      "word": "FRIAR"
+    },
+    {
+      "slot": "h4",
+      "word": "FONGE"
+    },
+    {
+      "slot": "h5",
+      "word": "ORGAL"
+    },
+    {
+      "slot": "v1",
+      "word": "BUFFO"
+    },
+    {
+      "slot": "v2",
+      "word": "ERROR"
+    },
+    {
+      "slot": "v5",
+      "word": "PAREL"
+    },
+    {
+      "slot": "v4",
+      "word": "ONAGA"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": false,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 50,
+  "saved_responses": 50,
+  "input_tokens": 42704,
+  "output_tokens": 86771,
+  "total_tokens": 129475,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 780.5842958000139,
+  "this_execution_seconds": 781.4319781000086,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

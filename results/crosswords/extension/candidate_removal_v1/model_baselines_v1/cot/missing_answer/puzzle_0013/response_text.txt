@@ -1,0 +1,16 @@
+The crossing constraints are inconsistent:
+
+- The second letter of h1 must match the first letter of v2. Among the five-letter candidates, that leaves h1 as **GROVE, GREEN, BRUSH, TREES,** or **THICK**.
+- The first letter of h1 must also match the first letter of v1. No v1 candidate starts with **T**, so **TREES** and **THICK** are eliminated.
+- For **GROVE, GREEN,** or **BRUSH**, the second letter is **R**, so v2 must start with **R**. The only five-letter v2 candidate that does is **RIGHT**.
+- In **RIGHT**, the fourth letter is **H**, requiring the second letter of h4 to be **H**. No five-letter h4 candidate has **H** as its second letter.
+
+So there is no complete grid satisfying all the candidate lists.
+
+FINAL_BOARD:
+_____
+_____
+_____
+_____
+_____
+END_BOARD

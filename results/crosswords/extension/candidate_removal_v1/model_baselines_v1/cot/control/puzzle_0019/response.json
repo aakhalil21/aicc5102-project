@@ -1,0 +1,116 @@
+{
+  "request_sha256": "992321a8a6389fa521eb88754300e41a73d007247a5105052f4dd6d6932e1eb7",
+  "saved_at_utc": "2026-10-30T10:01:08.241076+00:00",
+  "request_seconds": 16.6197982999729,
+  "full_response": {
+    "id": "chatcmpl-EedhjQB5tn3EcSomLZKknDM6aDrZe",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The five-letter column candidates strongly identify several entries. The rice processor in v2 is **RICER**, fixing the second letters of the rows as R-I-C-E-R. This leaves **SIMAR** for h2 and **SCISE** for h3 among the matching five-letter candidates.\n\nThe “chased up a tree” clue gives **TREED** for v5. Its letters require h1 to end in T and h4 to end in E. The row candidates that fit are **PRINT** for h1 and **SENSE** for h4. The tire-ridge/walk-heavily clue fits **TREAD** for h5.\n\nThe completed crossings confirm the choices: v1 is **PSSST**, v2 **RICER**, v3 **IMINE**, v4 **NASSA**, and v5 **TREED**.\n\nFINAL_BOARD:\nPRINT\nSIMAR\nSCISE\nSENSE\nTREAD\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354451,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1411,
+      "prompt_tokens": 963,
+      "total_tokens": 2374,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1194,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 199,
+        "engine_ttlt_ms": 16008,
+        "pre_inference_ms": 89,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 334,
+        "service_ttlt_ms": 16140,
+        "user_visible_ttft_ms": 244
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r3-dp0-prefill"
+    }
+  }
+}

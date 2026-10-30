@@ -1,0 +1,3081 @@
+[
+  {
+    "round": 1,
+    "candidate_count": 5,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ERUCT",
+          "_____",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "_____",
+          "PLACE",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "PLACE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_____",
+          "_____",
+          "ALERT",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "DIPSO",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "_____",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      0,
+      4,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "round": 2,
+    "candidate_count": 24,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ERUCT",
+          "L____",
+          "U____",
+          "D____",
+          "E____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "ERUCT",
+          "_E___",
+          "_W___",
+          "_I___",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "ERUCT",
+          "__N__",
+          "__A__",
+          "__P__",
+          "__T__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "ERUCT",
+          "___U_",
+          "___R_",
+          "___S_",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "ERUCT",
+          "____E",
+          "____N",
+          "____O",
+          "____R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 5,
+        "board": [
+          "ERUCT",
+          "_____",
+          "_____",
+          "_____",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 6,
+        "board": [
+          "_____",
+          "PLACE",
+          "_____",
+          "_____",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h2",
+            "word": "PLACE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 7,
+        "board": [
+          "_____",
+          "_____",
+          "ALERT",
+          "_____",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 8,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "DIPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 9,
+        "board": [
+          "____T",
+          "____E",
+          "____N",
+          "____O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 10,
+        "board": [
+          "ERUCT",
+          "PLACE",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "PLACE"
+          },
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 11,
+        "board": [
+          "_____",
+          "PLACE",
+          "ALERT",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "PLACE"
+          },
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 12,
+        "board": [
+          "_____",
+          "PLACE",
+          "_____",
+          "DIPSO",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "PLACE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 13,
+        "board": [
+          "____T",
+          "PLACE",
+          "____N",
+          "____O",
+          "____R"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "PLACE"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "E____",
+          "V____",
+          "ALERT",
+          "D____",
+          "E____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 15,
+        "board": [
+          "__I__",
+          "__N__",
+          "ALERT",
+          "__P__",
+          "__T__"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          },
+          {
+            "slot": "v3",
+            "word": "INEPT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 16,
+        "board": [
+          "___C_",
+          "___U_",
+          "ALERT",
+          "___S_",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 17,
+        "board": [
+          "ERUCT",
+          "_____",
+          "ALERT",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          },
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 18,
+        "board": [
+          "_____",
+          "_____",
+          "ALERT",
+          "DIPSO",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 19,
+        "board": [
+          "E____",
+          "L____",
+          "U____",
+          "DIPSO",
+          "E____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 20,
+        "board": [
+          "_R___",
+          "_E___",
+          "_W___",
+          "DIPSO",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 21,
+        "board": [
+          "__I__",
+          "__N__",
+          "__E__",
+          "DIPSO",
+          "__T__"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v3",
+            "word": "INEPT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 22,
+        "board": [
+          "___C_",
+          "___U_",
+          "___R_",
+          "DIPSO",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 23,
+        "board": [
+          "____T",
+          "____E",
+          "____N",
+          "DIPSO",
+          "____R"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": 3,
+    "candidate_count": 19,
+    "rejected_placements": 2,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W___",
+          "_I___",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 94
+      },
+      {
+        "id": 1,
+        "board": [
+          "ERUCT",
+          "_E___",
+          "_W___",
+          "DIPSO",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 2,
+        "board": [
+          "ERUCT",
+          "_E___",
+          "_W___",
+          "_I___",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 3,
+        "board": [
+          "ERUCT",
+          "LE___",
+          "UW___",
+          "DI___",
+          "EN___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "ERUCT",
+          "_E__E",
+          "_W__N",
+          "_I__O",
+          "_N__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 5,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "__A__",
+          "__P__",
+          "__T__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 91
+      },
+      {
+        "id": 6,
+        "board": [
+          "ERUCT",
+          "__N__",
+          "ALARM",
+          "__P__",
+          "__T__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "h3",
+            "word": "ALARM"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 7,
+        "board": [
+          "ERUCT",
+          "__N__",
+          "__A__",
+          "DIPSO",
+          "__T__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 8,
+        "board": [
+          "ERUCT",
+          "__N__",
+          "__A__",
+          "__P__",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 9,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "___R_",
+          "___S_",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 93
+      },
+      {
+        "id": 10,
+        "board": [
+          "ERUCT",
+          "___U_",
+          "ALERT",
+          "___S_",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h3",
+            "word": "ALERT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 11,
+        "board": [
+          "ERUCT",
+          "___U_",
+          "___R_",
+          "DIPSO",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 12,
+        "board": [
+          "ERUCT",
+          "___U_",
+          "___R_",
+          "___S_",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 13,
+        "board": [
+          "ERUCT",
+          "L__U_",
+          "U__R_",
+          "D__S_",
+          "E__E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "____N",
+          "____O",
+          "____R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 93
+      },
+      {
+        "id": 15,
+        "board": [
+          "ERUCT",
+          "____E",
+          "AWARN",
+          "____O",
+          "____R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 93
+      },
+      {
+        "id": 16,
+        "board": [
+          "ERUCT",
+          "____E",
+          "____N",
+          "DIPSO",
+          "____R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 17,
+        "board": [
+          "ERUCT",
+          "____E",
+          "____N",
+          "____O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 18,
+        "board": [
+          "ERUCT",
+          "L____",
+          "U____",
+          "D____",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      4,
+      0,
+      9,
+      14,
+      15
+    ]
+  },
+  {
+    "round": 4,
+    "candidate_count": 22,
+    "rejected_placements": 1,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ERUCT",
+          "_E__E",
+          "_W__N",
+          "_I__O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 1,
+        "board": [
+          "ERUCT",
+          "VE__E",
+          "AW__N",
+          "DI__O",
+          "EN__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 2,
+        "board": [
+          "ERUCT",
+          "LE__E",
+          "UW__N",
+          "DI__O",
+          "EN__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "ERUCT",
+          "_EN_E",
+          "_WA_N",
+          "_IP_O",
+          "_NT_R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 4,
+        "board": [
+          "ERUCT",
+          "_E_UE",
+          "_W_RN",
+          "_I_SO",
+          "_N_ER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 5,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W___",
+          "DIPSO",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 6,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W___",
+          "_I___",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 7,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AW___",
+          "DI___",
+          "EN___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 8,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W_R_",
+          "_I_S_",
+          "_N_E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 9,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W__N",
+          "_I__O",
+          "_N__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 10,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AWARN",
+          "___S_",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 11,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "___R_",
+          "DIPSO",
+          "___E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 12,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "___R_",
+          "___S_",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 13,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "A__R_",
+          "D__S_",
+          "E__E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 14,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "A___N",
+          "D___O",
+          "E___R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 15,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "__A_N",
+          "__P_O",
+          "__T_R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 16,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "___RN",
+          "___SO",
+          "___ER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 17,
+        "board": [
+          "ERUCT",
+          "V___E",
+          "AWARN",
+          "D___O",
+          "E___R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 18,
+        "board": [
+          "ERUCT",
+          "_E__E",
+          "AWARN",
+          "_I__O",
+          "_N__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 19,
+        "board": [
+          "ERUCT",
+          "__N_E",
+          "AWARN",
+          "__P_O",
+          "__T_R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 20,
+        "board": [
+          "ERUCT",
+          "___UE",
+          "AWARN",
+          "___SO",
+          "___ER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 21,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AWARN",
+          "____O",
+          "____R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 95
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": 5,
+    "candidate_count": 22,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W__N",
+          "_I__O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 1,
+        "board": [
+          "ERUCT",
+          "_E__E",
+          "AWARN",
+          "_I__O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 2,
+        "board": [
+          "ERUCT",
+          "_E__E",
+          "_W__N",
+          "DIPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 3,
+        "board": [
+          "ERUCT",
+          "VE__E",
+          "AW__N",
+          "DI__O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 4,
+        "board": [
+          "ERUCT",
+          "_EN_E",
+          "_WA_N",
+          "_IP_O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 5,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AW__N",
+          "DI__O",
+          "EN__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 6,
+        "board": [
+          "ERUCT",
+          "VE__E",
+          "AWARN",
+          "DI__O",
+          "EN__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 7,
+        "board": [
+          "ERUCT",
+          "VE__E",
+          "AW__N",
+          "DIPSO",
+          "EN__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 8,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_WA_N",
+          "_IP_O",
+          "_NT_R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 9,
+        "board": [
+          "ERUCT",
+          "_EN_E",
+          "AWARN",
+          "_IP_O",
+          "_NT_R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 10,
+        "board": [
+          "ERUCT",
+          "_EN_E",
+          "_WA_N",
+          "DIPSO",
+          "_NT_R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 11,
+        "board": [
+          "ERUCT",
+          "VEN_E",
+          "AWA_N",
+          "DIP_O",
+          "ENT_R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 12,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W_RN",
+          "_I_SO",
+          "_N_ER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 13,
+        "board": [
+          "ERUCT",
+          "_E_UE",
+          "AWARN",
+          "_I_SO",
+          "_N_ER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 14,
+        "board": [
+          "ERUCT",
+          "_E_UE",
+          "_W_RN",
+          "DIPSO",
+          "_N_ER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 15,
+        "board": [
+          "ERUCT",
+          "_E_UE",
+          "_W_RN",
+          "_I_SO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 16,
+        "board": [
+          "ERUCT",
+          "LE_UE",
+          "UW_RN",
+          "DI_SO",
+          "EN_ER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 17,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AWARN",
+          "DIPSO",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 18,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AW___",
+          "DIPSO",
+          "EN___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 19,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_WA__",
+          "DIPSO",
+          "_NT__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 20,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W_R_",
+          "DIPSO",
+          "_N_E_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 21,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W__N",
+          "DIPSO",
+          "_N__R"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          }
+        ],
+        "score": 96
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 6,
+    "candidate_count": 15,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AWARN",
+          "_I__O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W__N",
+          "DIPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "AW__N",
+          "DI__O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_WA_N",
+          "_IP_O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "ERUCT",
+          "VENUE",
+          "_W_RN",
+          "_I_SO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h2",
+            "word": "VENUE"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 5,
+        "board": [
+          "ERUCT",
+          "_E__E",
+          "AWARN",
+          "DIPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 6,
+        "board": [
+          "ERUCT",
+          "VE__E",
+          "AWARN",
+          "DI__O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 7,
+        "board": [
+          "ERUCT",
+          "_EN_E",
+          "AWARN",
+          "_IP_O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h3",
+            "word": "AWARN"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 8,
+        "board": [
+          "ERUCT",
+          "VE__E",
+          "AW__N",
+          "DIPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 9,
+        "board": [
+          "ERUCT",
+          "_EN_E",
+          "_WA_N",
+          "DIPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 10,
+        "board": [
+          "ERUCT",
+          "_E_UE",
+          "_W_RN",
+          "DIPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "h4",
+            "word": "DIPSO"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 11,
+        "board": [
+          "ERUCT",
+          "VEN_E",
+          "AWA_N",
+          "DIP_O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 12,
+        "board": [
+          "ERUCT",
+          "VE_UE",
+          "AW_RN",
+          "DI_SO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "v1",
+            "word": "EVADE"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 13,
+        "board": [
+          "ERUCT",
+          "LEN_E",
+          "UWA_N",
+          "DIP_O",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "v1",
+            "word": "ELUDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "ERUCT",
+          "_ENUE",
+          "_WARN",
+          "_IPSO",
+          "ENTER"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ERUCT"
+          },
+          {
+            "slot": "v2",
+            "word": "REWIN"
+          },
+          {
+            "slot": "v5",
+            "word": "TENOR"
+          },
+          {
+            "slot": "h5",
+            "word": "ENTER"
+          },
+          {
+            "slot": "v3",
+            "word": "UNAPT"
+          },
+          {
+            "slot": "v4",
+            "word": "CURSE"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 7,
+    "candidate_count": 1,
+    "rejected_placements": 0,
+    "terminal_board": [
+      "ERUCT",
+      "VENUE",
+      "AWARN",
+      "DIPSO",
+      "ENTER"
+    ]
+  }
+]

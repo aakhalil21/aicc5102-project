@@ -1,0 +1,116 @@
+{
+  "request_sha256": "b3c6ed4c174faf33609cd9412769dbbe6f2f1f04978d27e7663bc67f9d62cbf0",
+  "saved_at_utc": "2026-10-30T09:59:31.236492+00:00",
+  "request_seconds": 32.79645530000562,
+  "full_response": {
+    "id": "chatcmpl-EedfuNnCDfqLMCT7mqZigq3A1Yc9M",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The crossings determine the rows in sequence:\n\n1. For **h1**, the crossing letters fit **GUANG**: its letters begin candidate columns **GUARA**, **UNBIT**, **ALANT**, **NASSA**, and **GWEEP**.\n2. With those columns, **h2** must have **U** in position 1, **N** in position 2, and **A** in position 4. The matching candidate is **UNLAW**.\n3. The third letters of the columns now give **A** in position 3 of **h3**; with **S** in position 4, the fitting reduction clue answer is **ABASE**.\n4. The crossings give **RINS_** for **h4**, which fits **RINSE**.\n5. The final column letters give **ATTAP** for **h5**, the nipa palm.\n\nThe resulting columns are **GUARA**, **UNBIT**, **ALANT**, **NASSA**, and **GWEEP**, all on their candidate lists.\n\nFINAL_BOARD:\nGUANG\nUNLAW\nABASE\nRINSE\nATTAP\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354338,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 2830,
+      "prompt_tokens": 952,
+      "total_tokens": 3782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2560,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 107,
+        "engine_ttlt_ms": 32212,
+        "pre_inference_ms": 77,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 229,
+        "service_ttlt_ms": 32330,
+        "user_visible_ttft_ms": 152
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r3-dp0-prefill"
+    }
+  }
+}

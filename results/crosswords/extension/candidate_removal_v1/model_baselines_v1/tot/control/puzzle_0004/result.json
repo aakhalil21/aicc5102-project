@@ -1,0 +1,60 @@
+{
+  "puzzle_id": 4,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "556254467d288ec3272028ee9cd9d27e2da03583bbf4a9788a7b97dd12b18e3b",
+  "board": [
+    "CHESE",
+    "HELIX",
+    "EROSE",
+    "SOPER",
+    "SNERT"
+  ],
+  "path": [
+    {
+      "slot": "v1",
+      "word": "CHESS"
+    },
+    {
+      "slot": "h1",
+      "word": "CHESE"
+    },
+    {
+      "slot": "v5",
+      "word": "EXERT"
+    },
+    {
+      "slot": "v3",
+      "word": "ELOPE"
+    },
+    {
+      "slot": "v2",
+      "word": "HERON"
+    },
+    {
+      "slot": "v4",
+      "word": "SISER"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 30,
+  "saved_responses": 30,
+  "input_tokens": 25554,
+  "output_tokens": 51698,
+  "total_tokens": 77252,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 454.4909841000044,
+  "this_execution_seconds": 455.2664697,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}
