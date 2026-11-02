@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the following logical reasoning question.\n\nUse only the facts and rules provided. Do not use outside knowledge.\nReason step by step and explain which rules support your conclusion.\nPay attention to explicit negation, such as \"not bony\".\n\nFacts and rules:\nLepidopterans are insects. Every animal is multicellular. Each insect is an arthropod. Each invertebrate is an animal. Insects are six-legged. Arthropods are small. Arthropods are invertebrates. Each butterfly is a lepidopteran. Whales are not small. Polly is a lepidopteran.\n\nQuestion:\nTrue or false: Polly is not small.\n\nReturn your response as a JSON object with exactly these keys:\n{\n  \"reasoning\": [\"step 1\", \"step 2\"],\n  \"answer\": \"TRUE\"\n}\n\nThe answer must be either \"TRUE\" or \"FALSE\".\nThe example answer above shows the format only.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}

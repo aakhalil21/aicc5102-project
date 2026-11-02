@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the logical reasoning question using only the given facts and rules.\n\nFacts and rules:\nArthropods are invertebrates. Invertebrates are animals. Each arthropod is not bony. Animals are multicellular. Each insect is six-legged. Lepidopterans are insects. Every butterfly is a lepidopteran. Each whale is bony. Insects are arthropods. Max is a lepidopteran.\n\nQuestion:\nTrue or false: Max is not bony.\n\nThe rules are numbered below. Use these rule IDs in your proof:\n[\n  {\n    \"rule_id\": 0,\n    \"rule\": \"Arthropods are invertebrates\"\n  },\n  {\n    \"rule_id\": 1,\n    \"rule\": \"Invertebrates are animals\"\n  },\n  {\n    \"rule_id\": 2,\n    \"rule\": \"Each arthropod is not bony\"\n  },\n  {\n    \"rule_id\": 3,\n    \"rule\": \"Animals are multicellular\"\n  },\n  {\n    \"rule_id\": 4,\n    \"rule\": \"Each insect is six-legged\"\n  },\n  {\n    \"rule_id\": 5,\n    \"rule\": \"Lepidopterans are insects\"\n  },\n  {\n    \"rule_id\": 6,\n    \"rule\": \"Every butterfly is a lepidopteran\"\n  },\n  {\n    \"rule_id\": 7,\n    \"rule\": \"Each whale is bony\"\n  },\n  {\n    \"rule_id\": 8,\n    \"rule\": \"Insects are arthropods\"\n  }\n]\n\nInstructions:\n- Reason step by step.\n- Apply one rule per proof step.\n- If the query is true, prove the statement in the query.\n- If the query is false, prove its explicit opposite.\n- Do not treat missing evidence as proof of negation.\n- Do not use outside knowledge.\n- Use an empty proof list if the target is already an initial fact.\n\nReturn JSON only:\n{\n  \"reasoning\": [\"one short explanation per rule application\"],\n  \"answer\": \"TRUE\",\n  \"proof\": [0, 1]\n}\n\nThe values above show the format only; choose the correct answer and rule IDs.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}

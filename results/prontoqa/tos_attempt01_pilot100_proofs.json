@@ -1,0 +1,3229 @@
+[
+  {
+    "question_id": 0,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Sally",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Each painted lady is a butterfly"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Sally",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Sally",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 9,
+        "entity": "Sally",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Every insect is an arthropod"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Sally",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Arthropods are not bony"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 1,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "127",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Every Mersenne prime is a prime number"
+      },
+      {
+        "rule_id": 0,
+        "entity": "127",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 4,
+        "entity": "127",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 9,
+        "entity": "127",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 5,
+        "entity": "127",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Every real number is real"
+      }
+    ]
+  },
+  {
+    "question_id": 2,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Polly",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Polly",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Each insect is an arthropod"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Polly",
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Arthropods are small"
+      }
+    ]
+  },
+  {
+    "question_id": 3,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Fae",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Fae",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Fae",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Fae",
+        "premise": "mammal",
+        "conclusion": "not cold-blooded",
+        "source": "Mammals are not cold-blooded"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 4,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "7",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Each prime number is a natural number"
+      },
+      {
+        "rule_id": 9,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Each natural number is an integer"
+      },
+      {
+        "rule_id": 2,
+        "entity": "7",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Every integer is a real number"
+      },
+      {
+        "rule_id": 3,
+        "entity": "7",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Real numbers are not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 5,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Stella",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "six-legged",
+        "source": "Insects are six-legged"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 6,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "31",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 9,
+        "entity": "31",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Each prime number is a natural number"
+      },
+      {
+        "rule_id": 8,
+        "entity": "31",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Every natural number is an integer"
+      },
+      {
+        "rule_id": 6,
+        "entity": "31",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 3,
+        "entity": "31",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Real numbers are real"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 7,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Sam",
+        "premise": "tabby",
+        "conclusion": "cat",
+        "source": "Tabbies are cats"
+      },
+      {
+        "rule_id": 11,
+        "entity": "Sam",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Sam",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Sam",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 9,
+        "entity": "Sam",
+        "premise": "mammal",
+        "conclusion": "warm-blooded",
+        "source": "Mammals are warm-blooded"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 8,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Sam",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Sam",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Sam",
+        "premise": "mammal",
+        "conclusion": "warm-blooded",
+        "source": "Every mammal is warm-blooded"
+      }
+    ]
+  },
+  {
+    "question_id": 9,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 6,
+        "entity": "Alex",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Painted ladies are butterflies"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Alex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Alex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Every lepidopteran is an insect"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Alex",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Each insect is an arthropod"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Alex",
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Every arthropod is segmented"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 10,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 1,
+        "entity": "Polly",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Polly",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Polly",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Each insect is an arthropod"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Polly",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Arthropods are not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 11,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Sam",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Sam",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Sam",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Every arthropod is not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 12,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "31",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Every natural number is an integer"
+      },
+      {
+        "rule_id": 8,
+        "entity": "31",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Every integer is a real number"
+      },
+      {
+        "rule_id": 7,
+        "entity": "31",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Every real number is real"
+      }
+    ]
+  },
+  {
+    "question_id": 13,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Sam",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Each cat is a feline"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Sam",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Sam",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Sam",
+        "premise": "mammal",
+        "conclusion": "warm-blooded",
+        "source": "Each mammal is warm-blooded"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 14,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Sam",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Each painted lady is a butterfly"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Sam",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Sam",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Sam",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Sam",
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Every arthropod is small"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 15,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Stella",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Stella",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Each arthropod is not bony"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 16,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "3",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Each Mersenne prime is a prime number"
+      },
+      {
+        "rule_id": 6,
+        "entity": "3",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Every prime number is a natural number"
+      },
+      {
+        "rule_id": 2,
+        "entity": "3",
+        "premise": "natural number",
+        "conclusion": "not negative",
+        "source": "Every natural number is not negative"
+      }
+    ]
+  },
+  {
+    "question_id": 17,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "Sally",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Sally",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Sally",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Every carnivore is not herbivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 18,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 0,
+        "entity": "131071",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Each prime number is a natural number"
+      },
+      {
+        "rule_id": 4,
+        "entity": "131071",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 1,
+        "entity": "131071",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 2,
+        "entity": "131071",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Each real number is real"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 19,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 9,
+        "entity": "127",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Each Mersenne prime is a prime number"
+      },
+      {
+        "rule_id": 1,
+        "entity": "127",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 0,
+        "entity": "127",
+        "premise": "natural number",
+        "conclusion": "not negative",
+        "source": "Each natural number is not negative"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 20,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 1,
+        "entity": "Max",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Max",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Max",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Every carnivore is a mammal"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Max",
+        "premise": "mammal",
+        "conclusion": "warm-blooded",
+        "source": "Mammals are warm-blooded"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 21,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Sally",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Sally",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Each feline is a carnivore"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Sally",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Each carnivore is not herbivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 22,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Rex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "six-legged",
+        "source": "Each insect is six-legged"
+      }
+    ]
+  },
+  {
+    "question_id": 23,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Max",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Max",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Max",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Every arthropod is not bony"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 24,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "127",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 6,
+        "entity": "127",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 3,
+        "entity": "127",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Every real number is not imaginary"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 25,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Sam",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Sam",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Sam",
+        "premise": "insect",
+        "conclusion": "not eight-legged",
+        "source": "Each insect is not eight-legged"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 26,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Wren",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Wren",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Every carnivore is a mammal"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Wren",
+        "premise": "mammal",
+        "conclusion": "warm-blooded",
+        "source": "Each mammal is warm-blooded"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 27,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Max",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Max",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Every insect is an arthropod"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Max",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Arthropods are not bony"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 28,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Stella",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Stella",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Each feline is a carnivore"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Stella",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Carnivores are not herbivorous"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 29,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Polly",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Polly",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Every lepidopteran is an insect"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Polly",
+        "premise": "insect",
+        "conclusion": "not eight-legged",
+        "source": "Insects are not eight-legged"
+      }
+    ]
+  },
+  {
+    "question_id": 30,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Fae",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Fae",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Fae",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Fae",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Each arthropod is not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 31,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 2,
+        "entity": "127",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Each Mersenne prime is a prime number"
+      },
+      {
+        "rule_id": 9,
+        "entity": "127",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Every prime number is a natural number"
+      },
+      {
+        "rule_id": 5,
+        "entity": "127",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 1,
+        "entity": "127",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 4,
+        "entity": "127",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Real numbers are not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 32,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 10,
+        "entity": "Polly",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Every painted lady is a butterfly"
+      },
+      {
+        "rule_id": 9,
+        "entity": "Polly",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Polly",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Polly",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Polly",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Each arthropod is not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 33,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Stella",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Stella",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Each feline is a carnivore"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Stella",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Each carnivore is not herbivorous"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 34,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Wren",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Wren",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Wren",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Each carnivore is not herbivorous"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 35,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Wren",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Wren",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Wren",
+        "premise": "carnivore",
+        "conclusion": "carnivorous",
+        "source": "Carnivores are carnivorous"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 36,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Sally",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Sally",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Sally",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Carnivores are not herbivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 37,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Max",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Max",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Max",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Max",
+        "premise": "mammal",
+        "conclusion": "not cold-blooded",
+        "source": "Mammals are not cold-blooded"
+      }
+    ]
+  },
+  {
+    "question_id": 38,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Stella",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Painted ladies are butterflies"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Stella",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Every lepidopteran is an insect"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Stella",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Arthropods are not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 39,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 6,
+        "entity": "3",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 2,
+        "entity": "3",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Each prime number is a natural number"
+      },
+      {
+        "rule_id": 7,
+        "entity": "3",
+        "premise": "natural number",
+        "conclusion": "not negative",
+        "source": "Every natural number is not negative"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 40,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Sam",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Sam",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Sam",
+        "premise": "mammal",
+        "conclusion": "not cold-blooded",
+        "source": "Mammals are not cold-blooded"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 41,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 1,
+        "entity": "8191",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 7,
+        "entity": "8191",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 9,
+        "entity": "8191",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 6,
+        "entity": "8191",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 8,
+        "entity": "8191",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Each real number is not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 42,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Stella",
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Arthropods are segmented"
+      }
+    ]
+  },
+  {
+    "question_id": 43,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Rex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Rex",
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Every arthropod is segmented"
+      }
+    ]
+  },
+  {
+    "question_id": 44,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Every insect is an arthropod"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Stella",
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Arthropods are segmented"
+      }
+    ]
+  },
+  {
+    "question_id": 45,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 4,
+        "entity": "131071",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 6,
+        "entity": "131071",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Each prime number is a natural number"
+      },
+      {
+        "rule_id": 0,
+        "entity": "131071",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Each natural number is an integer"
+      },
+      {
+        "rule_id": 9,
+        "entity": "131071",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Each integer is a real number"
+      },
+      {
+        "rule_id": 5,
+        "entity": "131071",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Real numbers are not imaginary"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 46,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 9,
+        "entity": "31",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 7,
+        "entity": "31",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Each natural number is an integer"
+      },
+      {
+        "rule_id": 0,
+        "entity": "31",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 6,
+        "entity": "31",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Real numbers are real"
+      }
+    ]
+  },
+  {
+    "question_id": 47,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 4,
+        "entity": "3",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Every natural number is an integer"
+      },
+      {
+        "rule_id": 6,
+        "entity": "3",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Every integer is a real number"
+      },
+      {
+        "rule_id": 5,
+        "entity": "3",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Every real number is real"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 48,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Stella",
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Each arthropod is segmented"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 49,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 1,
+        "entity": "131071",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Each Mersenne prime is a prime number"
+      },
+      {
+        "rule_id": 0,
+        "entity": "131071",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 3,
+        "entity": "131071",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Each natural number is an integer"
+      },
+      {
+        "rule_id": 9,
+        "entity": "131071",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Each integer is a real number"
+      },
+      {
+        "rule_id": 2,
+        "entity": "131071",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Each real number is real"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 50,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Rex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Rex",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Arthropods are not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 51,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 4,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 9,
+        "entity": "7",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 6,
+        "entity": "7",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Real numbers are not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 52,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Fae",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Each painted lady is a butterfly"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Fae",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Fae",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Fae",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Fae",
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Each arthropod is small"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 53,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 4,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Every natural number is an integer"
+      },
+      {
+        "rule_id": 2,
+        "entity": "7",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 7,
+        "entity": "7",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Each real number is not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 54,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 3,
+        "entity": "7",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 4,
+        "entity": "7",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 2,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "positive",
+        "source": "Natural numbers are positive"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 55,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 4,
+        "entity": "Wren",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Wren",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Every lepidopteran is an insect"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Wren",
+        "premise": "insect",
+        "conclusion": "six-legged",
+        "source": "Insects are six-legged"
+      }
+    ]
+  },
+  {
+    "question_id": 56,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Fae",
+        "premise": "tabby",
+        "conclusion": "cat",
+        "source": "Every tabby is a cat"
+      },
+      {
+        "rule_id": 11,
+        "entity": "Fae",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Each cat is a feline"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Fae",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 9,
+        "entity": "Fae",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Every carnivore is a mammal"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Fae",
+        "premise": "mammal",
+        "conclusion": "furry",
+        "source": "Mammals are furry"
+      }
+    ]
+  },
+  {
+    "question_id": 57,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 1,
+        "entity": "7",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 4,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Every natural number is an integer"
+      },
+      {
+        "rule_id": 8,
+        "entity": "7",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Every integer is a real number"
+      },
+      {
+        "rule_id": 2,
+        "entity": "7",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Every real number is real"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 58,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Stella",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Painted ladies are butterflies"
+      },
+      {
+        "rule_id": 9,
+        "entity": "Stella",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Stella",
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Arthropods are small"
+      }
+    ]
+  },
+  {
+    "question_id": 59,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Wren",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Wren",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Wren",
+        "premise": "carnivore",
+        "conclusion": "carnivorous",
+        "source": "Each carnivore is carnivorous"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 60,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 4,
+        "entity": "131071",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 5,
+        "entity": "131071",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 9,
+        "entity": "131071",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Every integer is a real number"
+      },
+      {
+        "rule_id": 7,
+        "entity": "131071",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Each real number is not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 61,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Rex",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Rex",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Rex",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Every carnivore is not herbivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 62,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Rex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "six-legged",
+        "source": "Insects are six-legged"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 63,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "31",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Each natural number is an integer"
+      },
+      {
+        "rule_id": 4,
+        "entity": "31",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Each integer is a real number"
+      },
+      {
+        "rule_id": 3,
+        "entity": "31",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Each real number is not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 64,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 8,
+        "entity": "127",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 4,
+        "entity": "127",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Each natural number is an integer"
+      },
+      {
+        "rule_id": 0,
+        "entity": "127",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 3,
+        "entity": "127",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Each real number is not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 65,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Wren",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Wren",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Wren",
+        "premise": "insect",
+        "conclusion": "not eight-legged",
+        "source": "Insects are not eight-legged"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 66,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 9,
+        "entity": "31",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 5,
+        "entity": "31",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Every prime number is a natural number"
+      },
+      {
+        "rule_id": 3,
+        "entity": "31",
+        "premise": "natural number",
+        "conclusion": "not negative",
+        "source": "Each natural number is not negative"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 67,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Max",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Max",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Max",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Max",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Every arthropod is not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 68,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "Alex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Alex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Alex",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Alex",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Arthropods are not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 69,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 1,
+        "entity": "8191",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 0,
+        "entity": "8191",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Each prime number is a natural number"
+      },
+      {
+        "rule_id": 2,
+        "entity": "8191",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Every natural number is an integer"
+      },
+      {
+        "rule_id": 5,
+        "entity": "8191",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Every integer is a real number"
+      },
+      {
+        "rule_id": 3,
+        "entity": "8191",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Every real number is not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 70,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 0,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 1,
+        "entity": "7",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 3,
+        "entity": "7",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Every real number is not imaginary"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 71,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Max",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Each cat is a feline"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Max",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Max",
+        "premise": "carnivore",
+        "conclusion": "carnivorous",
+        "source": "Each carnivore is carnivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 72,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Sally",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Painted ladies are butterflies"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Sally",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Sally",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Sally",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Sally",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Every arthropod is not bony"
+      }
+    ]
+  },
+  {
+    "question_id": 73,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "31",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 8,
+        "entity": "31",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 0,
+        "entity": "31",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 4,
+        "entity": "31",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Each real number is real"
+      }
+    ]
+  },
+  {
+    "question_id": 74,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 8,
+        "entity": "3",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 5,
+        "entity": "3",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Every prime number is a natural number"
+      },
+      {
+        "rule_id": 7,
+        "entity": "3",
+        "premise": "natural number",
+        "conclusion": "positive",
+        "source": "Each natural number is positive"
+      }
+    ]
+  },
+  {
+    "question_id": 75,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Fae",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Fae",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Fae",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Fae",
+        "premise": "mammal",
+        "conclusion": "not cold-blooded",
+        "source": "Each mammal is not cold-blooded"
+      }
+    ]
+  },
+  {
+    "question_id": 76,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 5,
+        "entity": "7",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Every prime number is a natural number"
+      },
+      {
+        "rule_id": 7,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Every natural number is an integer"
+      },
+      {
+        "rule_id": 8,
+        "entity": "7",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 0,
+        "entity": "7",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Real numbers are not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 77,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Rex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "not eight-legged",
+        "source": "Every insect is not eight-legged"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 78,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Rex",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Rex",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Rex",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Each carnivore is not herbivorous"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 79,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 4,
+        "entity": "Wren",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Each cat is a feline"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Wren",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Wren",
+        "premise": "carnivore",
+        "conclusion": "carnivorous",
+        "source": "Carnivores are carnivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 80,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Alex",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 9,
+        "entity": "Alex",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Each feline is a carnivore"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Alex",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Alex",
+        "premise": "mammal",
+        "conclusion": "warm-blooded",
+        "source": "Every mammal is warm-blooded"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 81,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Stella",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "six-legged",
+        "source": "Insects are six-legged"
+      }
+    ]
+  },
+  {
+    "question_id": 82,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Sally",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Each feline is a carnivore"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Sally",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Sally",
+        "premise": "mammal",
+        "conclusion": "furry",
+        "source": "Mammals are furry"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 83,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Wren",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Wren",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Wren",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Carnivores are not herbivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 84,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Wren",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Wren",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Wren",
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Every arthropod is small"
+      }
+    ]
+  },
+  {
+    "question_id": 85,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 8,
+        "entity": "Sam",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Sam",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Every feline is a carnivore"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Sam",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Every carnivore is not herbivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 86,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 2,
+        "entity": "Sally",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Sally",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Every lepidopteran is an insect"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Sally",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Every insect is an arthropod"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Sally",
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Every arthropod is segmented"
+      }
+    ]
+  },
+  {
+    "question_id": 87,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Wren",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Wren",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Every lepidopteran is an insect"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Wren",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Every insect is an arthropod"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Wren",
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Arthropods are segmented"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 88,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 5,
+        "entity": "Rex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "not eight-legged",
+        "source": "Every insect is not eight-legged"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 89,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 3,
+        "entity": "131071",
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Each Mersenne prime is a prime number"
+      },
+      {
+        "rule_id": 7,
+        "entity": "131071",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 1,
+        "entity": "131071",
+        "premise": "natural number",
+        "conclusion": "not negative",
+        "source": "Natural numbers are not negative"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 90,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 0,
+        "entity": "Max",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Each cat is a feline"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Max",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Max",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Carnivores are not herbivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 91,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Stella",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Stella",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Stella",
+        "premise": "carnivore",
+        "conclusion": "carnivorous",
+        "source": "Every carnivore is carnivorous"
+      }
+    ]
+  },
+  {
+    "question_id": 92,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 7,
+        "entity": "3",
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 4,
+        "entity": "3",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 5,
+        "entity": "3",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Each integer is a real number"
+      },
+      {
+        "rule_id": 6,
+        "entity": "3",
+        "premise": "real number",
+        "conclusion": "real",
+        "source": "Every real number is real"
+      }
+    ]
+  },
+  {
+    "question_id": 93,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 2,
+        "entity": "7",
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Each natural number is an integer"
+      },
+      {
+        "rule_id": 5,
+        "entity": "7",
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Integers are real numbers"
+      },
+      {
+        "rule_id": 9,
+        "entity": "7",
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Real numbers are not imaginary"
+      }
+    ]
+  },
+  {
+    "question_id": 94,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 6,
+        "entity": "Max",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 10,
+        "entity": "Max",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Max",
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Carnivores are mammals"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Max",
+        "premise": "mammal",
+        "conclusion": "not cold-blooded",
+        "source": "Mammals are not cold-blooded"
+      }
+    ]
+  },
+  {
+    "question_id": 95,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 4,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 6,
+        "entity": "Rex",
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Arthropods are small"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 96,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 6,
+        "entity": "Stella",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 8,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 0,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "not eight-legged",
+        "source": "Each insect is not eight-legged"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 97,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 3,
+        "entity": "Stella",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 7,
+        "entity": "Stella",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Each lepidopteran is an insect"
+      },
+      {
+        "rule_id": 1,
+        "entity": "Stella",
+        "premise": "insect",
+        "conclusion": "six-legged",
+        "source": "Each insect is six-legged"
+      }
+    ]
+  },
+  {
+    "question_id": 98,
+    "answer": "TRUE",
+    "query_proof": [
+      {
+        "rule_id": 7,
+        "entity": "Fae",
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Cats are felines"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Fae",
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Fae",
+        "premise": "carnivore",
+        "conclusion": "not herbivorous",
+        "source": "Every carnivore is not herbivorous"
+      }
+    ],
+    "opposite_proof": []
+  },
+  {
+    "question_id": 99,
+    "answer": "FALSE",
+    "query_proof": [],
+    "opposite_proof": [
+      {
+        "rule_id": 1,
+        "entity": "Rex",
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Painted ladies are butterflies"
+      },
+      {
+        "rule_id": 5,
+        "entity": "Rex",
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 2,
+        "entity": "Rex",
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 3,
+        "entity": "Rex",
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Each insect is an arthropod"
+      },
+      {
+        "rule_id": 4,
+        "entity": "Rex",
+        "premise": "arthropod",
+        "conclusion": "not bony",
+        "source": "Every arthropod is not bony"
+      }
+    ]
+  }
+]

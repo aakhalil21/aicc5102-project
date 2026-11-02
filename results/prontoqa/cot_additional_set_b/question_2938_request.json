@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the logical reasoning question using only the given facts and rules.\n\nFacts and rules:\nNatural numbers are integers. Each real number is not imaginary. Every prime number is not composite. Each complex number is imaginary. Natural numbers are not negative. Integers are real numbers. Mersenne primes are not composite. Every prime number is a natural number. Mersenne primes are prime numbers. Real numbers are numbers. 31 is a prime number.\n\nQuestion:\nTrue or false: 31 is imaginary.\n\nThe rules are numbered below. Use these rule IDs in your proof:\n[\n  {\n    \"rule_id\": 0,\n    \"rule\": \"Natural numbers are integers\"\n  },\n  {\n    \"rule_id\": 1,\n    \"rule\": \"Each real number is not imaginary\"\n  },\n  {\n    \"rule_id\": 2,\n    \"rule\": \"Every prime number is not composite\"\n  },\n  {\n    \"rule_id\": 3,\n    \"rule\": \"Each complex number is imaginary\"\n  },\n  {\n    \"rule_id\": 4,\n    \"rule\": \"Natural numbers are not negative\"\n  },\n  {\n    \"rule_id\": 5,\n    \"rule\": \"Integers are real numbers\"\n  },\n  {\n    \"rule_id\": 6,\n    \"rule\": \"Mersenne primes are not composite\"\n  },\n  {\n    \"rule_id\": 7,\n    \"rule\": \"Every prime number is a natural number\"\n  },\n  {\n    \"rule_id\": 8,\n    \"rule\": \"Mersenne primes are prime numbers\"\n  },\n  {\n    \"rule_id\": 9,\n    \"rule\": \"Real numbers are numbers\"\n  }\n]\n\nInstructions:\n- Reason step by step.\n- Apply one rule per proof step.\n- If the query is true, prove the statement in the query.\n- If the query is false, prove its explicit opposite.\n- Do not treat missing evidence as proof of negation.\n- Do not use outside knowledge.\n- Use an empty proof list if the target is already an initial fact.\n\nReturn JSON only:\n{\n  \"reasoning\": [\"one short explanation per rule application\"],\n  \"answer\": \"TRUE\",\n  \"proof\": [0, 1]\n}\n\nThe values above show the format only; choose the correct answer and rule IDs.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}

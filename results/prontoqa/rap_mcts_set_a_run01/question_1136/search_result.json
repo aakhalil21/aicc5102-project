@@ -1,0 +1,158 @@
+{
+  "question_id": 1136,
+  "answer": "FALSE",
+  "proof": [
+    5,
+    1,
+    7,
+    0
+  ],
+  "mean_reward": 1.0,
+  "proof_check": {
+    "valid": true,
+    "message": "Proof establishes ('Max', 'small').",
+    "steps": [
+      {
+        "rule_id": 5,
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Every butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 1,
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 7,
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Every insect is an arthropod"
+      },
+      {
+        "rule_id": 0,
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Arthropods are small"
+      }
+    ]
+  },
+  "iterations": 20,
+  "node_count": 9,
+  "recorded_api_requests": 24,
+  "new_api_requests": 24,
+  "saved_responses_reused": 0,
+  "total_tokens": 8936,
+  "recorded_request_seconds": 30.223418800002037,
+  "tree": [
+    {
+      "node_id": 0,
+      "parent_id": null,
+      "fact": {
+        "entity": "Max",
+        "property": "butterfly"
+      },
+      "rule_id": null,
+      "reward": 0.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 1,
+      "parent_id": 0,
+      "fact": {
+        "entity": "Max",
+        "property": "lepidopteran"
+      },
+      "rule_id": 5,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 2,
+      "parent_id": 1,
+      "fact": {
+        "entity": "Max",
+        "property": "insect"
+      },
+      "rule_id": 1,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 3,
+      "parent_id": 2,
+      "fact": {
+        "entity": "Max",
+        "property": "six-legged"
+      },
+      "rule_id": 3,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 4,
+      "parent_id": 2,
+      "fact": {
+        "entity": "Max",
+        "property": "arthropod"
+      },
+      "rule_id": 7,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 5,
+      "parent_id": 4,
+      "fact": {
+        "entity": "Max",
+        "property": "small"
+      },
+      "rule_id": 0,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 6,
+      "parent_id": 4,
+      "fact": {
+        "entity": "Max",
+        "property": "invertebrate"
+      },
+      "rule_id": 8,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 7,
+      "parent_id": 6,
+      "fact": {
+        "entity": "Max",
+        "property": "animal"
+      },
+      "rule_id": 4,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 8,
+      "parent_id": 7,
+      "fact": {
+        "entity": "Max",
+        "property": "multicellular"
+      },
+      "rule_id": 2,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    }
+  ]
+}

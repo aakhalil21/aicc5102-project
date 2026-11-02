@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Initial facts:\nPolly: lepidopteran\n\nNumbered rules:\n0: Lepidopterans are insects\n1: Every animal is multicellular\n2: Each insect is an arthropod\n3: Each invertebrate is an animal\n4: Insects are six-legged\n5: Arthropods are small\n6: Arthropods are invertebrates\n7: Each butterfly is a lepidopteran\n8: Whales are not small\n\nQuery:\nTrue or false: Polly is not small.\n\nTreat predicate names as distinct.\nFor example, \"prime\" differs from \"prime number\",\nand \"real\" differs from \"real number\".\nUse only the supplied facts and rules.\n\n\nCurrent fact:\nPolly: invertebrate\n\nSelect up to 3 different rules\nthat can be applied directly to the current fact.\nDo not apply the rules yet.\nDo not invent rules or use outside knowledge.\nReturn an empty list if no rule applies.\n\nReturn JSON only:\n{\"rule_ids\": [0, 1]}\nThe numbers above illustrate the output format only.\n"
+    }
+  ],
+  "max_completion_tokens": 2048
+}

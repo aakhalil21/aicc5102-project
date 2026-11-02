@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the logical reasoning question using only the given facts and rules.\n\nFacts and rules:\nEvery prime number is a natural number. Each real number is real. Real numbers are numbers. Integers are real numbers. Every Mersenne prime is a prime number. Each prime number is not composite. Every imaginary number is not real. Natural numbers are positive. Every natural number is an integer. Each Mersenne prime is prime. 127 is a natural number.\n\nQuestion:\nTrue or false: 127 is not real.\n\nThe rules are numbered below. Use these rule IDs in your proof:\n[\n  {\n    \"rule_id\": 0,\n    \"rule\": \"Every prime number is a natural number\"\n  },\n  {\n    \"rule_id\": 1,\n    \"rule\": \"Each real number is real\"\n  },\n  {\n    \"rule_id\": 2,\n    \"rule\": \"Real numbers are numbers\"\n  },\n  {\n    \"rule_id\": 3,\n    \"rule\": \"Integers are real numbers\"\n  },\n  {\n    \"rule_id\": 4,\n    \"rule\": \"Every Mersenne prime is a prime number\"\n  },\n  {\n    \"rule_id\": 5,\n    \"rule\": \"Each prime number is not composite\"\n  },\n  {\n    \"rule_id\": 6,\n    \"rule\": \"Every imaginary number is not real\"\n  },\n  {\n    \"rule_id\": 7,\n    \"rule\": \"Natural numbers are positive\"\n  },\n  {\n    \"rule_id\": 8,\n    \"rule\": \"Every natural number is an integer\"\n  },\n  {\n    \"rule_id\": 9,\n    \"rule\": \"Each Mersenne prime is prime\"\n  }\n]\n\nInstructions:\n- Reason step by step.\n- Apply one rule per proof step.\n- If the query is true, prove the statement in the query.\n- If the query is false, prove its explicit opposite.\n- Do not treat missing evidence as proof of negation.\n- Do not use outside knowledge.\n- Use an empty proof list if the target is already an initial fact.\n\nReturn JSON only:\n{\n  \"reasoning\": [\"one short explanation per rule application\"],\n  \"answer\": \"TRUE\",\n  \"proof\": [0, 1]\n}\n\nThe values above show the format only; choose the correct answer and rule IDs.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}

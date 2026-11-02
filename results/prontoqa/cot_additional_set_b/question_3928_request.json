@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the logical reasoning question using only the given facts and rules.\n\nFacts and rules:\nMammals are vertebrates. Mammals are furry. Tabbies are cats. Chordates are bilaterians. Carnivores are not herbivorous. Snakes are not furry. Felines are carnivores. Each animal is not unicellular. Every cat is a feline. Every bilaterian is an animal. Every vertebrate is a chordate. Carnivores are mammals. Sam is a tabby.\n\nQuestion:\nTrue or false: Sam is furry.\n\nThe rules are numbered below. Use these rule IDs in your proof:\n[\n  {\n    \"rule_id\": 0,\n    \"rule\": \"Mammals are vertebrates\"\n  },\n  {\n    \"rule_id\": 1,\n    \"rule\": \"Mammals are furry\"\n  },\n  {\n    \"rule_id\": 2,\n    \"rule\": \"Tabbies are cats\"\n  },\n  {\n    \"rule_id\": 3,\n    \"rule\": \"Chordates are bilaterians\"\n  },\n  {\n    \"rule_id\": 4,\n    \"rule\": \"Carnivores are not herbivorous\"\n  },\n  {\n    \"rule_id\": 5,\n    \"rule\": \"Snakes are not furry\"\n  },\n  {\n    \"rule_id\": 6,\n    \"rule\": \"Felines are carnivores\"\n  },\n  {\n    \"rule_id\": 7,\n    \"rule\": \"Each animal is not unicellular\"\n  },\n  {\n    \"rule_id\": 8,\n    \"rule\": \"Every cat is a feline\"\n  },\n  {\n    \"rule_id\": 9,\n    \"rule\": \"Every bilaterian is an animal\"\n  },\n  {\n    \"rule_id\": 10,\n    \"rule\": \"Every vertebrate is a chordate\"\n  },\n  {\n    \"rule_id\": 11,\n    \"rule\": \"Carnivores are mammals\"\n  }\n]\n\nInstructions:\n- Reason step by step.\n- Apply one rule per proof step.\n- If the query is true, prove the statement in the query.\n- If the query is false, prove its explicit opposite.\n- Do not treat missing evidence as proof of negation.\n- Do not use outside knowledge.\n- Use an empty proof list if the target is already an initial fact.\n\nReturn JSON only:\n{\n  \"reasoning\": [\"one short explanation per rule application\"],\n  \"answer\": \"TRUE\",\n  \"proof\": [0, 1]\n}\n\nThe values above show the format only; choose the correct answer and rule IDs.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}

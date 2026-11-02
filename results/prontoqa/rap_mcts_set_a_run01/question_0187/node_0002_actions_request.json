@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Initial facts:\nSam: feline\n\nNumbered rules:\n0: Every carnivore is carnivorous\n   Formal: carnivore -> carnivorous\n1: Every cat is a feline\n   Formal: cat -> feline\n2: Vertebrates are animals\n   Formal: vertebrate -> animal\n3: Mammals are vertebrates\n   Formal: mammal -> vertebrate\n4: Snakes are not furry\n   Formal: snake -> not furry\n5: Each carnivore is a mammal\n   Formal: carnivore -> mammal\n6: Each feline is a carnivore\n   Formal: feline -> carnivore\n7: Mammals are furry\n   Formal: mammal -> furry\n8: Each animal is not unicellular\n   Formal: animal -> not unicellular\n\nQuery:\nTrue or false: Sam is not furry.\n\nThe formal predicates are the authoritative representation.\nPreserve their exact spelling, including singular/plural forms.\nTreat \"prime\" and \"prime number\" as distinct predicates.\nTreat \"real\" and \"real number\" as distinct predicates.\nUse only the supplied facts and rules.\n\n\nCurrent fact:\nSam: carnivorous\n\nSelect up to 3 different rules\nwhose formal premise exactly matches the current predicate:\ncarnivorous\n\nUse exact string matching of predicates.\nDo not treat singular and plural forms as interchangeable.\nDo not apply the rules yet.\nReturn an empty list if no formal premise matches.\n\nReturn JSON only:\n{\"rule_ids\": [0, 1]}\nThe numbers above illustrate the output format only.\n"
+    }
+  ],
+  "max_completion_tokens": 2048
+}

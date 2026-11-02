@@ -1,0 +1,115 @@
+{
+  "question_id": 3405,
+  "request_seconds": 2.132556399999885,
+  "response": {
+    "id": "chatcmpl-Edn8jld86M2jv7XsA5HuW8Iv9eRed",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"reasoning\": [\n    \"Sally is a tabby, and rule 8 implies Sally is a cat.\",\n    \"Sally is a cat, and rule 2 implies Sally is a feline.\",\n    \"Sally is a feline, and rule 9 implies Sally is a carnivore.\",\n    \"Sally is a carnivore, and rule 11 implies Sally is a mammal.\",\n    \"Sally is a mammal, and rule 4 implies Sally is warm-blooded.\"\n  ],\n  \"answer\": \"TRUE\",\n  \"proof\": [8, 2, 9, 11, 4]\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793152393,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 201,
+      "prompt_tokens": 562,
+      "total_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 59,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 5,
+        "engine_ttft_ms": 105,
+        "engine_ttlt_ms": 1015,
+        "pre_inference_ms": 48,
+        "service_tbt_ms": 4,
+        "service_ttft_ms": 811,
+        "service_ttlt_ms": 1714,
+        "user_visible_ttft_ms": 763
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025045739-63c54a48-prefill-r3-dp0-prefill"
+    }
+  }
+}

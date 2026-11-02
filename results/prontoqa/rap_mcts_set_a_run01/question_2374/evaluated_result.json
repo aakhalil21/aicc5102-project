@@ -1,0 +1,192 @@
+{
+  "question_id": 2374,
+  "answer": "TRUE",
+  "proof": [
+    10,
+    6,
+    4,
+    2,
+    3
+  ],
+  "mean_reward": 1.0,
+  "proof_check": {
+    "valid": true,
+    "message": "Proof establishes ('Max', 'small').",
+    "steps": [
+      {
+        "rule_id": 10,
+        "premise": "painted lady",
+        "conclusion": "butterfly",
+        "source": "Painted ladies are butterflies"
+      },
+      {
+        "rule_id": 6,
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Butterflies are lepidopterans"
+      },
+      {
+        "rule_id": 4,
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Lepidopterans are insects"
+      },
+      {
+        "rule_id": 2,
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Insects are arthropods"
+      },
+      {
+        "rule_id": 3,
+        "premise": "arthropod",
+        "conclusion": "small",
+        "source": "Each arthropod is small"
+      }
+    ]
+  },
+  "iterations": 20,
+  "node_count": 11,
+  "recorded_api_requests": 30,
+  "new_api_requests": 30,
+  "saved_responses_reused": 0,
+  "total_tokens": 12021,
+  "recorded_request_seconds": 39.49592379999922,
+  "tree": [
+    {
+      "node_id": 0,
+      "parent_id": null,
+      "fact": {
+        "entity": "Max",
+        "property": "painted lady"
+      },
+      "rule_id": null,
+      "reward": 0.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 1,
+      "parent_id": 0,
+      "fact": {
+        "entity": "Max",
+        "property": "butterfly"
+      },
+      "rule_id": 10,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 2,
+      "parent_id": 1,
+      "fact": {
+        "entity": "Max",
+        "property": "lepidopteran"
+      },
+      "rule_id": 6,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 3,
+      "parent_id": 2,
+      "fact": {
+        "entity": "Max",
+        "property": "insect"
+      },
+      "rule_id": 4,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 4,
+      "parent_id": 3,
+      "fact": {
+        "entity": "Max",
+        "property": "arthropod"
+      },
+      "rule_id": 2,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 5,
+      "parent_id": 3,
+      "fact": {
+        "entity": "Max",
+        "property": "six-legged"
+      },
+      "rule_id": 8,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 6,
+      "parent_id": 4,
+      "fact": {
+        "entity": "Max",
+        "property": "small"
+      },
+      "rule_id": 3,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 7,
+      "parent_id": 4,
+      "fact": {
+        "entity": "Max",
+        "property": "protostome"
+      },
+      "rule_id": 7,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 8,
+      "parent_id": 7,
+      "fact": {
+        "entity": "Max",
+        "property": "invertebrate"
+      },
+      "rule_id": 1,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 9,
+      "parent_id": 8,
+      "fact": {
+        "entity": "Max",
+        "property": "animal"
+      },
+      "rule_id": 0,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 10,
+      "parent_id": 9,
+      "fact": {
+        "entity": "Max",
+        "property": "not unicellular"
+      },
+      "rule_id": 9,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    }
+  ],
+  "reference_answer": "TRUE",
+  "answer_correct": true,
+  "prompt_revision": "v2_formal_predicates"
+}

@@ -1,0 +1,163 @@
+{
+  "question_id": 1195,
+  "answer": "FALSE",
+  "proof": [
+    1,
+    4,
+    6
+  ],
+  "mean_reward": 1.0,
+  "proof_check": {
+    "valid": true,
+    "message": "Proof establishes ('31', 'positive').",
+    "steps": [
+      {
+        "rule_id": 1,
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 4,
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 6,
+        "premise": "natural number",
+        "conclusion": "positive",
+        "source": "Natural numbers are positive"
+      }
+    ]
+  },
+  "iterations": 20,
+  "node_count": 10,
+  "recorded_api_requests": 27,
+  "new_api_requests": 27,
+  "saved_responses_reused": 0,
+  "total_tokens": 10397,
+  "recorded_request_seconds": 35.409842999999455,
+  "tree": [
+    {
+      "node_id": 0,
+      "parent_id": null,
+      "fact": {
+        "entity": "31",
+        "property": "mersenne prime"
+      },
+      "rule_id": null,
+      "reward": 0.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 1,
+      "parent_id": 0,
+      "fact": {
+        "entity": "31",
+        "property": "prime number"
+      },
+      "rule_id": 1,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 2,
+      "parent_id": 0,
+      "fact": {
+        "entity": "31",
+        "property": "prime"
+      },
+      "rule_id": 3,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 3,
+      "parent_id": 1,
+      "fact": {
+        "entity": "31",
+        "property": "natural number"
+      },
+      "rule_id": 4,
+      "reward": 1.0,
+      "visits": 9,
+      "value": 1.0
+    },
+    {
+      "node_id": 4,
+      "parent_id": 1,
+      "fact": {
+        "entity": "31",
+        "property": "prime"
+      },
+      "rule_id": 5,
+      "reward": 0.0,
+      "visits": 1,
+      "value": 0.0
+    },
+    {
+      "node_id": 5,
+      "parent_id": 3,
+      "fact": {
+        "entity": "31",
+        "property": "positive"
+      },
+      "rule_id": 6,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 6,
+      "parent_id": 3,
+      "fact": {
+        "entity": "31",
+        "property": "integer"
+      },
+      "rule_id": 9,
+      "reward": 1.0,
+      "visits": 4,
+      "value": 1.0
+    },
+    {
+      "node_id": 7,
+      "parent_id": 6,
+      "fact": {
+        "entity": "31",
+        "property": "real number"
+      },
+      "rule_id": 0,
+      "reward": 1.0,
+      "visits": 4,
+      "value": 1.0
+    },
+    {
+      "node_id": 8,
+      "parent_id": 7,
+      "fact": {
+        "entity": "31",
+        "property": "not imaginary"
+      },
+      "rule_id": 7,
+      "reward": 1.0,
+      "visits": 2,
+      "value": 1.0
+    },
+    {
+      "node_id": 9,
+      "parent_id": 7,
+      "fact": {
+        "entity": "31",
+        "property": "number"
+      },
+      "rule_id": 8,
+      "reward": 1.0,
+      "visits": 2,
+      "value": 1.0
+    }
+  ]
+}

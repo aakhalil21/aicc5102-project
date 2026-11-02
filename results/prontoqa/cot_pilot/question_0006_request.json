@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the following logical reasoning question.\n\nUse only the facts and rules provided. Do not use outside knowledge.\nReason step by step and explain which rules support your conclusion.\nPay attention to explicit negation, such as \"not bony\".\n\nFacts and rules:\nEach natural number is not negative. Prime numbers are not composite. Mersenne primes are not composite. Real numbers are real. Real numbers are numbers. Mersenne primes are prime numbers. Integers are real numbers. Each imaginary number is not real. Every natural number is an integer. Each prime number is a natural number. 31 is a Mersenne prime.\n\nQuestion:\nTrue or false: 31 is real.\n\nReturn your response as a JSON object with exactly these keys:\n{\n  \"reasoning\": [\"step 1\", \"step 2\"],\n  \"answer\": \"TRUE\"\n}\n\nThe answer must be either \"TRUE\" or \"FALSE\".\nThe example answer above shows the format only.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}

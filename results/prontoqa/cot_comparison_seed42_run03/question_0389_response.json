@@ -1,0 +1,115 @@
+{
+  "question_id": 389,
+  "request_seconds": 2.3444194999997308,
+  "response": {
+    "id": "chatcmpl-EdjTsNXkTLlNUsq8boZxbEsmIP6Gz",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"reasoning\": [\n    \"From rule 7, Max is a painted lady, so Max is a butterfly.\",\n    \"From rule 6, Max is a butterfly, so Max is a lepidopteran.\",\n    \"From rule 9, Max is a lepidopteran, so Max is an insect.\",\n    \"From rule 2, Max is an insect, so Max is an arthropod.\",\n    \"From rule 4, Max is an arthropod, so Max is not bony.\"\n  ],\n  \"answer\": \"FALSE\",\n  \"proof\": [7, 6, 9, 2, 4]\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793138328,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 229,
+      "prompt_tokens": 531,
+      "total_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 82,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 6,
+        "engine_ttft_ms": 125,
+        "engine_ttlt_ms": 1472,
+        "pre_inference_ms": 86,
+        "service_tbt_ms": 6,
+        "service_ttft_ms": 306,
+        "service_ttlt_ms": 1647,
+        "user_visible_ttft_ms": 220
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261021101028-26ce9c91-prefill-r8-dp0-prefill"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the logical reasoning question using only the given facts and rules.\n\nFacts and rules:\nNegative numbers are not positive. Every integer is a real number. Every prime number is not composite. Each Mersenne prime is a prime number. Every Mersenne prime is not composite. Every prime number is a natural number. Real numbers are numbers. Every real number is not imaginary. Every natural number is an integer. Every natural number is positive. 31 is a Mersenne prime.\n\nQuestion:\nTrue or false: 31 is positive.\n\nThe rules are numbered below. Use these rule IDs in your proof:\n[\n  {\n    \"rule_id\": 0,\n    \"rule\": \"Negative numbers are not positive\"\n  },\n  {\n    \"rule_id\": 1,\n    \"rule\": \"Every integer is a real number\"\n  },\n  {\n    \"rule_id\": 2,\n    \"rule\": \"Every prime number is not composite\"\n  },\n  {\n    \"rule_id\": 3,\n    \"rule\": \"Each Mersenne prime is a prime number\"\n  },\n  {\n    \"rule_id\": 4,\n    \"rule\": \"Every Mersenne prime is not composite\"\n  },\n  {\n    \"rule_id\": 5,\n    \"rule\": \"Every prime number is a natural number\"\n  },\n  {\n    \"rule_id\": 6,\n    \"rule\": \"Real numbers are numbers\"\n  },\n  {\n    \"rule_id\": 7,\n    \"rule\": \"Every real number is not imaginary\"\n  },\n  {\n    \"rule_id\": 8,\n    \"rule\": \"Every natural number is an integer\"\n  },\n  {\n    \"rule_id\": 9,\n    \"rule\": \"Every natural number is positive\"\n  }\n]\n\nInstructions:\n- Reason step by step.\n- Apply one rule per proof step.\n- If the query is true, prove the statement in the query.\n- If the query is false, prove its explicit opposite.\n- Do not treat missing evidence as proof of negation.\n- Do not use outside knowledge.\n- Use an empty proof list if the target is already an initial fact.\n\nReturn JSON only:\n{\n  \"reasoning\": [\"one short explanation per rule application\"],\n  \"answer\": \"TRUE\",\n  \"proof\": [0, 1]\n}\n\nThe values above show the format only; choose the correct answer and rule IDs.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}

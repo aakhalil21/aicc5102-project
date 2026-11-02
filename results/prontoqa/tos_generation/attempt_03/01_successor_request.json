@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nWrite a reusable Python function for a logical reasoning search problem.\n\nFunction signature:\n    generate_successors(state, rules)\n\nRepresentation:\n- state is a frozenset of (entity, property) tuples.\n  Example: frozenset({(\"Alex\", \"blue\")})\n- rules is a list of dictionaries.\n  Each rule has:\n      \"if\": a property string\n      \"then\": a property string\n  A rule may also contain \"source\", which should be ignored.\n\nSemantics:\n- Rules apply universally to each entity.\n- If (entity, rule[\"if\"]) is in state, you may derive\n  (entity, rule[\"then\"]).\n- Apply exactly ONE rule to ONE entity per successor.\n- Each successor retains all existing facts and adds one new fact.\n- Do not generate a successor if the conclusion already exists.\n- Return a list of distinct successor frozensets.\n- Do not modify the input state or rules.\n- Explicit negation is part of the property string:\n  \"not blue\" is different from \"blue\".\n- Absence of a property does not imply its negation.\n- Do not use contraposition or outside knowledge.\n\nReturn only Python code defining this function.\nDo not include search code, imports, API calls, or example execution.\n"
+    }
+  ],
+  "max_completion_tokens": 16384
+}
