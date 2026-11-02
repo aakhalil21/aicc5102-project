@@ -1,0 +1,157 @@
+{
+  "algorithm": "beam search; model proposals and grouped model scoring",
+  "settings": {
+    "beam_width": 5,
+    "proposals_per_parent": 5,
+    "max_rounds": 10,
+    "max_requests": 60,
+    "max_completion_tokens": 16384,
+    "timeout_seconds": 240,
+    "automatic_retries": 0
+  },
+  "inputs": {
+    "clues": {
+      "h1": "A tit-lark",
+      "h2": "A Turkish written decree",
+      "h3": "An ancient name for Korea",
+      "h4": "More healthy; a coin",
+      "h5": "Operating on a single object",
+      "v1": "The Canada lynx",
+      "v2": "Relating to the iris",
+      "v3": "An ancient Roman full outer robe or wrap worn outdoors by women",
+      "v4": "One who does nothing",
+      "v5": "Weepy; tear-filled"
+    },
+    "candidates": {
+      "h1": [
+        "LARKS",
+        "TITIS",
+        "LAVER",
+        "SKINK",
+        "LIRE",
+        "HEDGE",
+        "QUAIL",
+        "QUILL",
+        "PHLOX"
+      ],
+      "h2": [
+        "IRADE",
+        "FATWA",
+        "PAPAL",
+        "HUKUM",
+        "HAREM",
+        "EDICT",
+        "COURT",
+        "SEAL",
+        "DECREE",
+        "SOOTH"
+      ],
+      "h3": [
+        "SILLA",
+        "KORYO",
+        "CHONJU",
+        "ANJU",
+        "SUWON",
+        "BUSAN",
+        "INCHO",
+        "HANAM",
+        "YEOSU",
+        "YONGIN"
+      ],
+      "h4": [
+        "FITLY",
+        "HEALTH",
+        "HALES",
+        "WHOLS",
+        "HALER",
+        "COMFY",
+        "VIGUS",
+        "STRONG",
+        "HEART",
+        "FLOUR"
+      ],
+      "h5": [
+        "UNARY",
+        "SINGE",
+        "UNARY",
+        "UNARY",
+        "ALONE",
+        "SINGLE",
+        "SOLAR",
+        "SOLVE",
+        "UNITE",
+        "TOKEN"
+      ],
+      "v1": [
+        "LYNX",
+        "PISHU",
+        "LYNX",
+        "LYNX",
+        "BOBCAT",
+        "WILDCAT",
+        "TIGER",
+        "LEOPARD",
+        "PUMA",
+        "COUGAR"
+      ],
+      "v2": [
+        "IRIAN",
+        "OPTIC",
+        "PUPIL",
+        "STARE",
+        "OCULI",
+        "SIGHT",
+        "IRIS",
+        "OPTIC",
+        "CORNEA",
+        "OPTIC"
+      ],
+      "v3": [
+        "STOLA",
+        "ROBE",
+        "PALLA",
+        "CAPE",
+        "WRAP",
+        "SHAWL",
+        "DRESS",
+        "CLOAK",
+        "FROCK",
+        "GOWN"
+      ],
+      "v4": [
+        "SLUG",
+        "IDLER",
+        "LOAFER",
+        "BUM",
+        "DEADBEAT",
+        "SPONGE",
+        "SLOUCH",
+        "DAWDLER",
+        "COUCH",
+        "LAY"
+      ],
+      "v5": [
+        "WEEPY",
+        "CRYER",
+        "TEARY",
+        "SNIVELS",
+        "SADLY",
+        "MOURN",
+        "GRIEF",
+        "MOONY",
+        "DREARY",
+        "LACHRY"
+      ]
+    }
+  },
+  "proposal_prompt": "Solve a 5x5 crossword using the supplied clues and candidate lists.\nh1..h5 are rows top to bottom; v1..v5 are columns left to right.\nUnderscores are empty cells.\n\nPropose up to five promising alternative NEXT placements.\nEach alternative places ONE word in ONE slot with at least one empty cell.\nUse only five-letter uppercase ASCII words from that slot's candidate list.\nEvery existing crossing letter must agree; never overwrite a filled letter.\nDuplicates and wrong-length candidate entries may occur.\nWords may repeat across different slots.\n\nReturn only JSON:\n{\"placements\": [{\"slot\": \"h1\", \"word\": \"ABCDE\"}]}\n\nReplace the example with your actual choices.\nDo not return a whole solution or multiple sequential moves.\nIf no placement is available, return {\"placements\": []}.",
+  "value_prompt": "Evaluate partial 5x5 crossword boards using the supplied clues and\ncandidate lists. h1..h5 are rows; v1..v5 are columns.\nUnderscores are unknown letters.\n\nFor EACH supplied board ID, estimate how promising it is for reaching\na complete grid whose ten words belong to the corresponding candidate\nlists and whose crossing letters agree.\n\nUse an integer score from 0 to 100:\n0 = appears impossible to complete;\n100 = complete and consistent, or extremely promising.\nConsider remaining candidate compatibility, crossings, and clue fit.\nDo not reward a board merely for having more filled cells.\nDo not solve by returning a replacement board.\n\nReturn only JSON:\n{\"scores\": [{\"id\": 0, \"score\": 75}, {\"id\": 1, \"score\": 20}]}\n\nInclude every supplied ID exactly once.",
+  "deployment": "gpt-6-luna-2",
+  "api_version": "2024-12-01-preview",
+  "endpoint": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+  "generation_parameters": "provider defaults except recorded token limit",
+  "legality": "Reject illegal placements; no reference-based pruning",
+  "terminal_policy": "First candidate-consistent complete generated board",
+  "score_policy": "Stable descending score; retain width 5, including zeros",
+  "parser_version": 1
+}

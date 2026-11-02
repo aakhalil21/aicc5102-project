@@ -1,0 +1,3026 @@
+[
+  {
+    "round": 1,
+    "candidate_count": 5,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "FLAWN",
+          "_____",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "_____",
+          "LITHO",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_____",
+          "_____",
+          "INNER",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "INNER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "CHORE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "CHORE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "_____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          }
+        ],
+        "score": 82
+      }
+    ],
+    "retained_ids": [
+      4,
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "round": 2,
+    "candidate_count": 23,
+    "rejected_placements": 1,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "FLAWN",
+          "_____",
+          "_____",
+          "_____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "_____",
+          "LITHO",
+          "_____",
+          "_____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "_____",
+          "_____",
+          "INNER",
+          "_____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h3",
+            "word": "INNER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "F____",
+          "L____",
+          "E____",
+          "A____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "__A__",
+          "__T__",
+          "__T__",
+          "__E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 5,
+        "board": [
+          "FLAWN",
+          "L____",
+          "E____",
+          "A____",
+          "M____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 6,
+        "board": [
+          "FLAWN",
+          "_I___",
+          "_N___",
+          "_G___",
+          "_E___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 7,
+        "board": [
+          "FLAWN",
+          "__T__",
+          "__T__",
+          "__E__",
+          "__R__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 8,
+        "board": [
+          "FLAWN",
+          "___H_",
+          "___A_",
+          "___N_",
+          "___G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 9,
+        "board": [
+          "FLAWN",
+          "____O",
+          "____L",
+          "____D",
+          "____E"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 10,
+        "board": [
+          "F____",
+          "LITHO",
+          "E____",
+          "A____",
+          "M____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 11,
+        "board": [
+          "_L___",
+          "LITHO",
+          "_N___",
+          "_G___",
+          "_E___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 12,
+        "board": [
+          "__A__",
+          "LITHO",
+          "__T__",
+          "__E__",
+          "__R__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 13,
+        "board": [
+          "___W_",
+          "LITHO",
+          "___A_",
+          "___N_",
+          "___G_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 14,
+        "board": [
+          "____N",
+          "LITHO",
+          "____L",
+          "____D",
+          "____E"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 15,
+        "board": [
+          "FLAWN",
+          "_____",
+          "INNER",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "INNER"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 16,
+        "board": [
+          "_____",
+          "LITHO",
+          "INNER",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "INNER"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 17,
+        "board": [
+          "_____",
+          "_____",
+          "INNER",
+          "_____",
+          "BLEND"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "INNER"
+          },
+          {
+            "slot": "h5",
+            "word": "BLEND"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 18,
+        "board": [
+          "FLAWN",
+          "_____",
+          "_____",
+          "CHORE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "CHORE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 19,
+        "board": [
+          "_____",
+          "LITHO",
+          "_____",
+          "CHORE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "CHORE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 20,
+        "board": [
+          "_____",
+          "_____",
+          "INNER",
+          "CHORE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "CHORE"
+          },
+          {
+            "slot": "h3",
+            "word": "INNER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 21,
+        "board": [
+          "L____",
+          "A____",
+          "N____",
+          "CHORE",
+          "E____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "CHORE"
+          },
+          {
+            "slot": "v1",
+            "word": "LANCE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 22,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "CHORE",
+          "BLEND"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "CHORE"
+          },
+          {
+            "slot": "h5",
+            "word": "BLEND"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": 3,
+    "candidate_count": 18,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "_____",
+          "_____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 1,
+        "board": [
+          "FLAWN",
+          "_____",
+          "ENTAL",
+          "_____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 2,
+        "board": [
+          "FLAWN",
+          "_____",
+          "_____",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 3,
+        "board": [
+          "FLAWN",
+          "L____",
+          "E____",
+          "A____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 4,
+        "board": [
+          "FLAWN",
+          "__T__",
+          "__T__",
+          "__E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 5,
+        "board": [
+          "_____",
+          "LITHO",
+          "ENTAL",
+          "_____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 6,
+        "board": [
+          "_____",
+          "LITHO",
+          "_____",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 7,
+        "board": [
+          "F____",
+          "LITHO",
+          "E____",
+          "A____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 8,
+        "board": [
+          "__A__",
+          "LITHO",
+          "__T__",
+          "__E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 9,
+        "board": [
+          "F____",
+          "L____",
+          "ENTAL",
+          "A____",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 10,
+        "board": [
+          "F____",
+          "L____",
+          "E____",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 11,
+        "board": [
+          "__A__",
+          "__T__",
+          "ENTAL",
+          "__E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 12,
+        "board": [
+          "__A__",
+          "__T__",
+          "__T__",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 13,
+        "board": [
+          "__AW_",
+          "__TH_",
+          "__TA_",
+          "__EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 14,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "E____",
+          "A____",
+          "M____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 15,
+        "board": [
+          "FLAWN",
+          "L____",
+          "ENTAL",
+          "A____",
+          "M____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 16,
+        "board": [
+          "FLAWN",
+          "L____",
+          "E____",
+          "AGEND",
+          "M____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 17,
+        "board": [
+          "FLAWN",
+          "L__H_",
+          "E__A_",
+          "A__N_",
+          "M__G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 99
+      }
+    ],
+    "retained_ids": [
+      13,
+      17,
+      4,
+      8,
+      11
+    ]
+  },
+  {
+    "round": 4,
+    "candidate_count": 19,
+    "rejected_placements": 1,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "FLAWN",
+          "__TH_",
+          "__TA_",
+          "__EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          }
+        ],
+        "score": 94
+      },
+      {
+        "id": 1,
+        "board": [
+          "__AW_",
+          "LITHO",
+          "__TA_",
+          "__EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 2,
+        "board": [
+          "__AW_",
+          "__TH_",
+          "ENTAL",
+          "__EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 3,
+        "board": [
+          "__AW_",
+          "__TH_",
+          "__TA_",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 91
+      },
+      {
+        "id": 4,
+        "board": [
+          "F_AW_",
+          "L_TH_",
+          "E_TA_",
+          "A_EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 5,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "E__A_",
+          "A__N_",
+          "M__G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 93
+      },
+      {
+        "id": 6,
+        "board": [
+          "FLAWN",
+          "L__H_",
+          "ENTAL",
+          "A__N_",
+          "M__G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 93
+      },
+      {
+        "id": 7,
+        "board": [
+          "FLAWN",
+          "L__H_",
+          "E__A_",
+          "AGEND",
+          "M__G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 94
+      },
+      {
+        "id": 8,
+        "board": [
+          "FLAWN",
+          "L__H_",
+          "E__A_",
+          "A__N_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          }
+        ],
+        "score": 94
+      },
+      {
+        "id": 9,
+        "board": [
+          "FLAWN",
+          "LI_H_",
+          "EN_A_",
+          "AG_N_",
+          "ME_G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 10,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "__T__",
+          "__E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 11,
+        "board": [
+          "FLAWN",
+          "__T__",
+          "ENTAL",
+          "__E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 12,
+        "board": [
+          "FLAWN",
+          "__T__",
+          "__T__",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 90
+      },
+      {
+        "id": 13,
+        "board": [
+          "FLAWN",
+          "L_T__",
+          "E_T__",
+          "A_E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 14,
+        "board": [
+          "F_A__",
+          "LITHO",
+          "E_T__",
+          "A_E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 15,
+        "board": [
+          "_LA__",
+          "LITHO",
+          "_NT__",
+          "_GE__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 16,
+        "board": [
+          "__A__",
+          "LITHO",
+          "ENTAL",
+          "__E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 91
+      },
+      {
+        "id": 17,
+        "board": [
+          "__A__",
+          "__T__",
+          "ENTAL",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 90
+      },
+      {
+        "id": 18,
+        "board": [
+          "F_A__",
+          "L_T__",
+          "ENTAL",
+          "A_E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          }
+        ],
+        "score": 94
+      }
+    ],
+    "retained_ids": [
+      9,
+      4,
+      13,
+      14,
+      15
+    ]
+  },
+  {
+    "round": 5,
+    "candidate_count": 21,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "FLAWN",
+          "LITH_",
+          "ENTA_",
+          "AGEN_",
+          "MERG_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          }
+        ],
+        "score": 95
+      },
+      {
+        "id": 1,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "EN_A_",
+          "AG_N_",
+          "ME_G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 2,
+        "board": [
+          "FLAWN",
+          "LI_H_",
+          "ENTAL",
+          "AG_N_",
+          "ME_G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 3,
+        "board": [
+          "FLAWN",
+          "LI_H_",
+          "EN_A_",
+          "AGEND",
+          "ME_G_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 4,
+        "board": [
+          "FLAWN",
+          "LI_H_",
+          "EN_A_",
+          "AG_N_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 5,
+        "board": [
+          "FLAWN",
+          "L_TH_",
+          "E_TA_",
+          "A_EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 6,
+        "board": [
+          "F_AW_",
+          "LITHO",
+          "E_TA_",
+          "A_EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 7,
+        "board": [
+          "F_AW_",
+          "L_TH_",
+          "ENTAL",
+          "A_EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 8,
+        "board": [
+          "F_AW_",
+          "L_TH_",
+          "E_TA_",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 9,
+        "board": [
+          "FLAW_",
+          "LITH_",
+          "ENTA_",
+          "AGEN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 10,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "E_T__",
+          "A_E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 11,
+        "board": [
+          "FLAWN",
+          "L_T__",
+          "ENTAL",
+          "A_E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 12,
+        "board": [
+          "FLAWN",
+          "L_T__",
+          "E_T__",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 13,
+        "board": [
+          "FLAWN",
+          "L_T_O",
+          "E_T_L",
+          "A_E_D",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 14,
+        "board": [
+          "F_A__",
+          "LITHO",
+          "ENTAL",
+          "A_E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 15,
+        "board": [
+          "F_A__",
+          "LITHO",
+          "E_T__",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 16,
+        "board": [
+          "FLA__",
+          "LITHO",
+          "ENT__",
+          "AGE__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 17,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "_NT__",
+          "_GE__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 18,
+        "board": [
+          "_LA__",
+          "LITHO",
+          "ENTAL",
+          "_GE__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 19,
+        "board": [
+          "_LA__",
+          "LITHO",
+          "_NT__",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 20,
+        "board": [
+          "_LAW_",
+          "LITHO",
+          "_NTA_",
+          "_GEN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 98
+      }
+    ],
+    "retained_ids": [
+      10,
+      13,
+      14,
+      16,
+      17
+    ]
+  },
+  {
+    "round": 6,
+    "candidate_count": 18,
+    "rejected_placements": 1,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "ENTAL",
+          "A_E__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 1,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "E_T__",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 2,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "ENT__",
+          "AGE__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 3,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "E_TA_",
+          "A_EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 4,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "E_T_L",
+          "A_E_D",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 5,
+        "board": [
+          "FLAWN",
+          "L_T_O",
+          "ENTAL",
+          "A_E_D",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 6,
+        "board": [
+          "FLAWN",
+          "L_T_O",
+          "E_T_L",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 7,
+        "board": [
+          "FLAWN",
+          "LIT_O",
+          "ENT_L",
+          "AGE_D",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 8,
+        "board": [
+          "FLAWN",
+          "L_THO",
+          "E_TAL",
+          "A_END",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 9,
+        "board": [
+          "F_A__",
+          "LITHO",
+          "ENTAL",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 10,
+        "board": [
+          "FLA__",
+          "LITHO",
+          "ENTAL",
+          "AGE__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 11,
+        "board": [
+          "F_AW_",
+          "LITHO",
+          "ENTAL",
+          "A_EN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 12,
+        "board": [
+          "FLA__",
+          "LITHO",
+          "ENT__",
+          "AGEND",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h4",
+            "word": "AGEND"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 13,
+        "board": [
+          "FLAW_",
+          "LITHO",
+          "ENTA_",
+          "AGEN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 14,
+        "board": [
+          "FLA_N",
+          "LITHO",
+          "ENT_L",
+          "AGE_D",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v1",
+            "word": "FLEAM"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 15,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "ENTAL",
+          "_GE__",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "h3",
+            "word": "ENTAL"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 16,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "_NTA_",
+          "_GEN_",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v4",
+            "word": "WHANG"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 17,
+        "board": [
+          "FLAWN",
+          "LITHO",
+          "_NT_L",
+          "_GE_D",
+          "MERGE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "MERGE"
+          },
+          {
+            "slot": "h2",
+            "word": "LITHO"
+          },
+          {
+            "slot": "v3",
+            "word": "ATTER"
+          },
+          {
+            "slot": "v2",
+            "word": "LINGE"
+          },
+          {
+            "slot": "h1",
+            "word": "FLAWN"
+          },
+          {
+            "slot": "v5",
+            "word": "NOLDE"
+          }
+        ],
+        "score": 97
+      }
+    ],
+    "retained_ids": [
+      9,
+      13,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "round": 7,
+    "candidate_count": 1,
+    "rejected_placements": 0,
+    "terminal_board": [
+      "FLAWN",
+      "LITHO",
+      "ENTAL",
+      "AGEND",
+      "MERGE"
+    ]
+  }
+]

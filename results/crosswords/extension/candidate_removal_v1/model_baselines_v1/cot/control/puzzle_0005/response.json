@@ -1,0 +1,116 @@
+{
+  "request_sha256": "78e1d6407a238af32dd625dba01233f9460364b19962e2b702a819c87a6bca2f",
+  "saved_at_utc": "2026-10-30T09:56:42.554950+00:00",
+  "request_seconds": 12.097081999992952,
+  "full_response": {
+    "id": "chatcmpl-EeddWcWxRE26sYMLSQeSvvVAgMrOn",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The five-letter column candidates force **v4 = SIEVE**, so the fourth letters of the rows must be S, I, E, V, E. Among the row candidates, that leaves **h1 = CHESE**, **h2 = REBIA**, **h3 = ULLET**, **h4 = SLIVE**, and either HOSER or FIRER for h5.\n\nThe first column then begins C-R-U-S. Its matching candidate is **CRUSH**, which requires h5 to begin with H, selecting **HOSER**. The resulting columns are CRUSH, HELLO, EBLIS, SIEVE, and EATER—all supplied candidates.\n\nFINAL_BOARD:\nCHESE\nREBIA\nULLET\nSLIVE\nHOSER\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354190,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1167,
+      "prompt_tokens": 945,
+      "total_tokens": 2112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 993,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 10,
+        "engine_ttft_ms": 92,
+        "engine_ttlt_ms": 11479,
+        "pre_inference_ms": 99,
+        "service_tbt_ms": 10,
+        "service_ttft_ms": 255,
+        "service_ttlt_ms": 11624,
+        "user_visible_ttft_ms": 156
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r5-dp0-prefill"
+    }
+  }
+}

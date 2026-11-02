@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 10,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "651e97403af5468b05bfbad9a50769e566204796c8256e3170eae2afe9fc02f2",
+  "board": [
+    "FLAWN",
+    "LITHO",
+    "ENTAL",
+    "AGEND",
+    "MERGE"
+  ],
+  "path": [
+    {
+      "slot": "h5",
+      "word": "MERGE"
+    },
+    {
+      "slot": "h2",
+      "word": "LITHO"
+    },
+    {
+      "slot": "v3",
+      "word": "ATTER"
+    },
+    {
+      "slot": "v1",
+      "word": "FLEAM"
+    },
+    {
+      "slot": "h3",
+      "word": "ENTAL"
+    },
+    {
+      "slot": "h4",
+      "word": "AGEND"
+    },
+    {
+      "slot": "h1",
+      "word": "FLAWN"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 33,
+  "saved_responses": 33,
+  "input_tokens": 28383,
+  "output_tokens": 56306,
+  "total_tokens": 84689,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 504.8718539000547,
+  "this_execution_seconds": 505.64407059998484,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

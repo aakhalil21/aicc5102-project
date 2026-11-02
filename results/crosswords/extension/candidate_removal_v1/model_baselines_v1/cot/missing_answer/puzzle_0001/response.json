@@ -1,0 +1,116 @@
+{
+  "request_sha256": "8ab292424e4fec9572f0d67964195b5c8caea3aec3c7e2e03fa0318198cbac4d",
+  "saved_at_utc": "2026-10-30T10:01:32.643109+00:00",
+  "request_seconds": 24.36437819999992,
+  "full_response": {
+    "id": "chatcmpl-Eedi0E1GIzmXzT4CiUXnoQsg3CYu6",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "There is no grid satisfying all the candidate lists.\n\nEvery five-letter candidate for **v2** begins with **R**, so the second letter of **h1** must be R. Of the five-letter candidates for **h1**, only **DRYUP** and **WRING** have R in that position. Their first letters are D and W, but every five-letter candidate for **v1** begins with A, C, L, M, or S. Thus the top-left crossing cannot be satisfied.\n\nFINAL_BOARD:\n_____\n_____\n_____\n_____\n_____\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354468,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1875,
+      "prompt_tokens": 922,
+      "total_tokens": 2797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1729,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 13,
+        "engine_ttft_ms": 108,
+        "engine_ttlt_ms": 23628,
+        "pre_inference_ms": 104,
+        "service_tbt_ms": 13,
+        "service_ttft_ms": 262,
+        "service_ttlt_ms": 23776,
+        "user_visible_ttft_ms": 157
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r0-dp0-prefill"
+    }
+  }
+}

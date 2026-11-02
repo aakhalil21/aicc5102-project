@@ -1,0 +1,14 @@
+The first letter of h1 must also be the first letter of v1. Among the five-letter h1 candidates, only **BLEND** and **SMEAR** have initial letters present in the v1 list.
+
+- If h1 is **BLEND**, v1 must be **BLADE**. That forces h2 to start with L, so h2 must be **LITHO**; it then forces h3 to start with A, but no five-letter h3 candidate does.
+- If h1 is **SMEAR**, v1 must start with S. **SCALP** forces h3 to start with A; **SWORD** and **SHARP** force h2 to start with W or H, respectively. None of those crossings fit the candidates. The remaining option, **SPEAR**, forces h5 to start with R, and no five-letter h5 candidate does.
+
+So the supplied candidate lists and crossing constraints do not allow a complete grid.
+
+FINAL_BOARD:
+_____
+_____
+_____
+_____
+_____
+END_BOARD

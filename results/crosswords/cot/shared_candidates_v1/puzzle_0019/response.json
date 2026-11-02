@@ -1,0 +1,116 @@
+{
+  "request_sha256": "c438c1cbad18c7c1c81e231e03a9781cc3eda2ac9cd06e5bad04c7fcb6ac2c29",
+  "saved_at_utc": "2026-10-29T15:45:29.686551+00:00",
+  "request_seconds": 20.895889699997497,
+  "full_response": {
+    "id": "chatcmpl-EeMbNMiQhs36gKBzYElLJNtVTPd1O",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "After excluding entries that do not have five letters, the crossings give a consistent set of choices:\n\n1. **h5 = TREAD** fits both the tire-ridge and heavy-walking clue. Its final **D** matches **v5 = TREED**.\n2. **v5 = TREED** requires the rows to end in **T, R, E, E, D**. This gives **h1 = PRINT** and **h2 = SIMAR**; it also leaves h3 and h4 ending in E.\n3. With those rows in place, **v1 = PSSST** matches the signaling-sound clue and sets the first letters of h3 and h4 to S. **h4 = SENSE** fits its clue.\n4. The remaining crossings give **v2 = RICER**, **v3 = IMINE**, and **v4 = NASSA**. Together they complete **h3 = SCISE**, which is in the supplied candidate list.\n\nFINAL_BOARD:\nPRINT\nSIMAR\nSCISE\nSENSE\nTREAD\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288709,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1948,
+      "prompt_tokens": 967,
+      "total_tokens": 2915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1697,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 10,
+        "engine_ttft_ms": 125,
+        "engine_ttlt_ms": 19992,
+        "pre_inference_ms": 102,
+        "service_tbt_ms": 10,
+        "service_ttft_ms": 327,
+        "service_ttlt_ms": 20189,
+        "user_visible_ttft_ms": 225
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r1-dp0-prefill"
+    }
+  }
+}

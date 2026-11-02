@@ -1,0 +1,60 @@
+{
+  "puzzle_id": 7,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "b1bd86859e7690174d0af2d4f48cab559bc437f65fe726e0adf7c5c25d0b80f0",
+  "board": [
+    "COULD",
+    "RUNER",
+    "ESSAY",
+    "SIEVE",
+    "TAWER"
+  ],
+  "path": [
+    {
+      "slot": "h5",
+      "word": "TAWER"
+    },
+    {
+      "slot": "v4",
+      "word": "LEAVE"
+    },
+    {
+      "slot": "v1",
+      "word": "CREST"
+    },
+    {
+      "slot": "v2",
+      "word": "OUSIA"
+    },
+    {
+      "slot": "v3",
+      "word": "UNSEW"
+    },
+    {
+      "slot": "v5",
+      "word": "DRYER"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 29,
+  "saved_responses": 29,
+  "input_tokens": 23783,
+  "output_tokens": 46266,
+  "total_tokens": 70049,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 437.07122700000764,
+  "this_execution_seconds": 437.5254236000037,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

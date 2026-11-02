@@ -1,0 +1,2867 @@
+[
+  {
+    "round": 1,
+    "candidate_count": 5,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "DRYAD",
+          "_____",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "DRYAD"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "_____",
+          "USAGE",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_____",
+          "_____",
+          "CHOMP",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "CHOMP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "PRIES",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "_____",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 2,
+    "candidate_count": 21,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "DRYAD",
+          "USAGE",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "DRYAD"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": 1,
+        "board": [
+          "DRYAD",
+          "_____",
+          "CHOMP",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "DRYAD"
+          },
+          {
+            "slot": "h3",
+            "word": "CHOMP"
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": 2,
+        "board": [
+          "DRYAD",
+          "_____",
+          "_____",
+          "PRIES",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "DRYAD"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 8
+      },
+      {
+        "id": 3,
+        "board": [
+          "DRYAD",
+          "_____",
+          "_____",
+          "_____",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "DRYAD"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          }
+        ],
+        "score": 10
+      },
+      {
+        "id": 4,
+        "board": [
+          "DRYAD",
+          "U____",
+          "N____",
+          "C____",
+          "E____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "DRYAD"
+          },
+          {
+            "slot": "v1",
+            "word": "DUNCE"
+          }
+        ],
+        "score": 18
+      },
+      {
+        "id": 5,
+        "board": [
+          "_____",
+          "USAGE",
+          "CHOMP",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h3",
+            "word": "CHOMP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 6,
+        "board": [
+          "_____",
+          "USAGE",
+          "_____",
+          "PRIES",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 35
+      },
+      {
+        "id": 7,
+        "board": [
+          "_____",
+          "USAGE",
+          "_____",
+          "_____",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          }
+        ],
+        "score": 42
+      },
+      {
+        "id": 8,
+        "board": [
+          "_____",
+          "USAGE",
+          "MUNCH",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNCH"
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": 9,
+        "board": [
+          "DIANE",
+          "_____",
+          "CHOMP",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "CHOMP"
+          },
+          {
+            "slot": "h1",
+            "word": "DIANE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 10,
+        "board": [
+          "_____",
+          "_____",
+          "CHOMP",
+          "PRIES",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "CHOMP"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 11,
+        "board": [
+          "_____",
+          "_____",
+          "CHOMP",
+          "_____",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "CHOMP"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 12,
+        "board": [
+          "TERRA",
+          "_____",
+          "CHOMP",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "CHOMP"
+          },
+          {
+            "slot": "h1",
+            "word": "TERRA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 13,
+        "board": [
+          "TERRA",
+          "_____",
+          "_____",
+          "PRIES",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "h1",
+            "word": "TERRA"
+          }
+        ],
+        "score": 10
+      },
+      {
+        "id": 14,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          }
+        ],
+        "score": 55
+      },
+      {
+        "id": 15,
+        "board": [
+          "_U___",
+          "_S___",
+          "_U___",
+          "PRIES",
+          "_P___"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 25
+      },
+      {
+        "id": 16,
+        "board": [
+          "N____",
+          "U____",
+          "M____",
+          "P____",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 32
+      },
+      {
+        "id": 17,
+        "board": [
+          "_U___",
+          "_S___",
+          "_U___",
+          "_R___",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 40
+      },
+      {
+        "id": 18,
+        "board": [
+          "__M__",
+          "__A__",
+          "__N__",
+          "__I__",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 62
+      },
+      {
+        "id": 19,
+        "board": [
+          "___E_",
+          "___G_",
+          "___G_",
+          "___E_",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 65
+      },
+      {
+        "id": 20,
+        "board": [
+          "____N",
+          "____E",
+          "____E",
+          "____S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          }
+        ],
+        "score": 72
+      }
+    ],
+    "retained_ids": [
+      20,
+      19,
+      18,
+      14,
+      7
+    ]
+  },
+  {
+    "round": 3,
+    "candidate_count": 19,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "____N",
+          "USAGE",
+          "____E",
+          "____S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "____N",
+          "____E",
+          "____E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_U__N",
+          "_S__E",
+          "_U__E",
+          "_R__S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "__M_N",
+          "__A_E",
+          "__N_E",
+          "__I_S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "___EN",
+          "___GE",
+          "___GE",
+          "___ES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 5,
+        "board": [
+          "___E_",
+          "___G_",
+          "___G_",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 6,
+        "board": [
+          "N__E_",
+          "U__G_",
+          "M__G_",
+          "P__E_",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 7,
+        "board": [
+          "_U_E_",
+          "_S_G_",
+          "_U_G_",
+          "_R_E_",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 8,
+        "board": [
+          "__ME_",
+          "__AG_",
+          "__NG_",
+          "__IE_",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 9,
+        "board": [
+          "NYMPH",
+          "__A__",
+          "__N__",
+          "__I__",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "h1",
+            "word": "NYMPH"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 10,
+        "board": [
+          "__M__",
+          "USAGE",
+          "__N__",
+          "__I__",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 11,
+        "board": [
+          "__M__",
+          "__A__",
+          "MUNCH",
+          "__I__",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNCH"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 12,
+        "board": [
+          "__M__",
+          "__A__",
+          "__N__",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 13,
+        "board": [
+          "_UM__",
+          "_SA__",
+          "_UN__",
+          "_RI__",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "N____",
+          "U____",
+          "M____",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 15,
+        "board": [
+          "_U___",
+          "_S___",
+          "_U___",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 16,
+        "board": [
+          "N____",
+          "USAGE",
+          "M____",
+          "P____",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 17,
+        "board": [
+          "_U___",
+          "USAGE",
+          "_U___",
+          "_R___",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 18,
+        "board": [
+          "___E_",
+          "USAGE",
+          "___G_",
+          "___E_",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 4,
+    "candidate_count": 15,
+    "rejected_placements": 2,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ORION",
+          "USAGE",
+          "____E",
+          "____S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h1",
+            "word": "ORION"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "____N",
+          "USAGE",
+          "____E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_U__N",
+          "USAGE",
+          "_U__E",
+          "_R__S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "__M_N",
+          "USAGE",
+          "__N_E",
+          "__I_S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "___EN",
+          "USAGE",
+          "___GE",
+          "___ES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 5,
+        "board": [
+          "N___N",
+          "U___E",
+          "M___E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 6,
+        "board": [
+          "_U__N",
+          "_S__E",
+          "_U__E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 7,
+        "board": [
+          "__M_N",
+          "__A_E",
+          "__N_E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 8,
+        "board": [
+          "___EN",
+          "___GE",
+          "___GE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 9,
+        "board": [
+          "_UM_N",
+          "_SA_E",
+          "_UN_E",
+          "_RI_S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 10,
+        "board": [
+          "_U_EN",
+          "_S_GE",
+          "_U_GE",
+          "_R_ES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 11,
+        "board": [
+          "NU__N",
+          "US__E",
+          "MU__E",
+          "PR__S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 12,
+        "board": [
+          "__M_N",
+          "__A_E",
+          "MUNGE",
+          "__I_S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 13,
+        "board": [
+          "__MEN",
+          "__AGE",
+          "__NGE",
+          "__IES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "___EN",
+          "___GE",
+          "MUNGE",
+          "___ES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 5,
+    "candidate_count": 15,
+    "rejected_placements": 1,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ORION",
+          "USAGE",
+          "MUNGE",
+          "____S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h1",
+            "word": "ORION"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "ORION",
+          "USAGE",
+          "____E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h1",
+            "word": "ORION"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_U__N",
+          "USAGE",
+          "_U__E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "__M_N",
+          "USAGE",
+          "__N_E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "___EN",
+          "USAGE",
+          "___GE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 5,
+        "board": [
+          "N___N",
+          "USAGE",
+          "M___E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 6,
+        "board": [
+          "_U__N",
+          "USAGE",
+          "MUNGE",
+          "_R__S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 7,
+        "board": [
+          "NU__N",
+          "USAGE",
+          "MU__E",
+          "PR__S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 8,
+        "board": [
+          "_UM_N",
+          "USAGE",
+          "_UN_E",
+          "_RI_S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 9,
+        "board": [
+          "_U_EN",
+          "USAGE",
+          "_U_GE",
+          "_R_ES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 10,
+        "board": [
+          "__M_N",
+          "USAGE",
+          "MUNGE",
+          "__I_S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 11,
+        "board": [
+          "__MEN",
+          "USAGE",
+          "__NGE",
+          "__IES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 12,
+        "board": [
+          "N_M_N",
+          "USAGE",
+          "M_N_E",
+          "P_I_S",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 13,
+        "board": [
+          "___EN",
+          "USAGE",
+          "MUNGE",
+          "___ES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "N__EN",
+          "USAGE",
+          "M__GE",
+          "P__ES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 6,
+    "candidate_count": 9,
+    "rejected_placements": 5,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ORION",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h1",
+            "word": "ORION"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "_U__N",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "NU__N",
+          "USAGE",
+          "MU__E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "_UM_N",
+          "USAGE",
+          "_UN_E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 4,
+        "board": [
+          "_U_EN",
+          "USAGE",
+          "_U_GE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 5,
+        "board": [
+          "__M_N",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 6,
+        "board": [
+          "N_M_N",
+          "USAGE",
+          "M_N_E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 7,
+        "board": [
+          "__MEN",
+          "USAGE",
+          "__NGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 8,
+        "board": [
+          "N__EN",
+          "USAGE",
+          "M__GE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 7,
+    "candidate_count": 6,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "NU__N",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          }
+        ],
+        "score": 20
+      },
+      {
+        "id": 1,
+        "board": [
+          "_UM_N",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 20
+      },
+      {
+        "id": 2,
+        "board": [
+          "_U_EN",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 20
+      },
+      {
+        "id": 3,
+        "board": [
+          "NUM_N",
+          "USAGE",
+          "MUN_E",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 16
+      },
+      {
+        "id": 4,
+        "board": [
+          "NU_EN",
+          "USAGE",
+          "MU_GE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 16
+      },
+      {
+        "id": 5,
+        "board": [
+          "_UMEN",
+          "USAGE",
+          "_UNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 16
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 8,
+    "candidate_count": 4,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "NUM_N",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "NU_EN",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_UMEN",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "NUMEN",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "round": 9,
+    "candidate_count": 1,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "NUMEN",
+          "USAGE",
+          "MUNGE",
+          "PRIES",
+          "SPARE"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "SPARE"
+          },
+          {
+            "slot": "v5",
+            "word": "NEESE"
+          },
+          {
+            "slot": "h2",
+            "word": "USAGE"
+          },
+          {
+            "slot": "h4",
+            "word": "PRIES"
+          },
+          {
+            "slot": "v2",
+            "word": "USURP"
+          },
+          {
+            "slot": "h3",
+            "word": "MUNGE"
+          },
+          {
+            "slot": "v1",
+            "word": "NUMPS"
+          },
+          {
+            "slot": "v3",
+            "word": "MANIA"
+          },
+          {
+            "slot": "v4",
+            "word": "EGGER"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0
+    ]
+  },
+  {
+    "round": 10,
+    "candidate_count": 0,
+    "rejected_placements": 0
+  }
+]

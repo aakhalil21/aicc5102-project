@@ -1,0 +1,114 @@
+{
+  "request_seconds": 41.62675309999031,
+  "full_response": {
+    "id": "chatcmpl-EeO1jCFbXDaybRMANP4fJhin6yfJ8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"scores\":[{\"id\":0,\"score\":99},{\"id\":1,\"score\":98},{\"id\":2,\"score\":99},{\"id\":3,\"score\":99},{\"id\":4,\"score\":99},{\"id\":5,\"score\":99},{\"id\":6,\"score\":99},{\"id\":7,\"score\":99},{\"id\":8,\"score\":99},{\"id\":9,\"score\":99},{\"id\":10,\"score\":99},{\"id\":11,\"score\":99},{\"id\":12,\"score\":99},{\"id\":13,\"score\":99},{\"id\":14,\"score\":0},{\"id\":15,\"score\":98},{\"id\":16,\"score\":0},{\"id\":17,\"score\":0},{\"id\":18,\"score\":98},{\"id\":19,\"score\":0},{\"id\":20,\"score\":99},{\"id\":21,\"score\":98}]}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793294187,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 4761,
+      "prompt_tokens": 1443,
+      "total_tokens": 6204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 4522,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1440,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 9,
+        "engine_ttft_ms": 138,
+        "engine_ttlt_ms": 40760,
+        "pre_inference_ms": 70,
+        "service_tbt_ms": 9,
+        "service_ttft_ms": 347,
+        "service_ttlt_ms": 40964,
+        "user_visible_ttft_ms": 277
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261028013813-46c98b50-prefill-r4-dp0-prefill"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 11,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "fa5a85812df4c36dae37fda168f4202494b273a8059d4299011e031aa1a5fdce",
+  "board": [
+    "FRAPE",
+    "REMAN",
+    "OSAGE",
+    "TOTEM",
+    "EWERY"
+  ],
+  "path": [
+    {
+      "slot": "v2",
+      "word": "RESOW"
+    },
+    {
+      "slot": "h3",
+      "word": "OSAGE"
+    },
+    {
+      "slot": "h2",
+      "word": "REMAN"
+    },
+    {
+      "slot": "h4",
+      "word": "TOTEM"
+    },
+    {
+      "slot": "h1",
+      "word": "FRAPE"
+    },
+    {
+      "slot": "v1",
+      "word": "FROTE"
+    },
+    {
+      "slot": "h5",
+      "word": "EWERY"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 33,
+  "saved_responses": 33,
+  "input_tokens": 27905,
+  "output_tokens": 58711,
+  "total_tokens": 86616,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 541.6352707000333,
+  "this_execution_seconds": 542.1252149000065,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

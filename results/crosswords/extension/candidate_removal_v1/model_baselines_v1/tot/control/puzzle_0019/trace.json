@@ -1,0 +1,2848 @@
+[
+  {
+    "round": 1,
+    "candidate_count": 5,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "PRINT",
+          "_____",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "_____",
+          "SIMAR",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "_____",
+          "_____",
+          "SCISE",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "SENSE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "_____",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 2,
+    "candidate_count": 18,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "_____",
+          "SIMAR",
+          "SLICE",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h3",
+            "word": "SLICE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 2,
+        "board": [
+          "_____",
+          "SIMAR",
+          "_____",
+          "SENSE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "_____",
+          "SIMAR",
+          "_____",
+          "_____",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "____T",
+          "SIMAR",
+          "____E",
+          "____E",
+          "____D"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 5,
+        "board": [
+          "P____",
+          "S____",
+          "SCISE",
+          "S____",
+          "T____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 6,
+        "board": [
+          "_R___",
+          "_I___",
+          "SCISE",
+          "_E___",
+          "_R___"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 7,
+        "board": [
+          "__I__",
+          "__M__",
+          "SCISE",
+          "__N__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 8,
+        "board": [
+          "___N_",
+          "___A_",
+          "SCISE",
+          "___S_",
+          "___A_"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 9,
+        "board": [
+          "____T",
+          "____R",
+          "SCISE",
+          "____E",
+          "____D"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 10,
+        "board": [
+          "PRINT",
+          "_____",
+          "_____",
+          "SENSE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 11,
+        "board": [
+          "_____",
+          "_____",
+          "SCISE",
+          "SENSE",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 12,
+        "board": [
+          "_____",
+          "_____",
+          "_____",
+          "SENSE",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 13,
+        "board": [
+          "A____",
+          "L____",
+          "E____",
+          "R____",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v1",
+            "word": "ALERT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "_R___",
+          "_I___",
+          "_C___",
+          "_E___",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 15,
+        "board": [
+          "__O__",
+          "__X__",
+          "__I__",
+          "__D__",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v3",
+            "word": "OXIDE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 16,
+        "board": [
+          "___N_",
+          "___A_",
+          "___S_",
+          "___S_",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 17,
+        "board": [
+          "____T",
+          "____R",
+          "____E",
+          "____E",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      0,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": 3,
+    "candidate_count": 23,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S____",
+          "S____",
+          "T____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_C___",
+          "_E___",
+          "_R___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "__I__",
+          "__N__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "___S_",
+          "___S_",
+          "___A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "____E",
+          "____E",
+          "____D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 5,
+        "board": [
+          "P____",
+          "SIMAR",
+          "S____",
+          "SENSE",
+          "T____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 6,
+        "board": [
+          "_R___",
+          "SIMAR",
+          "_C___",
+          "SENSE",
+          "_R___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 7,
+        "board": [
+          "__I__",
+          "SIMAR",
+          "__I__",
+          "SENSE",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 8,
+        "board": [
+          "___N_",
+          "SIMAR",
+          "___S_",
+          "SENSE",
+          "___A_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 9,
+        "board": [
+          "____T",
+          "SIMAR",
+          "____E",
+          "SENSE",
+          "____D"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 10,
+        "board": [
+          "_R___",
+          "SIMAR",
+          "_C___",
+          "_E___",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 11,
+        "board": [
+          "__I__",
+          "SIMAR",
+          "__I__",
+          "__N__",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 12,
+        "board": [
+          "___N_",
+          "SIMAR",
+          "___S_",
+          "___S_",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 13,
+        "board": [
+          "____T",
+          "SIMAR",
+          "____E",
+          "____E",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 14,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_____",
+          "_____",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          },
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 15,
+        "board": [
+          "P___T",
+          "SIMAR",
+          "S___E",
+          "S___E",
+          "T___D"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 16,
+        "board": [
+          "_R__T",
+          "SIMAR",
+          "_C__E",
+          "_E__E",
+          "_R__D"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 17,
+        "board": [
+          "__I_T",
+          "SIMAR",
+          "__I_E",
+          "__N_E",
+          "__E_D"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 18,
+        "board": [
+          "___NT",
+          "SIMAR",
+          "___SE",
+          "___SE",
+          "___AD"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 19,
+        "board": [
+          "PRINT",
+          "S____",
+          "SCISE",
+          "S____",
+          "T____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 20,
+        "board": [
+          "P____",
+          "SIMAR",
+          "SCISE",
+          "S____",
+          "T____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 21,
+        "board": [
+          "P____",
+          "S____",
+          "SCISE",
+          "SENSE",
+          "T____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 22,
+        "board": [
+          "P____",
+          "S____",
+          "SCISE",
+          "S____",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 4,
+    "candidate_count": 19,
+    "rejected_placements": 1,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S____",
+          "T____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC___",
+          "SE___",
+          "TR___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S_I__",
+          "S_N__",
+          "T_E__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S__S_",
+          "S__S_",
+          "T__A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S___E",
+          "S___E",
+          "T___D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 5,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "_E___",
+          "_R___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 6,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_C___",
+          "SENSE",
+          "_R___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 7,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_C___",
+          "_E___",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 8,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_CI__",
+          "_EN__",
+          "_RE__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 9,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SLICE",
+          "__N__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "h3",
+            "word": "SLICE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 10,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "__I__",
+          "__N__",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 11,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "__IS_",
+          "__NS_",
+          "__EA_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 12,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "__I_E",
+          "__N_E",
+          "__E_D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 13,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_C_S_",
+          "_E_S_",
+          "_R_A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 14,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "___SE",
+          "___SE",
+          "___AD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 15,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SLICE",
+          "____E",
+          "____D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "h3",
+            "word": "SLICE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 16,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "____E",
+          "SENSE",
+          "____D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 17,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "____E",
+          "____E",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 18,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "_C__E",
+          "_E__E",
+          "_R__D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 5,
+    "candidate_count": 15,
+    "rejected_placements": 3,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SE___",
+          "TR___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 1,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S_N__",
+          "T_E__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 2,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S__S_",
+          "T__A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 3,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S___E",
+          "T___D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 4,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC___",
+          "SENSE",
+          "TR___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 5,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC___",
+          "SE___",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 6,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCI__",
+          "SEN__",
+          "TRE__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 7,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC_S_",
+          "SE_S_",
+          "TR_A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 8,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC__E",
+          "SE__E",
+          "TR__D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 9,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S_I__",
+          "SENSE",
+          "T_E__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 10,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S_IS_",
+          "S_NS_",
+          "T_EA_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 11,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S_I_E",
+          "S_N_E",
+          "T_E_D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 12,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S__SE",
+          "S__SE",
+          "T__AD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 13,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S___E",
+          "SENSE",
+          "T___D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 14,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "S___E",
+          "S___E",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 96
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 6,
+    "candidate_count": 18,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SENSE",
+          "TR___"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 1,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SE___",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 2,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SE_S_",
+          "TR_A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 3,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SE__E",
+          "TR__D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 4,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SENSE",
+          "T_E__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 5,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S_N__",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 6,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SEN__",
+          "TRE__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 7,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S_NS_",
+          "T_EA_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 8,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S_N_E",
+          "T_E_D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 9,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SENSE",
+          "T__A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 10,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S__S_",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 11,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S__SE",
+          "T__AD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 12,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "SENSE",
+          "T___D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 13,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCISE",
+          "S___E",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "h3",
+            "word": "SCISE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 14,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC___",
+          "SENSE",
+          "TREAD"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "h5",
+            "word": "TREAD"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 15,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SCI__",
+          "SENSE",
+          "TRE__"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v3",
+            "word": "IMINE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 16,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC_S_",
+          "SENSE",
+          "TR_A_"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v4",
+            "word": "NASSA"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 17,
+        "board": [
+          "PRINT",
+          "SIMAR",
+          "SC__E",
+          "SENSE",
+          "TR__D"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "PRINT"
+          },
+          {
+            "slot": "h2",
+            "word": "SIMAR"
+          },
+          {
+            "slot": "v1",
+            "word": "PSSST"
+          },
+          {
+            "slot": "v2",
+            "word": "RICER"
+          },
+          {
+            "slot": "h4",
+            "word": "SENSE"
+          },
+          {
+            "slot": "v5",
+            "word": "TREED"
+          }
+        ],
+        "score": 98
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 7,
+    "candidate_count": 1,
+    "rejected_placements": 0,
+    "terminal_board": [
+      "PRINT",
+      "SIMAR",
+      "SCISE",
+      "SENSE",
+      "TREAD"
+    ]
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "algorithm": "beam search; model proposals and grouped model scoring",
+  "settings": {
+    "beam_width": 5,
+    "proposals_per_parent": 5,
+    "max_rounds": 10,
+    "max_requests": 60,
+    "max_completion_tokens": 16384,
+    "timeout_seconds": 240,
+    "automatic_retries": 0
+  },
+  "inputs": {
+    "clues": {
+      "h1": "A woodland",
+      "h2": "An alarm",
+      "h3": "A tropical lizard",
+      "h4": "To increase; to lift up; to rear",
+      "h5": "A duck, or its down; a quilt or comforter",
+      "v1": "To stare at angrily; a harsh light",
+      "v2": "A veranda",
+      "v3": "A plant allied to the arum",
+      "v4": "An edible seaweed (if you say so)",
+      "v5": "An Arab prince"
+    },
+    "candidates": {
+      "h1": [
+        "GLADE",
+        "TIMBER",
+        "THICK",
+        "BRUSH",
+        "DENSE",
+        "GREEN",
+        "JAPAN",
+        "COPSE",
+        "FLORA"
+      ],
+      "h2": [
+        "ALARM",
+        "ALERT",
+        "LARUM",
+        "READY",
+        "WAKER",
+        "SIREN",
+        "PANIC",
+        "BLARE",
+        "SOUND",
+        "BEEPI"
+      ],
+      "h3": [
+        "GECKO",
+        "DRACO",
+        "ANOLE",
+        "LIZAR",
+        "REPTO",
+        "TOADY",
+        "TOCKO",
+        "CHUCK",
+        "ANOLE",
+        "AGAMA"
+      ],
+      "h4": [
+        "RAISE",
+        "HOIST",
+        "BOOST",
+        "LIFT",
+        "HEAVE",
+        "ELEVA",
+        "LIFTS",
+        "RAISE",
+        "HOIST",
+        "BRINK"
+      ],
+      "h5": [
+        "EIDER",
+        "DUVET",
+        "QUILT",
+        "DOWNY",
+        "SOFTY",
+        "COVER",
+        "BEDDY",
+        "LINEN",
+        "WARMY",
+        "SNUGG"
+      ],
+      "v1": [
+        "GLARE",
+        "STARE",
+        "GAZE",
+        "GLOAT",
+        "GLINT",
+        "SCOWL",
+        "BEAMY",
+        "FLASH",
+        "GLEAM",
+        "LASER"
+      ],
+      "v2": [
+        "STOOP",
+        "PORCH",
+        "LANAI",
+        "PATIO",
+        "TERAC",
+        "COURT",
+        "LODGE",
+        "PATIO",
+        "STOOP",
+        "VERAN"
+      ],
+      "v3": [
+        "AROID",
+        "ALISM",
+        "TUBER",
+        "SEPAL",
+        "SPIKE",
+        "SPORE",
+        "SPIKE",
+        "AROID",
+        "SPIKE",
+        "SPIKE"
+      ],
+      "v4": [
+        "NORI",
+        "KOMBU",
+        "WAKAM",
+        "DULSE",
+        "SUSHI",
+        "HIJIK",
+        "NORI",
+        "NORI",
+        "NORI",
+        "NORI"
+      ],
+      "v5": [
+        "EMEER",
+        "PRINC",
+        "SHEIK",
+        "SULTAN",
+        "RULER",
+        "CALIP",
+        "MAHDI",
+        "MULLA",
+        "KHAN",
+        "IMAMA"
+      ]
+    }
+  },
+  "proposal_prompt": "Solve a 5x5 crossword using the supplied clues and candidate lists.\nh1..h5 are rows top to bottom; v1..v5 are columns left to right.\nUnderscores are empty cells.\n\nPropose up to five promising alternative NEXT placements.\nEach alternative places ONE word in ONE slot with at least one empty cell.\nUse only five-letter uppercase ASCII words from that slot's candidate list.\nEvery existing crossing letter must agree; never overwrite a filled letter.\nDuplicates and wrong-length candidate entries may occur.\nWords may repeat across different slots.\n\nReturn only JSON:\n{\"placements\": [{\"slot\": \"h1\", \"word\": \"ABCDE\"}]}\n\nReplace the example with your actual choices.\nDo not return a whole solution or multiple sequential moves.\nIf no placement is available, return {\"placements\": []}.",
+  "value_prompt": "Evaluate partial 5x5 crossword boards using the supplied clues and\ncandidate lists. h1..h5 are rows; v1..v5 are columns.\nUnderscores are unknown letters.\n\nFor EACH supplied board ID, estimate how promising it is for reaching\na complete grid whose ten words belong to the corresponding candidate\nlists and whose crossing letters agree.\n\nUse an integer score from 0 to 100:\n0 = appears impossible to complete;\n100 = complete and consistent, or extremely promising.\nConsider remaining candidate compatibility, crossings, and clue fit.\nDo not reward a board merely for having more filled cells.\nDo not solve by returning a replacement board.\n\nReturn only JSON:\n{\"scores\": [{\"id\": 0, \"score\": 75}, {\"id\": 1, \"score\": 20}]}\n\nInclude every supplied ID exactly once.",
+  "deployment": "gpt-6-luna-2",
+  "api_version": "2024-12-01-preview",
+  "endpoint": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+  "generation_parameters": "provider defaults except recorded token limit",
+  "legality": "Reject illegal placements; no reference-based pruning",
+  "terminal_policy": "First candidate-consistent complete generated board",
+  "score_policy": "Stable descending score; retain width 5, including zeros",
+  "parser_version": 1
+}

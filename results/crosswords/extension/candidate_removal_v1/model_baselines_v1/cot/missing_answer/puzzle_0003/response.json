@@ -1,0 +1,116 @@
+{
+  "request_sha256": "85c31961aed1ad46761d0ca1dcf70cb5c089470f77a7301292531a15f7103718",
+  "saved_at_utc": "2026-10-30T10:03:07.981442+00:00",
+  "request_seconds": 42.26047050001216,
+  "full_response": {
+    "id": "chatcmpl-EedjF0pLkuVCao1GTf8tkuKGO8jaY",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "Ignoring entries that are not five letters, the h3 candidates can place only **M, P, B, or C** in the third column. The five-letter v3 candidates with one of those third letters are **NOMOS**, **RUPEE**, and **BUCKS**.\n\n- **NOMOS** would require h1 = GENUS, h2 = OROCH, and h5 = SASIN. That makes v1 start **GORS**, with its fourth letter P or F; neither resulting column is in the v1 list.\n- **RUPEE** requires h2 to have U as its third letter, but no five-letter h2 candidate does.\n- **BUCKS** requires h1 to have B as its third letter, but no five-letter h1 candidate does.\n\nSo the supplied candidate lists and crossing rules do not permit a complete grid.\n\nFINAL_BOARD:\n_____\n_____\n_____\n_____\n_____\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354545,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 3512,
+      "prompt_tokens": 959,
+      "total_tokens": 4471,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 3268,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 12,
+        "engine_ttft_ms": 122,
+        "engine_ttlt_ms": 41265,
+        "pre_inference_ms": 188,
+        "service_tbt_ms": 12,
+        "service_ttft_ms": 586,
+        "service_ttlt_ms": 41519,
+        "user_visible_ttft_ms": 398
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r7-dp0-prefill"
+    }
+  }
+}

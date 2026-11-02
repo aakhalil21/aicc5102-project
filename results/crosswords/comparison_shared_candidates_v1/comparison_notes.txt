@@ -1,0 +1,37 @@
+Crossword comparison: supplied candidate-list condition
+
+All methods evaluated on the same 20 puzzle IDs, 0–19.
+Five ToS rows represent five generated implementations on the same puzzles,
+not 100 distinct puzzles. Report all five, not only the fastest.
+
+Saved boards were independently re-evaluated against the current reference
+boards and candidate lists. Recorded evaluations were checked for agreement.
+Original results, model responses, and search traces remain unchanged.
+
+ToS uses adapted code-generation prompts, followed by local DFS with duplicate
+detection. Limits: 300 seconds / 1,000,000 discovered states per puzzle.
+Code-generation tokens and time are reported separately from local search.
+
+CoT uses an adapted zero-shot reasoning prompt with supplied candidate lists,
+one response per puzzle, and no automatic retries.
+
+ToT is an adapted beam-search baseline: width 5, up to 5 proposals per parent,
+grouped model scoring, up to 10 rounds and a 60-request cap. Python checks
+placement legality and candidate consistency. It cannot overwrite letters
+or revisit discarded branches. It is not the original crossword ToT DFS.
+
+The ToT failure on puzzle 16 remains in the denominator. NO_CANDIDATES does
+not establish unsolvability. Partial-board accuracy is included as recorded.
+
+Candidate lists originate from IBM AutoToS. Their exact identity with the
+original ToS paper's experimental lists is unconfirmed. They contain the
+reference answers. Results concern this supplied-candidate condition.
+
+This consolidation checks IDs and saved board evaluations. It does not
+independently verify every saved API prompt against every input manifest.
+
+Timing columns have different scopes: local ToS search time versus recorded
+API request time. They are not identical end-to-end wall-clock measurements.
+Pilot puzzle 0 is included once via its saved batch result.
+Separate ToS pilot runs and earlier development experiments are excluded.
+Missing token usage must be disclosed; recorded totals may then be incomplete.

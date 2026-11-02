@@ -1,0 +1,116 @@
+{
+  "request_sha256": "16a7362efea015e34fffab8789cfe65cac52f0a932e30a1f402ea50b536cb9ec",
+  "saved_at_utc": "2026-10-30T10:12:52.164429+00:00",
+  "request_seconds": 71.13240289999521,
+  "full_response": {
+    "id": "chatcmpl-EedsDvk0xeRM1RTvTxR7zmOBXIDgT",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The candidate lists are inconsistent at the crossing of h1 and v4. The five-letter h1 candidates give these letters in column 4: A, E, A, Y, G, or D. The five-letter v4 candidates give one of P, M, O, T, H, or N in their first position. These sets do not overlap, so no complete grid can satisfy the constraints.\n\nFINAL_BOARD:\n_____\n_____\n_____\n_____\n_____\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793355101,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 5309,
+      "prompt_tokens": 934,
+      "total_tokens": 6243,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 5140,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 13,
+        "engine_ttft_ms": 1309,
+        "engine_ttlt_ms": 70298,
+        "pre_inference_ms": 175,
+        "service_tbt_ms": 13,
+        "service_ttft_ms": 1574,
+        "service_ttlt_ms": 70560,
+        "user_visible_ttft_ms": 1399
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r8-dp0-prefill"
+    }
+  }
+}

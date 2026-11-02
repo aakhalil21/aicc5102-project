@@ -1,0 +1,158 @@
+{
+  "algorithm": "beam search; model proposals and grouped model scoring",
+  "settings": {
+    "beam_width": 5,
+    "proposals_per_parent": 5,
+    "max_rounds": 10,
+    "max_requests": 60,
+    "max_completion_tokens": 16384,
+    "timeout_seconds": 240,
+    "automatic_retries": 0
+  },
+  "inputs": {
+    "clues": {
+      "h1": "A deity associated with a natural object",
+      "h2": "A habit or custom",
+      "h3": "To munch",
+      "h4": "Inquires into; forces open using leverage",
+      "h5": "Extra; to withhold punishment; thin",
+      "v1": "A fool; a stupid person",
+      "v2": "To displace illegally or unfairly",
+      "v3": "A craze",
+      "v4": "An inciter; various moths whose larva feed on tree leaves; a lobster bearing an egg mass; one who collects eggs",
+      "v5": "To sneeze"
+    },
+    "candidates": {
+      "h1": [
+        "NYMPH",
+        "DIANE",
+        "NUMEN",
+        "TERRA",
+        "ATLAS",
+        "DRYAD",
+        "NYMPS",
+        "ORION",
+        "ZEBRA",
+        "FLORA"
+      ],
+      "h2": [
+        "USAGE",
+        "WONTS",
+        "CUSTOM",
+        "HABIT",
+        "MANNR",
+        "QUIRK",
+        "TREND",
+        "FETISH",
+        "FADDISH",
+        "STYLE"
+      ],
+      "h3": [
+        "CHOMP",
+        "MUNCH",
+        "MUNGE",
+        "MASTI",
+        "CRUNCH",
+        "NIBBL",
+        "GULPS",
+        "DEVOU",
+        "NOSH",
+        "DINES"
+      ],
+      "h4": [
+        "PRYED",
+        "WEDGE",
+        "LEVER",
+        "PRIES",
+        "PROBE",
+        "CROWB",
+        "FORCE",
+        "JIMMY",
+        "PRISE",
+        "YANK"
+      ],
+      "h5": [
+        "SPARE",
+        "EXTRA",
+        "BONUS",
+        "OTHER",
+        "FRILL",
+        "ADDED",
+        "MORE",
+        "PLUS",
+        "BONUS",
+        "EXTRA"
+      ],
+      "v1": [
+        "DUMMY",
+        "DUNCE",
+        "NUMPS",
+        "GOOSE",
+        "SILLI",
+        "DOOFY",
+        "NINNY",
+        "CLOWN",
+        "GOONY",
+        "CRAZY"
+      ],
+      "v2": [
+        "OUST",
+        "EJECT",
+        "USURP",
+        "DISPL",
+        "EXPEL",
+        "BANIS",
+        "EVICT",
+        "FORCE",
+        "SHIFT",
+        "MOVE"
+      ],
+      "v3": [
+        "CRAZE",
+        "FADD",
+        "FRENZ",
+        "MANIA",
+        "RAGE",
+        "FURAN",
+        "STORM",
+        "FEVER",
+        "FADDY",
+        "HOBBY"
+      ],
+      "v4": [
+        "EGGER",
+        "MIMIC",
+        "TITCH",
+        "TWITCH",
+        "GOAD",
+        "GOADE",
+        "BAIT",
+        "TRICK",
+        "PROVO",
+        "PRANK"
+      ],
+      "v5": [
+        "ATCH",
+        "NEESE",
+        "ITCHY",
+        "ARISE",
+        "UPRIS",
+        "ACHOO",
+        "HATCH",
+        "MATCH",
+        "CATCH",
+        "CRUSH"
+      ]
+    }
+  },
+  "proposal_prompt": "Solve a 5x5 crossword using the supplied clues and candidate lists.\nh1..h5 are rows top to bottom; v1..v5 are columns left to right.\nUnderscores are empty cells.\n\nPropose up to five promising alternative NEXT placements.\nEach alternative places ONE word in ONE slot with at least one empty cell.\nUse only five-letter uppercase ASCII words from that slot's candidate list.\nEvery existing crossing letter must agree; never overwrite a filled letter.\nDuplicates and wrong-length candidate entries may occur.\nWords may repeat across different slots.\n\nReturn only JSON:\n{\"placements\": [{\"slot\": \"h1\", \"word\": \"ABCDE\"}]}\n\nReplace the example with your actual choices.\nDo not return a whole solution or multiple sequential moves.\nIf no placement is available, return {\"placements\": []}.",
+  "value_prompt": "Evaluate partial 5x5 crossword boards using the supplied clues and\ncandidate lists. h1..h5 are rows; v1..v5 are columns.\nUnderscores are unknown letters.\n\nFor EACH supplied board ID, estimate how promising it is for reaching\na complete grid whose ten words belong to the corresponding candidate\nlists and whose crossing letters agree.\n\nUse an integer score from 0 to 100:\n0 = appears impossible to complete;\n100 = complete and consistent, or extremely promising.\nConsider remaining candidate compatibility, crossings, and clue fit.\nDo not reward a board merely for having more filled cells.\nDo not solve by returning a replacement board.\n\nReturn only JSON:\n{\"scores\": [{\"id\": 0, \"score\": 75}, {\"id\": 1, \"score\": 20}]}\n\nInclude every supplied ID exactly once.",
+  "deployment": "gpt-6-luna-2",
+  "api_version": "2024-12-01-preview",
+  "endpoint": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+  "generation_parameters": "provider defaults except recorded token limit",
+  "legality": "Reject illegal placements; no reference-based pruning",
+  "terminal_policy": "First candidate-consistent complete generated board",
+  "score_policy": "Stable descending score; retain width 5, including zeros",
+  "parser_version": 1
+}

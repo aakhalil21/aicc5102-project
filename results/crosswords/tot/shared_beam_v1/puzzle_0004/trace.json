@@ -1,0 +1,2897 @@
+[
+  {
+    "round": 1,
+    "candidate_count": 5,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ELECT",
+          "_____",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "_____",
+          "HELIX",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "_____",
+          "_____",
+          "EROSE",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "__E__",
+          "__L__",
+          "__O__",
+          "__P__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "___C_",
+          "___I_",
+          "___D_",
+          "___E_",
+          "___R_"
+        ],
+        "path": [
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      1,
+      2,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "round": 2,
+    "candidate_count": 19,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "ELECT",
+          "HELIX",
+          "_____",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 1,
+        "board": [
+          "C____",
+          "HELIX",
+          "E____",
+          "S____",
+          "S____"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 2,
+        "board": [
+          "_H___",
+          "HELIX",
+          "_R___",
+          "_O___",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "__E__",
+          "HELIX",
+          "__O__",
+          "__P__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 4,
+        "board": [
+          "___C_",
+          "HELIX",
+          "___D_",
+          "___E_",
+          "___R_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 5,
+        "board": [
+          "ELECT",
+          "_____",
+          "EROSE",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 6,
+        "board": [
+          "_____",
+          "HELIX",
+          "EROSE",
+          "_____",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 7,
+        "board": [
+          "C____",
+          "H____",
+          "EROSE",
+          "S____",
+          "S____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 8,
+        "board": [
+          "_H___",
+          "_E___",
+          "EROSE",
+          "_O___",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 9,
+        "board": [
+          "__E__",
+          "__L__",
+          "EROSE",
+          "__P__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 10,
+        "board": [
+          "ELECT",
+          "__L__",
+          "__O__",
+          "__P__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 11,
+        "board": [
+          "__E__",
+          "__L__",
+          "__O__",
+          "SOPER",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 92
+      },
+      {
+        "id": 12,
+        "board": [
+          "__E__",
+          "__L__",
+          "__O__",
+          "__P__",
+          "STERL"
+        ],
+        "path": [
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h5",
+            "word": "STERL"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 13,
+        "board": [
+          "ELECT",
+          "_____",
+          "_____",
+          "DRUNK",
+          "_____"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          },
+          {
+            "slot": "h4",
+            "word": "DRUNK"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 14,
+        "board": [
+          "ELECT",
+          "_____",
+          "_____",
+          "_____",
+          "QUIDS"
+        ],
+        "path": [
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          },
+          {
+            "slot": "h5",
+            "word": "QUIDS"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 15,
+        "board": [
+          "ELECT",
+          "___I_",
+          "___D_",
+          "___E_",
+          "___R_"
+        ],
+        "path": [
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          },
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 16,
+        "board": [
+          "___C_",
+          "___I_",
+          "___D_",
+          "SOPER",
+          "___R_"
+        ],
+        "path": [
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 17,
+        "board": [
+          "___C_",
+          "___I_",
+          "___D_",
+          "___E_",
+          "STERL"
+        ],
+        "path": [
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          },
+          {
+            "slot": "h5",
+            "word": "STERL"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 18,
+        "board": [
+          "C__C_",
+          "H__I_",
+          "E__D_",
+          "S__E_",
+          "S__R_"
+        ],
+        "path": [
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      1,
+      3,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "round": 3,
+    "candidate_count": 18,
+    "rejected_placements": 2,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "CH___",
+          "HELIX",
+          "ER___",
+          "SO___",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 1,
+        "board": [
+          "C_E__",
+          "HELIX",
+          "E_O__",
+          "S_P__",
+          "S_E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 2,
+        "board": [
+          "C__C_",
+          "HELIX",
+          "E__D_",
+          "S__E_",
+          "S__R_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 3,
+        "board": [
+          "C___E",
+          "HELIX",
+          "E___E",
+          "S___R",
+          "S___T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 4,
+        "board": [
+          "ELECT",
+          "HELIX",
+          "__O__",
+          "__P__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 5,
+        "board": [
+          "__E__",
+          "HELIX",
+          "EROSE",
+          "__P__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 6,
+        "board": [
+          "_HE__",
+          "HELIX",
+          "_RO__",
+          "_OP__",
+          "_NE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 7,
+        "board": [
+          "C____",
+          "HELIX",
+          "EROSE",
+          "S____",
+          "S____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 8,
+        "board": [
+          "_H___",
+          "HELIX",
+          "EROSE",
+          "_O___",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 9,
+        "board": [
+          "___S_",
+          "HELIX",
+          "EROSE",
+          "___E_",
+          "___R_"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 10,
+        "board": [
+          "____E",
+          "HELIX",
+          "EROSE",
+          "____R",
+          "____T"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 11,
+        "board": [
+          "CH___",
+          "HE___",
+          "EROSE",
+          "SO___",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 12,
+        "board": [
+          "C_E__",
+          "H_L__",
+          "EROSE",
+          "S_P__",
+          "S_E__"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 13,
+        "board": [
+          "C___E",
+          "H___X",
+          "EROSE",
+          "S___R",
+          "S___T"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 14,
+        "board": [
+          "C____",
+          "H____",
+          "EROSE",
+          "SOUSE",
+          "S____"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "h4",
+            "word": "SOUSE"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 15,
+        "board": [
+          "_HE__",
+          "_EL__",
+          "EROSE",
+          "_OP__",
+          "_NE__"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 16,
+        "board": [
+          "_H___",
+          "_E___",
+          "EROSE",
+          "SOPER",
+          "_N___"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 96
+      },
+      {
+        "id": 17,
+        "board": [
+          "_H__E",
+          "_E__X",
+          "EROSE",
+          "_O__R",
+          "_N__T"
+        ],
+        "path": [
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 96
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "round": 4,
+    "candidate_count": 22,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "CH___",
+          "HELIX",
+          "EROSE",
+          "SO___",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 1,
+        "board": [
+          "CHE__",
+          "HELIX",
+          "ERO__",
+          "SOP__",
+          "SNE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 2,
+        "board": [
+          "CH__E",
+          "HELIX",
+          "ER__E",
+          "SO__R",
+          "SN__T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 3,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ER___",
+          "SO___",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 4,
+        "board": [
+          "CH___",
+          "HELIX",
+          "ER___",
+          "SOPER",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 5,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "E_O__",
+          "S_P__",
+          "S_E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 6,
+        "board": [
+          "C_E__",
+          "HELIX",
+          "EROSE",
+          "S_P__",
+          "S_E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 7,
+        "board": [
+          "C_E__",
+          "HELIX",
+          "E_O__",
+          "SOPER",
+          "S_E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 8,
+        "board": [
+          "C_E__",
+          "HELIX",
+          "E_O__",
+          "S_P__",
+          "SNERT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h5",
+            "word": "SNERT"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 9,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "E___E",
+          "S___R",
+          "S___T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 10,
+        "board": [
+          "C___E",
+          "HELIX",
+          "EROSE",
+          "S___R",
+          "S___T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 11,
+        "board": [
+          "C___E",
+          "HELIX",
+          "E___E",
+          "SOPER",
+          "S___T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 12,
+        "board": [
+          "C___E",
+          "HELIX",
+          "E___E",
+          "S___R",
+          "SNERT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h5",
+            "word": "SNERT"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 13,
+        "board": [
+          "C__SE",
+          "HELIX",
+          "E__SE",
+          "S__ER",
+          "S__RT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 14,
+        "board": [
+          "ELECT",
+          "HELIX",
+          "EROSE",
+          "__P__",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h1",
+            "word": "ELECT"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 15,
+        "board": [
+          "__E__",
+          "HELIX",
+          "EROSE",
+          "SOPER",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 16,
+        "board": [
+          "__E__",
+          "HELIX",
+          "EROSE",
+          "TIPSY",
+          "__E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h4",
+            "word": "TIPSY"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 17,
+        "board": [
+          "__E__",
+          "HELIX",
+          "EROSE",
+          "__P__",
+          "STERL"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "h5",
+            "word": "STERL"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 18,
+        "board": [
+          "_HE__",
+          "HELIX",
+          "EROSE",
+          "_OP__",
+          "_NE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 98
+      },
+      {
+        "id": 19,
+        "board": [
+          "_HEC_",
+          "HELIX",
+          "_ROD_",
+          "_OPE_",
+          "_NER_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 20,
+        "board": [
+          "_HE_E",
+          "HELIX",
+          "_RO_E",
+          "_OP_R",
+          "_NE_T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 99
+      },
+      {
+        "id": 21,
+        "board": [
+          "_HE__",
+          "HELIX",
+          "_RO__",
+          "SOPER",
+          "_NE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 98
+      }
+    ],
+    "retained_ids": [
+      0,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "round": 5,
+    "candidate_count": 17,
+    "rejected_placements": 2,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "CHE__",
+          "HELIX",
+          "EROSE",
+          "SOP__",
+          "SNE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 1,
+        "board": [
+          "CH_S_",
+          "HELIX",
+          "EROSE",
+          "SO_E_",
+          "SN_R_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 2,
+        "board": [
+          "CH__E",
+          "HELIX",
+          "EROSE",
+          "SO__R",
+          "SN__T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 3,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ER__E",
+          "SO__R",
+          "SN__T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 4,
+        "board": [
+          "CH__E",
+          "HELIX",
+          "ER__E",
+          "SOPER",
+          "SN__T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 5,
+        "board": [
+          "CH__E",
+          "HELIX",
+          "ER__E",
+          "SO__R",
+          "SNERT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h5",
+            "word": "SNERT"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 6,
+        "board": [
+          "CHE_E",
+          "HELIX",
+          "ERO_E",
+          "SOP_R",
+          "SNE_T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 7,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "EROSE",
+          "SO___",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 8,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ERO__",
+          "SOP__",
+          "SNE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 9,
+        "board": [
+          "CH___",
+          "HELIX",
+          "EROSE",
+          "SOPER",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 10,
+        "board": [
+          "CHE__",
+          "HELIX",
+          "ERO__",
+          "SOPER",
+          "SNE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 11,
+        "board": [
+          "CH_S_",
+          "HELIX",
+          "ER_S_",
+          "SOPER",
+          "SN_R_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 12,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ER___",
+          "SOPER",
+          "SN___"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 13,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "EROSE",
+          "S_P__",
+          "S_E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 14,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "E_O__",
+          "SOPER",
+          "S_E__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 100
+      },
+      {
+        "id": 15,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "E_O__",
+          "S_P__",
+          "STERL"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "h5",
+            "word": "STERL"
+          }
+        ],
+        "score": 0
+      },
+      {
+        "id": 16,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "E_O_E",
+          "S_P_R",
+          "S_E_T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 100
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 6,
+    "candidate_count": 18,
+    "rejected_placements": 0,
+    "scored_candidates": [
+      {
+        "id": 0,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "EROSE",
+          "SOP__",
+          "SNE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 1,
+        "board": [
+          "CHE__",
+          "HELIX",
+          "EROSE",
+          "SOPER",
+          "SNE__"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 2,
+        "board": [
+          "CHE__",
+          "HELIX",
+          "EROSE",
+          "SOP__",
+          "SNERT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "h5",
+            "word": "SNERT"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 3,
+        "board": [
+          "CHES_",
+          "HELIX",
+          "EROSE",
+          "SOPE_",
+          "SNER_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 4,
+        "board": [
+          "CHE_E",
+          "HELIX",
+          "EROSE",
+          "SOP_R",
+          "SNE_T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 5,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "EROSE",
+          "SO_E_",
+          "SN_R_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 6,
+        "board": [
+          "CH_S_",
+          "HELIX",
+          "EROSE",
+          "SOPER",
+          "SN_R_"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 7,
+        "board": [
+          "CH_S_",
+          "HELIX",
+          "EROSE",
+          "SO_E_",
+          "SNERT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          },
+          {
+            "slot": "h5",
+            "word": "SNERT"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 8,
+        "board": [
+          "CH_SE",
+          "HELIX",
+          "EROSE",
+          "SO_ER",
+          "SN_RT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 9,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "EROSE",
+          "SO__R",
+          "SN__T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 10,
+        "board": [
+          "CH__E",
+          "HELIX",
+          "EROSE",
+          "SOPER",
+          "SN__T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 11,
+        "board": [
+          "CH__E",
+          "HELIX",
+          "EROSE",
+          "SO__R",
+          "SNERT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "h3",
+            "word": "EROSE"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h5",
+            "word": "SNERT"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 12,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ER__E",
+          "SOPER",
+          "SN__T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 13,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ER__E",
+          "SO__R",
+          "SNERT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "h5",
+            "word": "SNERT"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 14,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ERO_E",
+          "SOP_R",
+          "SNE_T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 15,
+        "board": [
+          "CHESE",
+          "HELIX",
+          "ER_SE",
+          "SO_ER",
+          "SN_RT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h1",
+            "word": "CHESE"
+          },
+          {
+            "slot": "v4",
+            "word": "SISER"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 16,
+        "board": [
+          "CHE_E",
+          "HELIX",
+          "ERO_E",
+          "SOPER",
+          "SNE_T"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          },
+          {
+            "slot": "v3",
+            "word": "ELOPE"
+          }
+        ],
+        "score": 97
+      },
+      {
+        "id": 17,
+        "board": [
+          "CH_CE",
+          "HELIX",
+          "ER_DE",
+          "SOPER",
+          "SN_RT"
+        ],
+        "path": [
+          {
+            "slot": "h2",
+            "word": "HELIX"
+          },
+          {
+            "slot": "v1",
+            "word": "CHESS"
+          },
+          {
+            "slot": "v2",
+            "word": "HERON"
+          },
+          {
+            "slot": "v5",
+            "word": "EXERT"
+          },
+          {
+            "slot": "h4",
+            "word": "SOPER"
+          },
+          {
+            "slot": "v4",
+            "word": "CIDER"
+          }
+        ],
+        "score": 0
+      }
+    ],
+    "retained_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "round": 7,
+    "candidate_count": 10,
+    "rejected_placements": 0,
+    "terminal_board": [
+      "CHESE",
+      "HELIX",
+      "EROSE",
+      "SOPER",
+      "SNERT"
+    ]
+  }
+]

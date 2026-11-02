@@ -1,0 +1,56 @@
+{
+  "puzzle_id": 17,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "60a4ce6f43cf3e695ab8bd994dfeb7c5c2156e66131dda6c340e57105eea67a9",
+  "board": [
+    "NUMEN",
+    "USAGE",
+    "MUNGE",
+    "PRIES",
+    "SPARE"
+  ],
+  "path": [
+    {
+      "slot": "h1",
+      "word": "NUMEN"
+    },
+    {
+      "slot": "h2",
+      "word": "USAGE"
+    },
+    {
+      "slot": "h3",
+      "word": "MUNGE"
+    },
+    {
+      "slot": "h5",
+      "word": "SPARE"
+    },
+    {
+      "slot": "h4",
+      "word": "PRIES"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 21,
+  "saved_responses": 21,
+  "input_tokens": 18018,
+  "output_tokens": 31446,
+  "total_tokens": 49464,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 273.5501154999947,
+  "this_execution_seconds": 273.88156249999884,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

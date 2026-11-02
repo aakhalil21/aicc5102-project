@@ -1,0 +1,116 @@
+{
+  "request_sha256": "767ce0ec309bd4e6c06009a05e849932fba80593c3b12abcf267bba7f8cb676b",
+  "saved_at_utc": "2026-10-30T10:11:41.020277+00:00",
+  "request_seconds": 64.53452749998542,
+  "full_response": {
+    "id": "chatcmpl-EedrAZxRHEW0H9P9W1Ce0h0558vJj",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The crossing constraints force a contradiction:\n\n- The only h1 candidate beginning with a letter available at the top of v1 is **KINGY**. That makes v1 start with K.\n- For v1 to cross h2, **KIANG** is required: the other v1 candidate beginning with K, **KULAN**, would require h2 to start with U, and no h2 candidate does.\n- **KIANG** forces h2 to begin with I, so h2 must be **INTRO**. It also forces h4 to begin with N, making **NAVEL** the only possible h4 candidate, and h5 to begin with G, making **GLEDE** the only possible h5 candidate.\n- Those forced rows give v2 the pattern **I N _ A L**. No five-letter v2 candidate matches that pattern, so the supplied candidate lists admit no complete grid.\n\nFINAL_BOARD:\n_____\n_____\n_____\n_____\n_____\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793355036,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 3963,
+      "prompt_tokens": 946,
+      "total_tokens": 4909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 3711,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 16,
+        "engine_ttft_ms": 145,
+        "engine_ttlt_ms": 63660,
+        "pre_inference_ms": 86,
+        "service_tbt_ms": 16,
+        "service_ttft_ms": 278,
+        "service_ttlt_ms": 63796,
+        "user_visible_ttft_ms": 192
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r3-dp0-prefill"
+    }
+  }
+}

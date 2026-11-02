@@ -1,0 +1,72 @@
+{
+  "puzzle_id": 9,
+  "outcome": "NO_CANDIDATES",
+  "error": null,
+  "manifest_sha256": "c595bedb0d713db064d73b8ddf8d40f882503cf2b9d3079fc0834972277d8ec8",
+  "board": [
+    "ERUCT",
+    "VENUE",
+    "AWARN",
+    "DIPSO",
+    "ENTER"
+  ],
+  "path": [
+    {
+      "slot": "h4",
+      "word": "DIPSO"
+    },
+    {
+      "slot": "v4",
+      "word": "CURSE"
+    },
+    {
+      "slot": "h2",
+      "word": "VENUE"
+    },
+    {
+      "slot": "v5",
+      "word": "TENOR"
+    },
+    {
+      "slot": "h5",
+      "word": "ENTER"
+    },
+    {
+      "slot": "h3",
+      "word": "AWARN"
+    },
+    {
+      "slot": "v1",
+      "word": "EVADE"
+    },
+    {
+      "slot": "v2",
+      "word": "REWIN"
+    },
+    {
+      "slot": "v3",
+      "word": "UNAPT"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": false,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 50,
+  "saved_responses": 50,
+  "input_tokens": 40971,
+  "output_tokens": 92920,
+  "total_tokens": 133891,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 843.2978062999318,
+  "this_execution_seconds": 844.1105681999761,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

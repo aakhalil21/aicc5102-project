@@ -1,0 +1,116 @@
+{
+  "request_sha256": "3ffe0b2d15d0effbf9b9b08279b51b1ef097d65da00b20cf438ad588c6ea5efc",
+  "saved_at_utc": "2026-10-29T15:39:00.492430+00:00",
+  "request_seconds": 20.062412800005404,
+  "full_response": {
+    "id": "chatcmpl-EeMV6XNp4ubgOhry0nYrcnPaYrtHQ",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "**Step-by-step:**\n\n1. For h1, **BEBOP** fits the clue about dissonant jazz with improvisation and complex rhythms.\n2. Its letters give the first letter of each column: B, E, B, O, P. The matching column candidates are **BUFFO**, **ERROR**, **BEING**, **ONAGA**, and **PAREL**.\n3. Reading those columns downward gives the remaining row letters:\n   - h2: **URENA**\n   - h3: **FRIAR**\n   - h4: **FONGE**\n   - h5: **ORGAL**\n4. Each resulting row is a five-letter candidate, and the crossing letters agree.\n\nFINAL_BOARD:\nBEBOP\nURENA\nFRIAR\nFONGE\nORGAL\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288320,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1728,
+      "prompt_tokens": 956,
+      "total_tokens": 2684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1536,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 119,
+        "engine_ttlt_ms": 19380,
+        "pre_inference_ms": 94,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 288,
+        "service_ttlt_ms": 19545,
+        "user_visible_ttft_ms": 194
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r8-dp0-prefill"
+    }
+  }
+}

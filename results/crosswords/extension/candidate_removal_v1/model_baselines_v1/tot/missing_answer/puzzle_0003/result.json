@@ -1,0 +1,72 @@
+{
+  "puzzle_id": 3,
+  "outcome": "NO_CANDIDATES",
+  "error": null,
+  "manifest_sha256": "b835e60873accafaf4fe9897d1dd669e8ea84c1b2e4e55e4c1792365710d98d8",
+  "board": [
+    "CANIS",
+    "OROCH",
+    "RAMEE",
+    "PRONE",
+    "SASIN"
+  ],
+  "path": [
+    {
+      "slot": "h4",
+      "word": "PRONE"
+    },
+    {
+      "slot": "h3",
+      "word": "RAMEE"
+    },
+    {
+      "slot": "v1",
+      "word": "CORPS"
+    },
+    {
+      "slot": "h2",
+      "word": "OROCH"
+    },
+    {
+      "slot": "h5",
+      "word": "SASIN"
+    },
+    {
+      "slot": "v2",
+      "word": "ARARA"
+    },
+    {
+      "slot": "v3",
+      "word": "NOMOS"
+    },
+    {
+      "slot": "v4",
+      "word": "ICENI"
+    },
+    {
+      "slot": "v5",
+      "word": "SHEEN"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": false,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 50,
+  "saved_responses": 50,
+  "input_tokens": 42779,
+  "output_tokens": 70802,
+  "total_tokens": 113581,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 667.5530042999308,
+  "this_execution_seconds": 668.3463485999964,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

@@ -1,0 +1,116 @@
+{
+  "request_sha256": "43cf2a850e71327eeb19d472d30efb602a3dc69036868289fe12d58606b8bc89",
+  "saved_at_utc": "2026-10-30T10:04:22.610264+00:00",
+  "request_seconds": 53.87855760002276,
+  "full_response": {
+    "id": "chatcmpl-EedkGvI3WYGsk7utfXicMKRiLQ7UB",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "Ignoring entries that contain hyphens, h1 can be ELECT, CHOOS, or PICKY. At the first crossing, h1’s first letter must also match a v1 candidate’s first letter. The only shared possibility is C, which forces h1 to be CHOOS.\n\nThat makes the first letter of v3 O, but no valid five-letter v3 candidate begins with O. So the candidate lists and crossing rules admit no complete grid.\n\nFINAL_BOARD:\n_____\n_____\n_____\n_____\n_____\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354608,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 3719,
+      "prompt_tokens": 945,
+      "total_tokens": 4664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 3562,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 14,
+        "engine_ttft_ms": 2158,
+        "engine_ttlt_ms": 53059,
+        "pre_inference_ms": 136,
+        "service_tbt_ms": 14,
+        "service_ttft_ms": 2374,
+        "service_ttlt_ms": 53269,
+        "user_visible_ttft_ms": 2239
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r0-dp0-prefill"
+    }
+  }
+}

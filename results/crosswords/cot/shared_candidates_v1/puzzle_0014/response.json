@@ -1,0 +1,116 @@
+{
+  "request_sha256": "adece4a41a906a9cc80bb2c208a22bf99402912cf1a3bf6438df308e709d2c9c",
+  "saved_at_utc": "2026-10-29T15:43:54.773801+00:00",
+  "request_seconds": 46.856381699995836,
+  "full_response": {
+    "id": "chatcmpl-EeMZQhz37YOA7BIor6SJsQmAQhUCu",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The heraldic mastiff is **ALANT**, so the third letter of h1 is A. The only fitting h1 candidate with A in that position is **GUANG**.\n\nThat makes the first letters of the columns G, U, A, N, G. The matching column candidates are **GUARA** or **GUMBO** for v1, **UNBIT**, **UNTOU**, or **UNHIT** for v2, **ALANT** for v3, **NASSA** for v4, and **GWEEP** for v5. Their second letters give h2 = **UNLAW**, a verb meaning to impose a fine.\n\nAt row 3, the column patterns require _ _ A S E. The matching h3 candidate is **ABASE**; its crossings select **GUARA** for v1 and **UNBIT** for v2. The remaining rows are then **RINSE** and **ATTAP**, which fit their clues.\n\nFINAL_BOARD:\nGUANG\nUNLAW\nABASE\nRINSE\nATTAP\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793288588,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 4280,
+      "prompt_tokens": 957,
+      "total_tokens": 5237,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 4005,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 96,
+        "engine_ttlt_ms": 46102,
+        "pre_inference_ms": 46,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 282,
+        "service_ttlt_ms": 46285,
+        "user_visible_ttft_ms": 237
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025054704-1dd20baa-prefill-r7-dp0-prefill"
+    }
+  }
+}

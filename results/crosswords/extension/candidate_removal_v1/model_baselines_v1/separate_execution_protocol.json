@@ -1,0 +1,47 @@
+{
+  "version": "separate-cot-tot-extension-v1",
+  "puzzle_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "conditions": [
+    "control",
+    "missing_answer"
+  ],
+  "input_sha256": {
+    "control": "3607318135e81232acec3b38a8fe65a4097491076dfa92872fc139af5734fda7",
+    "missing_answer": "2b050ef00bf011150e91eae8c5d680b501f48dd24499524961d4acd91dd4b052"
+  },
+  "cot_prompt": "Solve this 5x5 mini crossword using the supplied clues and candidate lists.\n\nRules:\n- h1 through h5 are the rows, from top to bottom.\n- v1 through v5 are the columns, from left to right.\n- Each answer must contain exactly five uppercase ASCII letters.\n- Each row and column must belong to its own supplied candidate list.\n- Crossing letters must agree.\n- Candidate lists may contain duplicates and wrong-length entries.\n  Ignore entries that cannot fit a five-letter slot.\n- A word may be used in more than one slot.\n\nReason step by step about candidate choices and crossing constraints.\nThen provide your final board exactly once, using this format:\n\nFINAL_BOARD:\nROW1\nROW2\nROW3\nROW4\nROW5\nEND_BOARD\n\nReplace ROW1 through ROW5 with the actual five-letter rows.\nIf you cannot complete the grid, use underscores for unknown letters.\nDo not put explanations inside the final-board block.",
+  "tot_propose_prompt": "Solve a 5x5 crossword using the supplied clues and candidate lists.\nh1..h5 are rows top to bottom; v1..v5 are columns left to right.\nUnderscores are empty cells.\n\nPropose up to five promising alternative NEXT placements.\nEach alternative places ONE word in ONE slot with at least one empty cell.\nUse only five-letter uppercase ASCII words from that slot's candidate list.\nEvery existing crossing letter must agree; never overwrite a filled letter.\nDuplicates and wrong-length candidate entries may occur.\nWords may repeat across different slots.\n\nReturn only JSON:\n{\"placements\": [{\"slot\": \"h1\", \"word\": \"ABCDE\"}]}\n\nReplace the example with your actual choices.\nDo not return a whole solution or multiple sequential moves.\nIf no placement is available, return {\"placements\": []}.",
+  "tot_value_prompt": "Evaluate partial 5x5 crossword boards using the supplied clues and\ncandidate lists. h1..h5 are rows; v1..v5 are columns.\nUnderscores are unknown letters.\n\nFor EACH supplied board ID, estimate how promising it is for reaching\na complete grid whose ten words belong to the corresponding candidate\nlists and whose crossing letters agree.\n\nUse an integer score from 0 to 100:\n0 = appears impossible to complete;\n100 = complete and consistent, or extremely promising.\nConsider remaining candidate compatibility, crossings, and clue fit.\nDo not reward a board merely for having more filled cells.\nDo not solve by returning a replacement board.\n\nReturn only JSON:\n{\"scores\": [{\"id\": 0, \"score\": 75}, {\"id\": 1, \"score\": 20}]}\n\nInclude every supplied ID exactly once.",
+  "tot_settings": {
+    "beam_width": 5,
+    "proposals_per_parent": 5,
+    "max_rounds": 10,
+    "max_requests": 60,
+    "max_completion_tokens": 16384,
+    "timeout_seconds": 240,
+    "automatic_retries": 0
+  },
+  "prompt_policy": "Reuse baseline prompts unchanged. Do not tell the model which condition it receives.",
+  "evaluation_policy": "Evaluate returned boards independently. A missing or invalid board is not proof of unsolvability."
+}

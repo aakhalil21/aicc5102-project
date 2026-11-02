@@ -1,0 +1,116 @@
+{
+  "request_sha256": "2dd42818ca091bf9b6452f151c474da77da0d894fb4839c7ca11012942932e89",
+  "saved_at_utc": "2026-10-30T09:58:58.427741+00:00",
+  "request_seconds": 23.08845210002619,
+  "full_response": {
+    "id": "chatcmpl-EedfXW0ELTJgr2LYtnRJSNpgVCV38",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "The crossings give a consistent set of column answers:\n\n- **v1 GRUMP**, **v2 LEVEL**, **v3 AMUSE**, **v4 DELAY**, and **v5 EXALT** all fit their clues and candidate lists.\n- Reading those letters across fixes the rows as **GLADE**, **REMEX**, **UVULA**, **MESAL**, and **PLEYT**. Each is a five-letter supplied candidate; notably, the crossings require the unusual candidate **PLEYT** for h5.\n\nFINAL_BOARD:\nGLADE\nREMEX\nUVULA\nMESAL\nPLEYT\nEND_BOARD",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793354315,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 2550,
+      "prompt_tokens": 930,
+      "total_tokens": 3480,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2395,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 9,
+        "engine_ttft_ms": 78,
+        "engine_ttlt_ms": 22501,
+        "pre_inference_ms": 86,
+        "service_tbt_ms": 9,
+        "service_ttft_ms": 215,
+        "service_ttlt_ms": 22633,
+        "user_visible_ttft_ms": 128
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r7-dp0-prefill"
+    }
+  }
+}

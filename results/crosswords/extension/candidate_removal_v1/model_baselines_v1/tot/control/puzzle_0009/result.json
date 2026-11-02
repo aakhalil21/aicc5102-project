@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 9,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "27065a4f8cb6bed90a938e8d925138afa3d73e037d01c6d5443435fa5209e0fa",
+  "board": [
+    "ERUCT",
+    "VENUE",
+    "AWARN",
+    "DIPSO",
+    "ENTER"
+  ],
+  "path": [
+    {
+      "slot": "h1",
+      "word": "ERUCT"
+    },
+    {
+      "slot": "v2",
+      "word": "REWIN"
+    },
+    {
+      "slot": "v5",
+      "word": "TENOR"
+    },
+    {
+      "slot": "h5",
+      "word": "ENTER"
+    },
+    {
+      "slot": "h2",
+      "word": "VENUE"
+    },
+    {
+      "slot": "h3",
+      "word": "AWARN"
+    },
+    {
+      "slot": "h4",
+      "word": "DIPSO"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 33,
+  "saved_responses": 33,
+  "input_tokens": 28112,
+  "output_tokens": 47038,
+  "total_tokens": 75150,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 421.2015024998691,
+  "this_execution_seconds": 421.7687657000206,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}

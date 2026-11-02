@@ -1,0 +1,64 @@
+{
+  "puzzle_id": 14,
+  "outcome": "GOAL_FOUND",
+  "error": null,
+  "manifest_sha256": "c52984d7d86293a6f09c623d8232bf29c07b5849b32213635793f675b17ecda2",
+  "board": [
+    "GUANG",
+    "UNLAW",
+    "ABASE",
+    "RINSE",
+    "ATTAP"
+  ],
+  "path": [
+    {
+      "slot": "h4",
+      "word": "RINSE"
+    },
+    {
+      "slot": "v4",
+      "word": "NASSA"
+    },
+    {
+      "slot": "h1",
+      "word": "GUANG"
+    },
+    {
+      "slot": "v1",
+      "word": "GUARA"
+    },
+    {
+      "slot": "h2",
+      "word": "UNLAW"
+    },
+    {
+      "slot": "h3",
+      "word": "ABASE"
+    },
+    {
+      "slot": "h5",
+      "word": "ATTAP"
+    }
+  ],
+  "evaluation": {
+    "format_valid": true,
+    "complete": true,
+    "candidate_consistent": true,
+    "letter_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "puzzle_correct": true,
+    "error": null
+  },
+  "attempted_requests": 33,
+  "saved_responses": 33,
+  "input_tokens": 28843,
+  "output_tokens": 71575,
+  "total_tokens": 100418,
+  "requests_with_missing_usage": 0,
+  "request_seconds": 621.0790976999269,
+  "this_execution_seconds": 621.5796117999998,
+  "returned_models": [
+    "gpt-6-luna-2026-09-22"
+  ],
+  "note": "Non-goal outcomes are incomplete search, not proof of unsolvability. On failure, board is last retained top-ranked partial board, or empty if no round was retained."
+}
