@@ -1,0 +1,115 @@
+{
+  "question_id": 3376,
+  "request_seconds": 1.715136399999892,
+  "response": {
+    "id": "chatcmpl-EgIqDtDuTS0AldOmilyRS6g8zSrps",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"reasoning\": [\n    \"Stella is a cat, so by rule 2 Stella is a feline.\",\n    \"Stella is a feline, so by rule 3 Stella is a carnivore.\",\n    \"Stella is a carnivore, so by rule 0 Stella is not herbivorous.\"\n  ],\n  \"answer\": \"FALSE\",\n  \"proof\": [2, 3, 0]\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793750909,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 156,
+      "prompt_tokens": 468,
+      "total_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 59,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 6,
+        "engine_ttft_ms": 106,
+        "engine_ttlt_ms": 1090,
+        "pre_inference_ms": 102,
+        "service_tbt_ms": 6,
+        "service_ttft_ms": 363,
+        "service_ttlt_ms": 1342,
+        "user_visible_ttft_ms": 261
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261028013813-024d39a9-prefill-r2-dp0-prefill"
+    }
+  }
+}

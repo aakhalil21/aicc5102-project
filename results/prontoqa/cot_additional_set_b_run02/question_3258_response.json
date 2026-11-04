@@ -1,0 +1,115 @@
+{
+  "question_id": 3258,
+  "request_seconds": 2.227853399999958,
+  "response": {
+    "id": "chatcmpl-EgIgDe1mcPnBVS1xi9hmnVGhp6tvF",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"reasoning\": [\n    \"From the fact that 131071 is a prime number, rule 2 gives that 131071 is prime.\",\n    \"Since 131071 is prime, rule 0 gives that it is a natural number.\",\n    \"Since 131071 is a natural number, rule 9 gives that it is an integer.\",\n    \"Since 131071 is an integer, rule 5 gives that it is a real number.\",\n    \"Since 131071 is a real number, rule 1 gives that it is not imaginary.\"\n  ],\n  \"answer\": \"TRUE\",\n  \"proof\": [2, 0, 9, 5, 1]\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1793750289,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 253,
+      "prompt_tokens": 497,
+      "total_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 6,
+        "engine_ttft_ms": 94,
+        "engine_ttlt_ms": 1579,
+        "pre_inference_ms": 85,
+        "service_tbt_ms": 6,
+        "service_ttft_ms": 229,
+        "service_ttlt_ms": 1709,
+        "user_visible_ttft_ms": 144
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261026215919-d28936c4-prefill-r4-dp0-prefill"
+    }
+  }
+}

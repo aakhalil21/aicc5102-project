@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nAnswer the logical reasoning question using only the given facts and rules.\n\nFacts and rules:\nEvery cat is a feline. Vertebrates are chordates. Every carnivore is not herbivorous. Each bilaterian is an animal. Each carnivore is a mammal. Every animal is multicellular. Mammals are furry. Chordates are bilaterians. Snakes are not furry. Felines are carnivores. Mammals are vertebrates. Stella is a cat.\n\nQuestion:\nTrue or false: Stella is not furry.\n\nThe rules are numbered below. Use these rule IDs in your proof:\n[\n  {\n    \"rule_id\": 0,\n    \"rule\": \"Every cat is a feline\"\n  },\n  {\n    \"rule_id\": 1,\n    \"rule\": \"Vertebrates are chordates\"\n  },\n  {\n    \"rule_id\": 2,\n    \"rule\": \"Every carnivore is not herbivorous\"\n  },\n  {\n    \"rule_id\": 3,\n    \"rule\": \"Each bilaterian is an animal\"\n  },\n  {\n    \"rule_id\": 4,\n    \"rule\": \"Each carnivore is a mammal\"\n  },\n  {\n    \"rule_id\": 5,\n    \"rule\": \"Every animal is multicellular\"\n  },\n  {\n    \"rule_id\": 6,\n    \"rule\": \"Mammals are furry\"\n  },\n  {\n    \"rule_id\": 7,\n    \"rule\": \"Chordates are bilaterians\"\n  },\n  {\n    \"rule_id\": 8,\n    \"rule\": \"Snakes are not furry\"\n  },\n  {\n    \"rule_id\": 9,\n    \"rule\": \"Felines are carnivores\"\n  },\n  {\n    \"rule_id\": 10,\n    \"rule\": \"Mammals are vertebrates\"\n  }\n]\n\nInstructions:\n- Reason step by step.\n- Apply one rule per proof step.\n- If the query is true, prove the statement in the query.\n- If the query is false, prove its explicit opposite.\n- Do not treat missing evidence as proof of negation.\n- Do not use outside knowledge.\n- Use an empty proof list if the target is already an initial fact.\n\nReturn JSON only:\n{\n  \"reasoning\": [\"one short explanation per rule application\"],\n  \"answer\": \"TRUE\",\n  \"proof\": [0, 1]\n}\n\nThe values above show the format only; choose the correct answer and rule IDs.\n"
+    }
+  ],
+  "max_completion_tokens": 4096
+}
