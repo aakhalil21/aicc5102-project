@@ -1,0 +1,1473 @@
+call gpt
+[('v2. level', 7.0), ('v3. amuse', 4.5), ('v5. exalt', 4.5), ('h2. remex', 4.0), ('h4. mesal', 4.0), ('v4. delay', 4.0), ('h1. glade', 3.4000000000000004), ('v1. grump', 2.8000000000000003), ('h3. velum', 2.2), ('h3. uvula', 1.9999999999999998), ('h5. barge', 1.7), ('v4. defer', 1.2), ('h5. ferry', 0.9), ('h1. copse', 0.8999999999999999), ('h1. grove', 0.7), ('v4. tarry', 0.7), ('v5. extol', 0.6000000000000001), ('v1. crank', 0.5), ('h5. float', 0.4), ('h5. canoe', 0.30000000000000004), ('h2. quill', 0.30000000000000004), ('h5. prahm', 0.2), ('h1. woods', 0.2), ('h4. inner', 0.2), ('v3. serve', 0.2), ('v3. humor', 0.2), ('h5. sloop', 0.1), ('v3. treat', 0.1)]
+0
+['v2. level']
+Current Board:
+_L___
+_E___
+_V___
+_E___
+_L___
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('v3. amuse', 5.0), ('v4. delay', 5.0), ('v5. exalt', 4.5), ('h3. uvula', 4.2), ('h1. glade', 4.0), ('v1. grump', 4.0), ('h2. remex', 3.5), ('h4. mesal', 2.3), ('h5. float', 0.7), ('h1. clump', 0.2), ('h5. fluyt', 0.1)]
+1
+['v2. level', 'v3. amuse']
+Current Board:
+_LA__
+_EM__
+_VU__
+_ES__
+_LE__
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['v2. level'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. exalt', 8), ('v4. delay', 7.0), ('h3. uvula', 6.5), ('h2. remex', 6.0), ('h1. glade', 5.5), ('v1. grump', 4.5), ('h4. mesal', 3.7)]
+2
+['v2. level', 'v3. amuse', 'v5. exalt']
+Current Board:
+_LA_E
+_EM_X
+_VU_A
+_ES_L
+_LE_T
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['v2. level', 'v3. amuse'], 'info': {'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 6.5), ('h3. uvula', 6.5), ('h2. remex', 6.0), ('v4. delay', 6.0), ('v1. grump', 5.0), ('h4. mesal', 4.5), ('h5. fleet', 0.30000000000000004)]
+3
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade']
+Current Board:
+GLADE
+_EM_X
+_VU_A
+_ES_L
+_LE_T
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt'], 'info': {'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. remex', 7.5), ('h3. uvula', 7.0), ('v4. delay', 6.0), ('v1. grump', 5.5), ('h4. mesal', 4.5), ('h3. velum', 1), ('h5. barge', 1), ('h5. fleet', 0.1)]
+4
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex']
+Current Board:
+GLADE
+REMEX
+_VU_A
+_ES_L
+_LE_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 0}}
+--------------
+
+call gpt
+[('h3. uvula', 6), ('v4. delay', 5.0), ('h4. mesal', 4.0), ('v1. grump', 3.0), ('h5. fleet', 0.2), ('h5. float', 0.1)]
+5
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. delay', 2.0), ('h4. mesal', 1.5), ('v1. grump', 1.5), ('h5. fleet', 0.2)]
+6
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 5, 'maybe': 1, 'impossible': 0}}
+--------------
+
+7
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 6, 'env_step': 7, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'v4. delay'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 5, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+8
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 6, 'env_step': 7, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'v4. delay'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 5, 'maybe': 1, 'impossible': 1}}
+--------------
+
+9
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+10
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+11
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+12
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+_VULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+13
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+_VU_A
+MESAL
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. uvula', 6), ('v1. grump', 6), ('v4. delay', 5.0), ('h5. fleet', 0.4)]
+14
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h4. mesal', 'h3. uvula']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+15
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h4. mesal', 'h3. uvula', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+16
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h4. mesal', 'h3. uvula', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+17
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h4. mesal', 'h3. uvula', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+18
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVU_A
+MESAL
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+19
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+_VULA
+MESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+20
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula']
+Current Board:
+GLADE
+_EM_X
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. remex', 7), ('v4. delay', 6.5), ('h4. mesal', 5.5), ('v1. grump', 5.0), ('h5. fleet', 0.4)]
+21
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h2. remex']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. delay', 2.0), ('h4. mesal', 1.5), ('v1. grump', 1.5), ('h5. fleet', 0.2)]
+22
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h2. remex', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+23
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h2. remex', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+24
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h2. remex', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+25
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h2. remex', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+26
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h2. remex', 'h4. mesal', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+27
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h2. remex', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+28
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'v4. delay']
+Current Board:
+GLADE
+_EMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+29
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h4. mesal']
+Current Board:
+GLADE
+_EM_X
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. remex', 8), ('v1. grump', 6), ('v4. delay', 6), ('h5. fleet', 0.5)]
+30
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h4. mesal', 'h2. remex']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+31
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h4. mesal', 'h2. remex', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+32
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h4. mesal', 'h2. remex', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+33
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h4. mesal', 'h2. remex', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+34
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REM_X
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+35
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h3. uvula', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+_EMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+36
+['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'v4. delay']
+Current Board:
+GLADE
+_EMEX
+_VULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+37
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula']
+Current Board:
+_LA_E
+_EM_X
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. glade', 7), ('v4. delay', 6.5), ('h2. remex', 6.0), ('v1. grump', 6.0), ('h4. mesal', 4.5), ('h5. fleet', 0.30000000000000004), ('h5. pleat', 0.1)]
+38
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade']
+Current Board:
+GLADE
+_EM_X
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. remex', 7), ('v4. delay', 6.5), ('h4. mesal', 5.5), ('v1. grump', 5.0), ('h5. fleet', 0.4)]
+39
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h2. remex']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. delay', 2.0), ('h4. mesal', 1.5), ('v1. grump', 1.5), ('h5. fleet', 0.2)]
+40
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h2. remex', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+41
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h2. remex', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+42
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h2. remex', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+43
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h2. remex', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+44
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h2. remex', 'h4. mesal', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+45
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h2. remex', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+46
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'v4. delay']
+Current Board:
+GLADE
+_EMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+47
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h4. mesal']
+Current Board:
+GLADE
+_EM_X
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. remex', 8), ('v1. grump', 6), ('v4. delay', 6), ('h5. fleet', 0.5)]
+48
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h4. mesal', 'h2. remex']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+49
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h4. mesal', 'h2. remex', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+50
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h4. mesal', 'h2. remex', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+51
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h4. mesal', 'h2. remex', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+52
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REM_X
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+53
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h1. glade', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+_EMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+54
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'v4. delay']
+Current Board:
+_LADE
+_EMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+55
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex']
+Current Board:
+_LA_E
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. glade', 6.5), ('v4. delay', 6.5), ('v1. grump', 5.5), ('h4. mesal', 4.5), ('h5. fleet', 0.30000000000000004)]
+56
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'h1. glade']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. delay', 2.0), ('h4. mesal', 1.5), ('v1. grump', 1.5), ('h5. fleet', 0.2)]
+57
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'h1. glade', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+58
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'h1. glade', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+59
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'h1. glade', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+60
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'h1. glade', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+61
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'h1. glade', 'h4. mesal', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+62
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'h1. glade', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+63
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'v4. delay']
+Current Board:
+_LADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+64
+['v2. level', 'v3. amuse', 'v5. exalt', 'h3. uvula', 'h2. remex', 'v1. grump']
+Current Board:
+GLA_E
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+65
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex']
+Current Board:
+_LA_E
+REMEX
+_VU_A
+_ES_L
+_LE_T
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 3, 'maybe': 2, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. glade', 8), ('h3. uvula', 7.5), ('v4. delay', 6.0), ('v1. grump', 5.0), ('h4. mesal', 4.5), ('h5. fleet', 0.5), ('h5. barge', 0.1), ('h5. float', 0.1)]
+66
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade']
+Current Board:
+GLADE
+REMEX
+_VU_A
+_ES_L
+_LE_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. uvula', 6), ('v4. delay', 5.0), ('h4. mesal', 4.0), ('v1. grump', 3.0), ('h5. fleet', 0.2), ('h5. float', 0.1)]
+67
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h3. uvula']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. delay', 2.0), ('h4. mesal', 1.5), ('v1. grump', 1.5), ('h5. fleet', 0.2)]
+68
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h3. uvula', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+69
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h3. uvula', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+70
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h3. uvula', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+71
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h3. uvula', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+72
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h3. uvula', 'h4. mesal', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+73
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h3. uvula', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+74
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+_VULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+75
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+_VU_A
+MESAL
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. uvula', 6), ('v1. grump', 6), ('v4. delay', 5.0), ('h5. fleet', 0.4)]
+76
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h4. mesal', 'h3. uvula']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+77
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h4. mesal', 'h3. uvula', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+78
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h4. mesal', 'h3. uvula', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+79
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h4. mesal', 'h3. uvula', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+80
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVU_A
+MESAL
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+81
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h1. glade', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+_VULA
+MESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+82
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula']
+Current Board:
+_LA_E
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. glade', 6.5), ('v4. delay', 6.5), ('v1. grump', 5.5), ('h4. mesal', 4.5), ('h5. fleet', 0.30000000000000004)]
+83
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'h1. glade']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. delay', 2.0), ('h4. mesal', 1.5), ('v1. grump', 1.5), ('h5. fleet', 0.2)]
+84
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'h1. glade', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+85
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'h1. glade', 'h4. mesal']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. grump', 4.5), ('v4. delay', 4.5), ('h5. fleet', 0.4), ('h5. ferry', 0.2), ('h5. barge', 0.1)]
+86
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'h1. glade', 'h4. mesal', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+PLE_T
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+87
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'h1. glade', 'h4. mesal', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+_LEYT
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+88
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'h1. glade', 'h4. mesal', 'h5. fleet']
+Current Board:
+GLADE
+REMEX
+UVULA
+MESAL
+FLEET
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 3}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+89
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'h1. glade', 'v1. grump']
+Current Board:
+GLADE
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+90
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'v4. delay']
+Current Board:
+_LADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+91
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'h3. uvula', 'v1. grump']
+Current Board:
+GLA_E
+REMEX
+UVULA
+MES_L
+PLE_T
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+92
+['v2. level', 'v3. amuse', 'v5. exalt', 'h2. remex', 'v4. delay']
+Current Board:
+_LADE
+REMEX
+_VULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+93
+['v2. level', 'v3. amuse', 'v4. delay']
+Current Board:
+_LAD_
+_EME_
+_VUL_
+_ESA_
+_LEY_
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+94
+['v2. level', 'v3. amuse', 'h3. uvula']
+Current Board:
+_LA__
+_EM__
+UVULA
+_ES__
+_LE__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. glade', 5.5), ('v4. delay', 5.0), ('v5. exalt', 5.0), ('v1. grump', 4.5), ('h2. remex', 4.0), ('h4. mesal', 3.0), ('h5. pleyt', 0.1)]
+95
+['v2. level', 'v3. amuse', 'h3. uvula', 'h1. glade']
+Current Board:
+GLADE
+_EM__
+UVULA
+_ES__
+_LE__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. remex', 5), ('v4. delay', 5), ('v5. exalt', 5), ('v1. grump', 4.5), ('h4. mesal', 3.0), ('h5. pleyt', 0.2)]
+96
+['v2. level', 'v3. amuse', 'h3. uvula', 'h1. glade', 'h2. remex']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES__
+_LE__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. delay', 5.5), ('v5. exalt', 5.5), ('h4. mesal', 4.0), ('v1. grump', 4.0), ('h5. barge', 0.1), ('h5. canoe', 0.1), ('h5. float', 0.1), ('h5. fleet', 0.1)]
+97
+['v2. level', 'v3. amuse', 'h3. uvula', 'h1. glade', 'h2. remex', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESA_
+_LEY_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+98
+['v2. level', 'v3. amuse', 'h3. uvula', 'h1. glade', 'h2. remex', 'v5. exalt']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ES_L
+_LE_T
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. delay', 2.0), ('h4. mesal', 1.5), ('v1. grump', 1.5), ('h5. fleet', 0.2)]
+99
+['v2. level', 'v3. amuse', 'h3. uvula', 'h1. glade', 'h2. remex', 'v5. exalt', 'v4. delay']
+Current Board:
+GLADE
+REMEX
+UVULA
+_ESAL
+_LEYT
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 8, 'actions': ['v2. level', 'v3. amuse', 'v5. exalt', 'h1. glade', 'h2. remex', 'h3. uvula', 'h4. mesal', 'v1. grump'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 1}}
+--------------
+

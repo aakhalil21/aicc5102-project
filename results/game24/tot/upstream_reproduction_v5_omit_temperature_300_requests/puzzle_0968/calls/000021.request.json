@@ -1,0 +1,34 @@
+{
+  "upstream_index": 967,
+  "call_index": 21,
+  "prompt": "Use numbers and basic arithmetic operations (+ - * /) to obtain 24. Given an input and an answer, give a judgement (sure/impossible) if the answer is correct, i.e. it uses each input exactly once and no other numbers, and reach 24.\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) = 24\nJudge: \nsure\nInput: 2 9 10 12\nAnswer: 2 * 12 * (10 - 9) = 24\nJudge: \nsure\nInput: 4 9 10 13\nAnswer: (13 - 9) * (10 - 4) = 24\nJudge: \nsure\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) + 1 = 25\nJudge: \nimpossible\nInput: 2 9 10 12\nAnswer: 2 * (12 - 10) = 24\nJudge: \nimpossible\nInput: 4 9 10 13\nAnswer: (13 - 4) * (10 - 9) = 24\nJudge: \nimpossible\nInput: 2 5 7 7\nAnswer: input: 7 7 7\nJudge:",
+  "model": "gpt-6-luna-2",
+  "api_version": "2024-12-01-preview",
+  "temperature": 0.7,
+  "legacy_max_tokens": 1000,
+  "n": 3,
+  "stop": null,
+  "api_kwargs": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use numbers and basic arithmetic operations (+ - * /) to obtain 24. Given an input and an answer, give a judgement (sure/impossible) if the answer is correct, i.e. it uses each input exactly once and no other numbers, and reach 24.\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) = 24\nJudge: \nsure\nInput: 2 9 10 12\nAnswer: 2 * 12 * (10 - 9) = 24\nJudge: \nsure\nInput: 4 9 10 13\nAnswer: (13 - 9) * (10 - 4) = 24\nJudge: \nsure\nInput: 4 4 6 8\nAnswer: (4 + 8) * (6 - 4) + 1 = 25\nJudge: \nimpossible\nInput: 2 9 10 12\nAnswer: 2 * (12 - 10) = 24\nJudge: \nimpossible\nInput: 4 9 10 13\nAnswer: (13 - 4) * (10 - 9) = 24\nJudge: \nimpossible\nInput: 2 5 7 7\nAnswer: input: 7 7 7\nJudge:"
+      }
+    ],
+    "n": 3,
+    "stop": null
+  },
+  "sdk_arguments": [
+    "messages",
+    "model",
+    "n",
+    "stop"
+  ],
+  "omitted_settings": [
+    "temperature",
+    "max_tokens",
+    "max_completion_tokens"
+  ],
+  "adapter_version": "1.2.0"
+}

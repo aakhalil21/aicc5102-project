@@ -1,0 +1,29 @@
+{
+  "experiment": "crossword-tot-upstream-dfs-reproduction-v1",
+  "puzzle_id": 0,
+  "upstream_index": 0,
+  "call_index": 24,
+  "upstream_arguments": {
+    "model": "gpt-4",
+    "temperature": 0.7,
+    "max_tokens": 1000,
+    "n": 8,
+    "stop": null
+  },
+  "config": {
+    "AZURE_OPENAI_ENDPOINT": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+    "AZURE_OPENAI_DEPLOYMENT": "gpt-6-luna-2",
+    "AZURE_OPENAI_API_VERSION": "2024-12-01-preview"
+  },
+  "api_kwargs": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Let's play a 5 x 5 mini crossword, where each word should have exactly 5 letters.\n\nCurrent Board:\nAG__D\nMOTOR\nARTSY\nSALLE\nSL__R\n\nUnfilled:\nh1. An agendum; something to be done: AG__D\nh5. To mock; to sneer: SL__R\nv3. To intend; to plan; to devise; a nettle; to guess: _TTL_\nv4. A nozzle: _OSL_\n\nFilled:\nh2. An engine: MOTOR\nh3. Pretentious; flowery: ARTSY\nh4. A salon; a hall: SALLE\nv1. To heap: AMASS\nv2. An Indian antelope: GORAL\nv5. Desiccator; more dry: DRYER\n\nChanged:\n\n\nGiven the current status, list all possible answers for unfilled or changed words, and your confidence levels (certain/high/medium/low), using the format \"h1. apple (medium)\". Use \"certain\" cautiously and only when you are 100% sure this is the correct word. You can list more then one possible answer for each word.\n"
+      }
+    ],
+    "n": 8,
+    "stop": null
+  }
+}

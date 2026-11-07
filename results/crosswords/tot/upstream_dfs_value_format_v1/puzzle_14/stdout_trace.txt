@@ -1,0 +1,791 @@
+call gpt
+[('h2. mulct', 4.0), ('h3. abate', 4.0), ('h4. rinse', 4.0), ('v4. nassa', 4.0), ('v3. alant', 3.5), ('h5. attap', 3.0), ('v1. ceiba', 2.9000000000000004), ('v2. unbit', 1.9), ('v5. luser', 1.9), ('v1. balsa', 1.7999999999999998), ('h3. abase', 1.0), ('h1. latin', 0.7000000000000001), ('h1. hindi', 0.7000000000000001), ('h1. bantu', 0.6000000000000001), ('h1. maori', 0.6000000000000001), ('h5. nipah', 0.6000000000000001), ('v1. mamey', 0.6000000000000001), ('h1. tamil', 0.6), ('v5. admin', 0.4), ('v1. guava', 0.30000000000000004), ('h1. farsi', 0.30000000000000004), ('h3. lower', 0.2), ('v2. whole', 0.2), ('v5. coder', 0.2), ('h1. greek', 0.2), ('h1. welsh', 0.2), ('h1. hausa', 0.2), ('v1. umari', 0.2), ('v1. cacao', 0.2), ('h5. nipas', 0.2), ('h3. slash', 0.2), ('h1. czech', 0.1), ('v5. typer', 0.1), ('h5. nypas', 0.1), ('v5. gamer', 0.1), ('h1. mayan', 0.1), ('h1. dinka', 0.1), ('h1. malay', 0.1), ('h4. douse', 0.1)]
+0
+['h2. mulct']
+Current Board:
+_____
+MULCT
+_____
+_____
+_____
+
+{'r_letter': 0.04, 'r_word': 0.0, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h3. abate', 4.0), ('h4. rinse', 4.0), ('v3. alant', 4.0), ('v1. amapa', 2.9), ('h5. attap', 2.5), ('h5. nipah', 1.7), ('v1. umari', 0.5), ('v2. unbit', 0.4), ('h4. swill', 0.4), ('h1. arawa', 0.4), ('h1. tamil', 0.30000000000000004), ('v5. otaku', 0.30000000000000004), ('h1. latin', 0.2), ('h1. hindi', 0.2), ('v5. atari', 0.2), ('v2. lucky', 0.2), ('h3. allay', 0.2), ('h4. souse', 0.2), ('v5. coder', 0.2), ('v5. gamer', 0.2), ('h1. greek', 0.1), ('h1. welsh', 0.1), ('h1. maori', 0.1), ('h1. hausa', 0.1), ('h1. guato', 0.1), ('h1. urali', 0.1), ('h1. saami', 0.1), ('h1. azeri', 0.1), ('v4. nucel', 0.1), ('v4. nassa', 0.1)]
+1
+['h2. mulct', 'h3. abate']
+Current Board:
+_____
+MULCT
+ABATE
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.0, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h2. mulct'], 'info': {'r_letter': 0.04, 'r_word': 0.0, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+2
+['h2. mulct', 'h4. rinse']
+Current Board:
+_____
+MULCT
+_____
+RINSE
+_____
+
+{'r_letter': 0.24, 'r_word': 0.1, 'r_game': False}
+{'sure': 3, 'maybe': 2, 'impossible': 1}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h2. mulct'], 'info': {'r_letter': 0.04, 'r_word': 0.0, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+3
+['h2. mulct', 'v3. alant']
+Current Board:
+__A__
+MULCT
+__A__
+__N__
+__T__
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 2, 'env_step': 2, 'actions': ['h2. mulct', 'h4. rinse'], 'info': {'r_letter': 0.24, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 3, 'maybe': 2, 'impossible': 1}}
+--------------
+
+call gpt
+[('h4. rinse', 5.5), ('h3. abate', 5.0), ('h5. attap', 3.7), ('v1. amapa', 1.3), ('v2. unbit', 0.7), ('v1. umari', 0.7), ('v1. amara', 0.5), ('v1. ambay', 0.5), ('h1. igala', 0.30000000000000004), ('v4. whelk', 0.30000000000000004), ('v1. amate', 0.30000000000000004), ('v5. atari', 0.30000000000000004), ('v4. nassa', 0.2), ('h1. chaga', 0.2), ('h3. slash', 0.2), ('h1. avars', 0.2), ('h1. unami', 0.2), ('v5. coder', 0.2), ('h3. abase', 0.2), ('h1. khasi', 0.1), ('h1. swazi', 0.1), ('v5. typer', 0.1), ('v5. steno', 0.1), ('h1. arawa', 0.1), ('h3. drain', 0.1), ('v4. nucel', 0.1), ('h1. ulama', 0.1), ('h1. urart', 0.1)]
+4
+['h2. mulct', 'v3. alant', 'h4. rinse']
+Current Board:
+__A__
+MULCT
+__A__
+RINSE
+__T__
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 1}
+best {'total_step': 2, 'env_step': 2, 'actions': ['h2. mulct', 'h4. rinse'], 'info': {'r_letter': 0.24, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 3, 'maybe': 2, 'impossible': 1}}
+--------------
+
+5
+['h2. mulct', 'v3. alant', 'h3. abate']
+Current Board:
+__A__
+MULCT
+ABATE
+__N__
+__T__
+
+{'r_letter': 0.32, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+6
+['h2. mulct', 'v3. alant', 'h5. attap']
+Current Board:
+__A__
+MULCT
+__A__
+__N__
+ATTAP
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+7
+['h3. abate']
+Current Board:
+_____
+_____
+ABATE
+_____
+_____
+
+{'r_letter': 0.16, 'r_word': 0.0, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. mulct', 4.0), ('h4. rinse', 4.0), ('v3. alant', 3.4000000000000004), ('v2. unbit', 2.2), ('h5. attap', 2.0), ('v1. guava', 1.6), ('v4. nassa', 1.1), ('h5. nipah', 1.0), ('v1. umari', 0.8999999999999999), ('v1. amapa', 0.6000000000000001), ('v5. guest', 0.6000000000000001), ('h1. hindi', 0.5), ('h1. latin', 0.5), ('h1. tamil', 0.4), ('h1. maori', 0.4), ('h5. nipas', 0.4), ('v1. guara', 0.4), ('h1. greek', 0.30000000000000004), ('v1. guama', 0.30000000000000004), ('h4. swill', 0.2), ('h1. guang', 0.2), ('v5. dweeb', 0.2), ('h1. hausa', 0.2), ('h4. plash', 0.2), ('v3. alano', 0.2), ('h1. guana', 0.2), ('h1. dinka', 0.1), ('h1. farsi', 0.1), ('h1. welsh', 0.1), ('h1. mayan', 0.1), ('h1. sotho', 0.1), ('h1. uzbek', 0.1), ('h5. nypas', 0.1), ('h1. bantu', 0.1), ('h5. ataps', 0.1), ('v4. natic', 0.1)]
+8
+['h3. abate', 'h2. mulct']
+Current Board:
+_____
+MULCT
+ABATE
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.0, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+9
+['h3. abate', 'h4. rinse']
+Current Board:
+_____
+_____
+ABATE
+RINSE
+_____
+
+{'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+10
+['h3. abate', 'v3. alant']
+Current Board:
+__A__
+__L__
+ABATE
+__N__
+__T__
+
+{'r_letter': 0.32, 'r_word': 0.1, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+call gpt
+[('h4. rinse', 4.5), ('h2. mulct', 4.0), ('v4. nassa', 3.0), ('h5. attap', 2.7), ('v2. unbit', 2.0), ('v1. guava', 1.4), ('v1. amara', 0.7), ('v1. guama', 0.6), ('v1. umari', 0.5), ('h1. swazi', 0.5), ('v1. amate', 0.5), ('h5. nipah', 0.5), ('h1. guana', 0.4), ('h1. arawa', 0.30000000000000004), ('h1. chaga', 0.30000000000000004), ('v4. thais', 0.2), ('h1. khasi', 0.2), ('h1. urali', 0.2), ('h3. abase', 0.2), ('v5. guest', 0.2), ('v1. guaba', 0.2), ('h1. gwari', 0.1), ('h1. guara', 0.1), ('v5. geeks', 0.1), ('v5. owner', 0.1), ('v5. gamer', 0.1), ('v5. coder', 0.1), ('h1. inari', 0.1), ('h1. slang', 0.1), ('v5. euser', 0.1)]
+11
+['h3. abate', 'v3. alant', 'h4. rinse']
+Current Board:
+__A__
+__L__
+ABATE
+RINSE
+__T__
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+12
+['h3. abate', 'v3. alant', 'h2. mulct']
+Current Board:
+__A__
+MULCT
+ABATE
+__N__
+__T__
+
+{'r_letter': 0.32, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+13
+['h3. abate', 'v3. alant', 'h5. attap']
+Current Board:
+__A__
+__L__
+ABATE
+__N__
+ATTAP
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+14
+['h4. rinse']
+Current Board:
+_____
+_____
+_____
+RINSE
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. mulct', 4.0), ('v4. nassa', 3.5), ('h3. abate', 3.2), ('v3. alant', 3.0), ('v2. unbit', 2.5), ('h5. nipah', 1.5999999999999999), ('v5. gamer', 1.5), ('h5. attap', 1.2), ('h3. abase', 0.8), ('v1. guara', 0.8), ('v1. cedro', 0.7), ('v5. coder', 0.6000000000000001), ('v5. luser', 0.6000000000000001), ('v1. morro', 0.4), ('h1. guang', 0.4), ('h2. exact', 0.4), ('h1. hmong', 0.30000000000000004), ('h5. nipas', 0.30000000000000004), ('h1. muang', 0.2), ('h1. hindi', 0.2), ('h1. maori', 0.2), ('h1. tamil', 0.2), ('h1. guana', 0.2), ('v1. ceiba', 0.2), ('v1. balsa', 0.2), ('v1. guava', 0.2), ('h1. chang', 0.1), ('h1. welsh', 0.1), ('h5. nypas', 0.1), ('h1. dutch', 0.1), ('h1. cuman', 0.1), ('h3. allay', 0.1), ('h5. nippa', 0.1), ('v3. hound', 0.1), ('v3. alaun', 0.1), ('h1. hausa', 0.1), ('h1. bantu', 0.1), ('h1. latin', 0.1), ('h1. farsi', 0.1), ('h3. abass', 0.1), ('v5. sysop', 0.1)]
+15
+['h4. rinse', 'h2. mulct']
+Current Board:
+_____
+MULCT
+_____
+RINSE
+_____
+
+{'r_letter': 0.24, 'r_word': 0.1, 'r_game': False}
+{'sure': 3, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+16
+['h4. rinse', 'v4. nassa']
+Current Board:
+___N_
+___A_
+___S_
+RINSE
+___A_
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. abase', 4.0), ('v3. alant', 3.2), ('v2. unbit', 1.9000000000000001), ('h5. nipah', 1.9), ('h1. hmong', 1.5), ('v5. gamer', 1.3), ('h2. mulct', 1.1), ('v1. guara', 1.0), ('h1. guana', 0.7), ('h5. attap', 0.7), ('v1. guava', 0.5), ('h1. guang', 0.4), ('v5. coder', 0.4), ('h5. nypas', 0.2), ('v5. luser', 0.2), ('h5. nipas', 0.2), ('v5. typer', 0.2), ('v5. owner', 0.2), ('h3. slash', 0.2), ('v1. quira', 0.2), ('h5. straw', 0.1), ('v5. cyber', 0.1), ('h2. exact', 0.1), ('v5. tweep', 0.1)]
+17
+['h4. rinse', 'v4. nassa', 'h3. abase']
+Current Board:
+___N_
+___A_
+ABASE
+RINSE
+___A_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 3, 'actions': ['h2. mulct', 'v3. alant', 'h4. rinse'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+call gpt
+[('h5. attap', 4.5), ('v2. unbit', 3.8), ('v3. alant', 3.7), ('h2. mulct', 1.7), ('h1. guana', 1.5), ('v1. guara', 1.5), ('v1. amara', 0.5), ('h1. anang', 0.2), ('h1. hmong', 0.1), ('h5. nypah', 0.1), ('v1. guava', 0.1), ('v5. dweeb', 0.1)]
+18
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap']
+Current Board:
+___N_
+___A_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 17, 'env_step': 3, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 5, 'maybe': 2, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. alant', 3.0), ('v2. unbit', 2.5999999999999996), ('h2. mulct', 2.5), ('v1. guara', 1.5999999999999999), ('h1. guana', 0.7), ('h1. hmong', 0.5), ('h1. slang', 0.5), ('v5. creep', 0.30000000000000004), ('v5. luser', 0.1)]
+19
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant']
+Current Board:
+__AN_
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 18, 'env_step': 4, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. unbit', 3.1), ('h2. mulct', 2.7), ('h1. guana', 2.1999999999999997), ('v1. guara', 2.0999999999999996), ('v5. luser', 1.0), ('v5. creep', 0.30000000000000004), ('v5. ageek', 0.2), ('v5. sheep', 0.1), ('h2. inlay', 0.1), ('v1. giara', 0.1), ('h2. unlay', 0.1)]
+20
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 19, 'env_step': 5, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 2, 'impossible': 0}}
+--------------
+
+21
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'h1. guana']
+Current Board:
+GUANA
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+22
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v1. guara']
+Current Board:
+G_AN_
+U_LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+23
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v2. unbit']
+Current Board:
+_U_N_
+_N_A_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+24
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v1. guara']
+Current Board:
+G__N_
+U__A_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. alant', 4.0), ('h2. mulct', 2.6), ('v2. unbit', 2.2), ('h1. guana', 1.5), ('h1. ganda', 0.30000000000000004), ('h1. gondi', 0.30000000000000004), ('v5. creep', 0.30000000000000004), ('v5. sheep', 0.2), ('h2. unlaw', 0.2), ('h2. uptax', 0.1), ('v5. luser', 0.1)]
+25
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v1. guara', 'v3. alant']
+Current Board:
+G_AN_
+U_LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+26
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v1. guara', 'v2. unbit']
+Current Board:
+GU_N_
+UN_A_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+27
+['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v1. guara', 'h1. guana']
+Current Board:
+GUANA
+U__A_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+28
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v2. unbit']
+Current Board:
+_U_N_
+_N_A_
+ABASE
+RINSE
+_T_A_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+29
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v3. alant']
+Current Board:
+__AN_
+__LA_
+ABASE
+RINSE
+__TA_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h5. attap', 3.5), ('v1. guara', 2.3000000000000003), ('v2. unbit', 2.0), ('h2. mulct', 1.7), ('h1. guana', 0.9999999999999999), ('v5. tweep', 0.5), ('v5. ageek', 0.5), ('v5. dweeb', 0.2)]
+30
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v3. alant', 'h5. attap']
+Current Board:
+__AN_
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v2. unbit', 3.1), ('h2. mulct', 2.7), ('h1. guana', 2.1999999999999997), ('v1. guara', 2.0999999999999996), ('v5. luser', 1.0), ('v5. creep', 0.30000000000000004), ('v5. ageek', 0.2), ('v5. sheep', 0.1), ('h2. inlay', 0.1), ('v1. giara', 0.1), ('h2. unlay', 0.1)]
+31
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v3. alant', 'h5. attap', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+32
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v3. alant', 'h5. attap', 'h1. guana']
+Current Board:
+GUANA
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+33
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v3. alant', 'h5. attap', 'v1. guara']
+Current Board:
+G_AN_
+U_LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+34
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v3. alant', 'v1. guara']
+Current Board:
+G_AN_
+U_LA_
+ABASE
+RINSE
+A_TA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+35
+['h4. rinse', 'v4. nassa', 'h3. abase', 'v3. alant', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+ABASE
+RINSE
+_TTA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+36
+['h4. rinse', 'v4. nassa', 'v3. alant']
+Current Board:
+__AN_
+__LA_
+__AS_
+RINSE
+__TA_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h5. attap', 6.0), ('h3. abase', 2.9), ('h2. mulct', 2.5), ('v2. unbit', 2.0), ('h1. guana', 1.4), ('v1. guara', 1.3), ('h3. slash', 1.0), ('v5. gamer', 0.5), ('h1. guang', 0.4), ('v5. sheep', 0.2), ('h3. abash', 0.2), ('v5. luser', 0.2), ('h1. slang', 0.2), ('v5. sysop', 0.2)]
+37
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h5. attap']
+Current Board:
+__AN_
+__LA_
+__AS_
+RINSE
+ATTAP
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. abase', 4.0), ('v2. unbit', 2.5), ('v1. guara', 2.1), ('h1. guana', 2.0999999999999996), ('h2. mulct', 1.7), ('v5. luser', 0.7), ('v5. auser', 0.5), ('h1. slang', 0.4), ('v5. sheep', 0.1)]
+38
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h5. attap', 'h3. abase']
+Current Board:
+__AN_
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v2. unbit', 3.1), ('h2. mulct', 2.7), ('h1. guana', 2.1999999999999997), ('v1. guara', 2.0999999999999996), ('v5. luser', 1.0), ('v5. creep', 0.30000000000000004), ('v5. ageek', 0.2), ('v5. sheep', 0.1), ('h2. inlay', 0.1), ('v1. giara', 0.1), ('h2. unlay', 0.1)]
+39
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h5. attap', 'h3. abase', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+40
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h5. attap', 'h3. abase', 'h1. guana']
+Current Board:
+GUANA
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+41
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h5. attap', 'h3. abase', 'v1. guara']
+Current Board:
+G_AN_
+U_LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+42
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h5. attap', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+_BAS_
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+43
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h5. attap', 'v1. guara']
+Current Board:
+G_AN_
+U_LA_
+A_AS_
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+44
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h3. abase']
+Current Board:
+__AN_
+__LA_
+ABASE
+RINSE
+__TA_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h5. attap', 3.5), ('v1. guara', 2.3000000000000003), ('v2. unbit', 2.0), ('h2. mulct', 1.7), ('h1. guana', 0.9999999999999999), ('v5. tweep', 0.5), ('v5. ageek', 0.5), ('v5. dweeb', 0.2)]
+45
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h3. abase', 'h5. attap']
+Current Board:
+__AN_
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v2. unbit', 3.1), ('h2. mulct', 2.7), ('h1. guana', 2.1999999999999997), ('v1. guara', 2.0999999999999996), ('v5. luser', 1.0), ('v5. creep', 0.30000000000000004), ('v5. ageek', 0.2), ('v5. sheep', 0.1), ('h2. inlay', 0.1), ('v1. giara', 0.1), ('h2. unlay', 0.1)]
+46
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h3. abase', 'h5. attap', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+47
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h3. abase', 'h5. attap', 'h1. guana']
+Current Board:
+GUANA
+__LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+48
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h3. abase', 'h5. attap', 'v1. guara']
+Current Board:
+G_AN_
+U_LA_
+ABASE
+RINSE
+ATTAP
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+49
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h3. abase', 'v1. guara']
+Current Board:
+G_AN_
+U_LA_
+ABASE
+RINSE
+A_TA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+50
+['h4. rinse', 'v4. nassa', 'v3. alant', 'h3. abase', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+ABASE
+RINSE
+_TTA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+51
+['h4. rinse', 'v4. nassa', 'v3. alant', 'v2. unbit']
+Current Board:
+_UAN_
+_NLA_
+_BAS_
+RINSE
+_TTA_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+52
+['h4. rinse', 'v4. nassa', 'v2. unbit']
+Current Board:
+_U_N_
+_N_A_
+_B_S_
+RINSE
+_T_A_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+53
+['h4. rinse', 'h3. abate']
+Current Board:
+_____
+_____
+ABATE
+RINSE
+_____
+
+{'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 1}
+best {'total_step': 20, 'env_step': 6, 'actions': ['h4. rinse', 'v4. nassa', 'h3. abase', 'h5. attap', 'v3. alant', 'v2. unbit'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+

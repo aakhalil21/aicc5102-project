@@ -1,0 +1,1601 @@
+call gpt
+[('h1. disco', 8), ('h3. overt', 8), ('h4. manse', 8), ('v1. duomo', 8), ('v2. invar', 8), ('h5. order', 7.0), ('h2. unhat', 5.5), ('v5. otter', 5.5), ('v3. shend', 5.0), ('v4. carse', 5.0)]
+0
+['h1. disco']
+Current Board:
+DISCO
+_____
+_____
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h3. overt', 8), ('h4. manse', 8), ('v1. duomo', 8), ('v2. invar', 8), ('h5. order', 7.0), ('v5. otter', 6.5), ('h2. unhat', 5.5), ('v3. shend', 4.5), ('v4. carse', 4.5)]
+1
+['h1. disco', 'h3. overt']
+Current Board:
+DISCO
+_____
+OVERT
+_____
+_____
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h1. disco'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h4. manse', 8), ('v1. duomo', 8), ('v2. invar', 8), ('v5. otter', 7.0), ('h2. unhat', 6.5), ('h5. order', 6.5), ('v4. carse', 4.5), ('v3. shend', 4.2)]
+2
+['h1. disco', 'h3. overt', 'h4. manse']
+Current Board:
+DISCO
+_____
+OVERT
+MANSE
+_____
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h1. disco', 'h3. overt'], 'info': {'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. order', 8), ('v1. duomo', 8), ('v5. otter', 7.5), ('v2. invar', 7), ('h2. unhat', 5.0), ('v4. carse', 4.0), ('v3. shend', 3.7)]
+3
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order']
+Current Board:
+DISCO
+_____
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.8, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h1. disco', 'h3. overt', 'h4. manse'], 'info': {'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. duomo', 7.5), ('v2. invar', 7.5), ('v5. otter', 6.5), ('h2. unhat', 5.5), ('v4. carse', 5.0), ('v3. shend', 4.2)]
+4
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo']
+Current Board:
+DISCO
+U____
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order'], 'info': {'r_letter': 0.8, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('h2. unhat', 7.5), ('v5. otter', 6.5), ('v4. carse', 5.5), ('v3. shend', 4.5)]
+5
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar']
+Current Board:
+DISCO
+UN___
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo'], 'info': {'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. otter', 8), ('h2. unhat', 6.0), ('v4. carse', 6.0), ('v3. shend', 4.5)]
+6
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter']
+Current Board:
+DISCO
+UN__T
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar'], 'info': {'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. unhat', 8), ('v3. shend', 4.5), ('v4. carse', 4.5)]
+7
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 6, 'env_step': 7, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. carse', 6.5), ('v3. shend', 6.0)]
+8
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. shend', 8)]
+9
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. carse', 8)]
+10
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'v3. shend']
+Current Board:
+DISCO
+UNH_T
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. unhat', 7.5), ('v4. carse', 7.5)]
+11
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'v3. shend', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+12
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'v3. shend', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. unhat', 8)]
+13
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'v4. carse']
+Current Board:
+DISCO
+UN_AT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. unhat', 8), ('v3. shend', 6.5)]
+14
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'v4. carse', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+15
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8)]
+16
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. otter', 7.5), ('v3. shend', 6.0), ('v4. carse', 6.0)]
+17
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 6.5), ('v3. shend', 6.0)]
+18
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v5. otter', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+19
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v5. otter', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+20
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. carse', 7.0), ('v5. otter', 6.0)]
+21
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v3. shend', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. otter', 8)]
+22
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v3. shend', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+23
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. otter', 7.5), ('v3. shend', 5.5)]
+24
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v4. carse', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+25
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'h2. unhat', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8)]
+26
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse']
+Current Board:
+DISCO
+UN_A_
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. otter', 8), ('h2. unhat', 7.5), ('v3. shend', 6.5)]
+27
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'v5. otter']
+Current Board:
+DISCO
+UN_AT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8), ('v3. shend', 6.5)]
+28
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'v5. otter', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+29
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'v5. otter', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8)]
+30
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 7.5), ('v3. shend', 5.5)]
+31
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'h2. unhat', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+32
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'h2. unhat', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8)]
+33
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+UNHA_
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. unhat', 8), ('v5. otter', 7.0)]
+34
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'v3. shend', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8)]
+35
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v4. carse', 'v3. shend', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8)]
+36
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('v5. otter', 8), ('v3. shend', 5.5), ('v4. carse', 5.5)]
+37
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 7.5), ('v3. shend', 6.0), ('v4. carse', 6.0)]
+38
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 6.5), ('v3. shend', 6.0)]
+39
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v5. otter', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+40
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v5. otter', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+41
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 7.0), ('v5. otter', 6.0)]
+42
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v3. shend', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8)]
+43
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v3. shend', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+44
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 7.5), ('v3. shend', 5.5)]
+45
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v4. carse', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+46
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v2. invar', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8)]
+47
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('v4. carse', 6.5), ('v3. shend', 6.0)]
+48
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 6.5), ('v3. shend', 6.0)]
+49
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v2. invar', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+50
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v2. invar', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+51
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('v3. shend', 5.0)]
+52
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v4. carse', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+53
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8)]
+54
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('v4. carse', 8)]
+55
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v3. shend', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+56
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v5. otter', 'v3. shend', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8)]
+57
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('v4. carse', 7.5), ('v5. otter', 7.0)]
+58
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 7.0), ('v5. otter', 6.0)]
+59
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v2. invar', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8)]
+60
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v2. invar', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+61
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('v5. otter', 7.5)]
+62
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v4. carse', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8)]
+63
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v4. carse', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8)]
+64
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v5. otter']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8), ('v4. carse', 8)]
+65
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v5. otter', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+66
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'h2. unhat', 'v3. shend', 'v5. otter', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8)]
+67
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter']
+Current Board:
+DISCO
+U___T
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('h2. unhat', 6.5), ('v4. carse', 6.0), ('v3. shend', 5.5)]
+68
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar']
+Current Board:
+DISCO
+UN__T
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8), ('v3. shend', 4.5), ('v4. carse', 4.5)]
+69
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 6.5), ('v3. shend', 6.0)]
+70
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'h2. unhat', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+71
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'h2. unhat', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+72
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'v3. shend']
+Current Board:
+DISCO
+UNH_T
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 7.5), ('v4. carse', 7.5)]
+73
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'v3. shend', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+74
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'v3. shend', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8)]
+75
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'v4. carse']
+Current Board:
+DISCO
+UN_AT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8), ('v3. shend', 6.5)]
+76
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'v4. carse', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+77
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v2. invar', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8)]
+78
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8), ('v4. carse', 6.5), ('v3. shend', 6.0)]
+79
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 6.5), ('v3. shend', 6.0)]
+80
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v2. invar', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+81
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v2. invar', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+82
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8), ('v3. shend', 5.0)]
+83
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v4. carse', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+84
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8)]
+85
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8), ('v4. carse', 8)]
+86
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v3. shend', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. carse', 8)]
+87
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'h2. unhat', 'v3. shend', 'v4. carse']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8)]
+88
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse']
+Current Board:
+DISCO
+U__AT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('h2. unhat', 7.5), ('v3. shend', 4.0)]
+89
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'v2. invar']
+Current Board:
+DISCO
+UN_AT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8), ('v3. shend', 6.5)]
+90
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'v2. invar', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+91
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'v2. invar', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8)]
+92
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8), ('v3. shend', 5.0)]
+93
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'h2. unhat', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. shend', 8)]
+94
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'h2. unhat', 'v3. shend']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8)]
+95
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'v3. shend']
+Current Board:
+DISCO
+U_HAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. invar', 8), ('h2. unhat', 7.5)]
+96
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'v3. shend', 'v2. invar']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. unhat', 8)]
+97
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v5. otter', 'v4. carse', 'v3. shend', 'h2. unhat']
+Current Board:
+DISCO
+UNHAT
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. invar', 8)]
+98
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v2. invar']
+Current Board:
+DISCO
+_N___
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. duomo', 8), ('h2. unhat', 6.5), ('v5. otter', 6.5), ('v4. carse', 6.0), ('v3. shend', 4.2)]
+99
+['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v2. invar', 'v1. duomo']
+Current Board:
+DISCO
+UN___
+OVERT
+MANSE
+ORDER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. disco', 'h3. overt', 'h4. manse', 'h5. order', 'v1. duomo', 'v2. invar', 'v5. otter', 'h2. unhat'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. otter', 8), ('h2. unhat', 6.0), ('v4. carse', 6.0), ('v3. shend', 4.5)]

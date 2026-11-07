@@ -1,0 +1,1143 @@
+call gpt
+[('h2. motor', 4.0), ('v4. spout', 4.0), ('v5. drier', 4.0), ('h5. scoff', 3.7), ('v1. stack', 3.5), ('v1. amass', 3.4), ('v5. dryer', 3.0), ('h1. chore', 2.5999999999999996), ('h3. showy', 2.3000000000000003), ('h3. fancy', 2.1999999999999997), ('h4. salon', 1.7), ('h4. lobby', 1.7), ('v4. snout', 1.7), ('h5. sneer', 1.7), ('h4. foyer', 1.5999999999999999), ('v2. goral', 1.4), ('h5. taunt', 1.2999999999999998), ('v3. think', 0.9), ('v2. sasin', 0.8999999999999999), ('h5. scorn', 0.6000000000000001), ('v1. mound', 0.6000000000000001), ('v2. saiga', 0.6), ('v3. guess', 0.5), ('h3. gaudy', 0.4), ('v3. infer', 0.4), ('h5. fleer', 0.4), ('h3. artsy', 0.4), ('h1. issue', 0.30000000000000004), ('v3. frame', 0.30000000000000004), ('h1. thing', 0.30000000000000004), ('h1. point', 0.30000000000000004), ('h1. topic', 0.30000000000000004), ('h2. power', 0.2), ('v1. stuff', 0.2), ('v4. lance', 0.2), ('h2. train', 0.2), ('h4. suite', 0.2), ('v3. ettle', 0.2), ('v2. chiru', 0.2), ('v3. sting', 0.1), ('v2. eland', 0.1), ('v3. opine', 0.1), ('v4. spile', 0.1), ('h3. wordy', 0.1), ('v1. strew', 0.1)]
+0
+['h2. motor']
+Current Board:
+_____
+MOTOR
+_____
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('v1. amass', 6.5), ('h3. artsy', 3.4), ('v5. drier', 3.2), ('h5. scoff', 2.9000000000000004), ('v5. dryer', 2.8000000000000003), ('v2. goral', 2.8), ('h4. salon', 2.7), ('h5. sneer', 2.3), ('v4. mouth', 2.0), ('h1. chore', 1.2), ('h3. showy', 1.0999999999999999), ('h4. salle', 1.0), ('v3. ettle', 0.8), ('h5. taunt', 0.7), ('h1. agend', 0.7), ('h4. lobby', 0.5), ('h3. fancy', 0.5), ('h5. slate', 0.5), ('h1. thing', 0.4), ('h4. foyer', 0.4), ('v3. sting', 0.4), ('h3. gaudy', 0.2), ('h5. flout', 0.2), ('v3. study', 0.2), ('h5. sleer', 0.2), ('v4. bocal', 0.1), ('h1. labor', 0.1), ('h1. order', 0.1), ('v4. fount', 0.1), ('v4. nosle', 0.1)]
+1
+['h2. motor', 'v1. amass']
+Current Board:
+A____
+MOTOR
+A____
+S____
+S____
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h2. motor'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h3. artsy', 4.5), ('v2. goral', 3.7), ('v5. dryer', 2.5999999999999996), ('h5. sneer', 2.5), ('v5. drier', 2.4000000000000004), ('h4. salon', 1.9), ('h5. scoff', 1.7), ('h4. salle', 1.5), ('v4. mouth', 1.5), ('h1. agend', 0.6000000000000001), ('v3. ettle', 0.6000000000000001), ('v4. spout', 0.6), ('v3. sting', 0.5), ('h5. sleer', 0.5), ('h5. slate', 0.5), ('h1. atask', 0.4), ('h5. scorn', 0.2), ('h1. amend', 0.2), ('v4. hosel', 0.2), ('h4. suite', 0.1), ('v2. saiga', 0.1), ('v3. think', 0.1), ('v4. nosle', 0.1), ('v4. goose', 0.1), ('h1. adeed', 0.1), ('v3. study', 0.1), ('v4. bocal', 0.1)]
+2
+['h2. motor', 'v1. amass', 'h3. artsy']
+Current Board:
+A____
+MOTOR
+ARTSY
+S____
+S____
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h2. motor', 'v1. amass'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 2, 'maybe': 0, 'impossible': 0}}
+--------------
+
+3
+['h2. motor', 'v1. amass', 'v2. goral']
+Current Board:
+AG___
+MOTOR
+AR___
+SA___
+SL___
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 1}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h2. motor', 'v1. amass', 'h3. artsy'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 1}}
+--------------
+
+4
+['h2. motor', 'v1. amass', 'v5. dryer']
+Current Board:
+A___D
+MOTOR
+A___Y
+S___E
+S___R
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h2. motor', 'v1. amass', 'h3. artsy'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. artsy', 4.5), ('h5. sneer', 4.0), ('h4. salle', 3.2), ('v2. goral', 2.9), ('v4. mouth', 1.2), ('v3. ettle', 1.0), ('h1. agend', 0.9), ('v4. spout', 0.7), ('h5. sleer', 0.7), ('v4. nosle', 0.4), ('h1. adeed', 0.30000000000000004), ('h1. chore', 0.2), ('v3. sting', 0.2), ('h4. suite', 0.2), ('v3. think', 0.1), ('v2. sasin', 0.1)]
+5
+['h2. motor', 'v1. amass', 'v5. dryer', 'h3. artsy']
+Current Board:
+A___D
+MOTOR
+ARTSY
+S___E
+S___R
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h2. motor', 'v1. amass', 'h3. artsy'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 1}}
+--------------
+
+6
+['h2. motor', 'v1. amass', 'v5. dryer', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___Y
+S___E
+SNEER
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 4, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h3. artsy'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+7
+['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle']
+Current Board:
+A___D
+MOTOR
+A___Y
+SALLE
+S___R
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 2, 'impossible': 0}
+best {'total_step': 5, 'env_step': 4, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h3. artsy'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. artsy', 4.0), ('v2. goral', 3.5), ('h1. agend', 3.2), ('v3. ettle', 2.3000000000000003), ('h5. sneer', 2), ('h5. sleer', 1.5999999999999999), ('v4. nosle', 0.7), ('h3. artzy', 0.2), ('v4. spile', 0.2), ('v4. spout', 0.2), ('v2. goran', 0.2), ('v4. bocal', 0.2), ('v4. nozle', 0.1)]
+8
+['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'h3. artsy']
+Current Board:
+A___D
+MOTOR
+ARTSY
+SALLE
+S___R
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 5, 'env_step': 4, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h3. artsy'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+9
+['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__Y
+SALLE
+SL__R
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 5, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'h3. artsy'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. artsy', 3.5), ('v3. ettle', 2.0999999999999996), ('h1. agend', 1.8), ('h5. sleer', 1.7999999999999998), ('v4. nosle', 0.8)]
+10
+['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy']
+Current Board:
+AG__D
+MOTOR
+ARTSY
+SALLE
+SL__R
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 5, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'h3. artsy'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+11
+['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'v3. ettle']
+Current Board:
+AGE_D
+MOTOR
+ART_Y
+SALLE
+SLE_R
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+12
+['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h1. agend']
+Current Board:
+AGEND
+MOTOR
+AR__Y
+SALLE
+SL__R
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+13
+['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'h1. agend']
+Current Board:
+AGEND
+MOTOR
+A___Y
+SALLE
+S___R
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+14
+['h2. motor', 'h3. artsy']
+Current Board:
+_____
+MOTOR
+ARTSY
+_____
+_____
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+15
+['h2. motor', 'v5. drier']
+Current Board:
+____D
+MOTOR
+____I
+____E
+____R
+
+{'r_letter': 0.32, 'r_word': 0.1, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. amass', 7.5), ('h5. sneer', 4.5), ('h4. salle', 2.4000000000000004), ('h3. artsy', 2.0), ('v2. goral', 1.7), ('v5. drier', 1), ('h3. showy', 0.8), ('v5. dryer', 0.7999999999999999), ('h4. suite', 0.6000000000000001), ('h1. agend', 0.6), ('v4. mouth', 0.6), ('h3. gaudy', 0.5), ('h4. foyer', 0.5), ('v4. spout', 0.5), ('h3. fancy', 0.30000000000000004), ('v3. sting', 0.30000000000000004), ('v4. bocal', 0.30000000000000004), ('h1. amend', 0.2), ('v3. ettle', 0.2), ('h1. chore', 0.2), ('h4. venue', 0.2), ('h5. sleer', 0.2), ('v4. snout', 0.2), ('h4. space', 0.1), ('v2. saiga', 0.1), ('v2. sasin', 0.1), ('v3. study', 0.1), ('v3. think', 0.1)]
+16
+['h2. motor', 'v5. drier', 'v1. amass']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+S___R
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h5. sneer', 5.5), ('h3. artsy', 3.0), ('h4. salle', 2.8000000000000003), ('v5. dryer', 2.2), ('v2. goral', 1.5999999999999999), ('h1. agend', 1.2999999999999998), ('v3. ettle', 0.7), ('v4. mouth', 0.5), ('h4. suite', 0.4), ('v2. goran', 0.2), ('v4. nosle', 0.2), ('h3. showy', 0.2), ('v3. sting', 0.2), ('v4. spout', 0.2), ('h5. sleer', 0.1), ('v2. kobus', 0.1), ('v4. nosel', 0.1), ('v4. hosel', 0.1), ('h1. adeed', 0.1), ('v2. bongo', 0.1)]
+17
+['h2. motor', 'v5. drier', 'v1. amass', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+18
+['h2. motor', 'v5. drier', 'v1. amass', 'h4. salle']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+S___R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. artsy', 4.0), ('v2. goral', 3.1), ('v5. dryer', 2.9000000000000004), ('h5. sneer', 2.5), ('v3. ettle', 1.9), ('h1. agend', 1.2000000000000002), ('v4. spout', 0.8), ('h5. sleer', 0.7), ('v4. nosle', 0.4), ('v4. nozle', 0.2), ('v4. snout', 0.2), ('v4. spile', 0.2), ('v2. goran', 0.1)]
+19
+['h2. motor', 'v5. drier', 'v1. amass', 'h4. salle', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SALLE
+SL__R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+20
+['h2. motor', 'v5. drier', 'v1. amass', 'h4. salle', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.68, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+21
+['h2. motor', 'v5. drier', 'v1. amass', 'h4. salle', 'v3. ettle']
+Current Board:
+A_E_D
+MOTOR
+A_T_I
+SALLE
+S_E_R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+22
+['h2. motor', 'v5. drier', 'v1. amass', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SA__E
+SL__R
+
+{'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+23
+['h2. motor', 'v5. drier', 'h5. sneer']
+Current Board:
+____D
+MOTOR
+____I
+____E
+SNEER
+
+{'r_letter': 0.44, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+24
+['h2. motor', 'v5. drier', 'h4. salle']
+Current Board:
+____D
+MOTOR
+____I
+SALLE
+____R
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. amass', 8), ('h5. sneer', 4.5), ('v2. goral', 3.2), ('h3. artsy', 2.0999999999999996), ('v3. ettle', 1.2), ('v4. spout', 1.0), ('h1. agend', 0.7999999999999999), ('v4. snout', 0.5), ('v4. spile', 0.4), ('h3. showy', 0.30000000000000004), ('h3. fancy', 0.30000000000000004), ('v5. dryer', 0.30000000000000004), ('h1. chore', 0.2), ('h5. scoff', 0.2), ('v4. nozle', 0.2), ('h5. sleer', 0.2), ('v2. sasin', 0.2), ('h5. fleer', 0.2), ('v4. bocal', 0.1), ('h1. amend', 0.1)]
+25
+['h2. motor', 'v5. drier', 'h4. salle', 'v1. amass']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+S___R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. artsy', 4.0), ('v2. goral', 3.1), ('v5. dryer', 2.9000000000000004), ('h5. sneer', 2.5), ('v3. ettle', 1.9), ('h1. agend', 1.2000000000000002), ('v4. spout', 0.8), ('h5. sleer', 0.7), ('v4. nosle', 0.4), ('v4. nozle', 0.2), ('v4. snout', 0.2), ('v4. spile', 0.2), ('v2. goran', 0.1)]
+26
+['h2. motor', 'v5. drier', 'h4. salle', 'v1. amass', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SALLE
+SL__R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+27
+['h2. motor', 'v5. drier', 'h4. salle', 'v1. amass', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.68, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+28
+['h2. motor', 'v5. drier', 'h4. salle', 'v1. amass', 'v3. ettle']
+Current Board:
+A_E_D
+MOTOR
+A_T_I
+SALLE
+S_E_R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+29
+['h2. motor', 'v5. drier', 'h4. salle', 'h5. sneer']
+Current Board:
+____D
+MOTOR
+____I
+SALLE
+SNEER
+
+{'r_letter': 0.6, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+30
+['h2. motor', 'v5. drier', 'h4. salle', 'v2. goral']
+Current Board:
+_G__D
+MOTOR
+_R__I
+SALLE
+_L__R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+31
+['v4. spout']
+Current Board:
+___S_
+___P_
+___O_
+___U_
+___T_
+
+{'r_letter': 0.0, 'r_word': 0.0, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. drier', 4.5), ('v1. amass', 3.2), ('v1. stack', 2.7), ('h4. venue', 2.4), ('h2. motor', 2.2), ('h3. showy', 2.0), ('v2. sasin', 1.9), ('h5. scoff', 1.6), ('v5. dryer', 1.5), ('h5. taunt', 1.2), ('v3. think', 0.8999999999999999), ('h4. forum', 0.8999999999999999), ('h1. chore', 0.8999999999999999), ('h5. flout', 0.7), ('h1. cause', 0.6), ('h5. sneer', 0.5), ('v2. chiru', 0.4), ('h2. power', 0.4), ('h3. gaudy', 0.4), ('h1. quest', 0.2), ('h4. salon', 0.2), ('v1. strew', 0.2), ('v1. stuff', 0.2), ('v3. frame', 0.1), ('h1. items', 0.1), ('h1. tasks', 0.1), ('h1. musts', 0.1), ('h5. spite', 0.1), ('v3. infer', 0.1)]
+32
+['v4. spout', 'v5. drier']
+Current Board:
+___SD
+___PR
+___OI
+___UE
+___TR
+
+{'r_letter': 0.16, 'r_word': 0.0, 'r_game': False}
+{'sure': 3, 'maybe': 0, 'impossible': 4}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+33
+['v4. spout', 'v1. amass']
+Current Board:
+A__S_
+M__P_
+A__O_
+S__U_
+S__T_
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 2, 'maybe': 2, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+34
+['v4. spout', 'v1. stack']
+Current Board:
+S__S_
+T__P_
+A__O_
+C__U_
+K__T_
+
+{'r_letter': 0.04, 'r_word': 0.0, 'r_game': False}
+{'sure': 2, 'maybe': 1, 'impossible': 3}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+35
+['v5. drier']
+Current Board:
+____D
+____R
+____I
+____E
+____R
+
+{'r_letter': 0.16, 'r_word': 0.0, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. motor', 4.5), ('h5. sneer', 4.0), ('v1. amass', 3.9000000000000004), ('v4. spout', 2.7), ('h4. salle', 2.0), ('v5. drier', 1), ('v2. sasin', 0.7), ('v1. stack', 0.7), ('v2. goral', 0.7), ('h1. agend', 0.6), ('h5. fleer', 0.5), ('v4. snout', 0.4), ('v3. ettle', 0.30000000000000004), ('v3. think', 0.2), ('h4. suite', 0.2), ('v2. saiga', 0.2), ('v1. mound', 0.2), ('v4. spile', 0.2), ('h3. artsy', 0.1), ('h1. amend', 0.1), ('h1. chore', 0.1), ('h4. lodge', 0.1), ('v4. snoot', 0.1), ('v3. guess', 0.1), ('h4. aisle', 0.1), ('v3. opine', 0.1)]
+36
+['v5. drier', 'h2. motor']
+Current Board:
+____D
+MOTOR
+____I
+____E
+____R
+
+{'r_letter': 0.32, 'r_word': 0.1, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. amass', 7.5), ('h5. sneer', 4.5), ('h4. salle', 2.4000000000000004), ('h3. artsy', 2.0), ('v2. goral', 1.7), ('v5. drier', 1), ('h3. showy', 0.8), ('v5. dryer', 0.7999999999999999), ('h4. suite', 0.6000000000000001), ('h1. agend', 0.6), ('v4. mouth', 0.6), ('h3. gaudy', 0.5), ('h4. foyer', 0.5), ('v4. spout', 0.5), ('h3. fancy', 0.30000000000000004), ('v3. sting', 0.30000000000000004), ('v4. bocal', 0.30000000000000004), ('h1. amend', 0.2), ('v3. ettle', 0.2), ('h1. chore', 0.2), ('h4. venue', 0.2), ('h5. sleer', 0.2), ('v4. snout', 0.2), ('h4. space', 0.1), ('v2. saiga', 0.1), ('v2. sasin', 0.1), ('v3. study', 0.1), ('v3. think', 0.1)]
+37
+['v5. drier', 'h2. motor', 'v1. amass']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+S___R
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h5. sneer', 5.5), ('h3. artsy', 3.0), ('h4. salle', 2.8000000000000003), ('v5. dryer', 2.2), ('v2. goral', 1.5999999999999999), ('h1. agend', 1.2999999999999998), ('v3. ettle', 0.7), ('v4. mouth', 0.5), ('h4. suite', 0.4), ('v2. goran', 0.2), ('v4. nosle', 0.2), ('h3. showy', 0.2), ('v3. sting', 0.2), ('v4. spout', 0.2), ('h5. sleer', 0.1), ('v2. kobus', 0.1), ('v4. nosel', 0.1), ('v4. hosel', 0.1), ('h1. adeed', 0.1), ('v2. bongo', 0.1)]
+38
+['v5. drier', 'h2. motor', 'v1. amass', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+39
+['v5. drier', 'h2. motor', 'v1. amass', 'h4. salle']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+S___R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. artsy', 4.0), ('v2. goral', 3.1), ('v5. dryer', 2.9000000000000004), ('h5. sneer', 2.5), ('v3. ettle', 1.9), ('h1. agend', 1.2000000000000002), ('v4. spout', 0.8), ('h5. sleer', 0.7), ('v4. nosle', 0.4), ('v4. nozle', 0.2), ('v4. snout', 0.2), ('v4. spile', 0.2), ('v2. goran', 0.1)]
+40
+['v5. drier', 'h2. motor', 'v1. amass', 'h4. salle', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SALLE
+SL__R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+41
+['v5. drier', 'h2. motor', 'v1. amass', 'h4. salle', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.68, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+42
+['v5. drier', 'h2. motor', 'v1. amass', 'h4. salle', 'v3. ettle']
+Current Board:
+A_E_D
+MOTOR
+A_T_I
+SALLE
+S_E_R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+43
+['v5. drier', 'h2. motor', 'v1. amass', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SA__E
+SL__R
+
+{'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+44
+['v5. drier', 'h2. motor', 'h5. sneer']
+Current Board:
+____D
+MOTOR
+____I
+____E
+SNEER
+
+{'r_letter': 0.44, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+45
+['v5. drier', 'h2. motor', 'h4. salle']
+Current Board:
+____D
+MOTOR
+____I
+SALLE
+____R
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. amass', 8), ('h5. sneer', 4.5), ('v2. goral', 3.2), ('h3. artsy', 2.0999999999999996), ('v3. ettle', 1.2), ('v4. spout', 1.0), ('h1. agend', 0.7999999999999999), ('v4. snout', 0.5), ('v4. spile', 0.4), ('h3. showy', 0.30000000000000004), ('h3. fancy', 0.30000000000000004), ('v5. dryer', 0.30000000000000004), ('h1. chore', 0.2), ('h5. scoff', 0.2), ('v4. nozle', 0.2), ('h5. sleer', 0.2), ('v2. sasin', 0.2), ('h5. fleer', 0.2), ('v4. bocal', 0.1), ('h1. amend', 0.1)]
+46
+['v5. drier', 'h2. motor', 'h4. salle', 'v1. amass']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+S___R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. artsy', 4.0), ('v2. goral', 3.1), ('v5. dryer', 2.9000000000000004), ('h5. sneer', 2.5), ('v3. ettle', 1.9), ('h1. agend', 1.2000000000000002), ('v4. spout', 0.8), ('h5. sleer', 0.7), ('v4. nosle', 0.4), ('v4. nozle', 0.2), ('v4. snout', 0.2), ('v4. spile', 0.2), ('v2. goran', 0.1)]
+47
+['v5. drier', 'h2. motor', 'h4. salle', 'v1. amass', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SALLE
+SL__R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+48
+['v5. drier', 'h2. motor', 'h4. salle', 'v1. amass', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.68, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+49
+['v5. drier', 'h2. motor', 'h4. salle', 'v1. amass', 'v3. ettle']
+Current Board:
+A_E_D
+MOTOR
+A_T_I
+SALLE
+S_E_R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+50
+['v5. drier', 'h2. motor', 'h4. salle', 'h5. sneer']
+Current Board:
+____D
+MOTOR
+____I
+SALLE
+SNEER
+
+{'r_letter': 0.6, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+51
+['v5. drier', 'h2. motor', 'h4. salle', 'v2. goral']
+Current Board:
+_G__D
+MOTOR
+_R__I
+SALLE
+_L__R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+52
+['v5. drier', 'h5. sneer']
+Current Board:
+____D
+____R
+____I
+____E
+SNEER
+
+{'r_letter': 0.28, 'r_word': 0.0, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. motor', 5.0), ('v1. amass', 3.5), ('h4. salle', 1.7999999999999998), ('v2. sasin', 1.3), ('v4. spile', 1.0), ('v1. piles', 0.4), ('h1. chore', 0.30000000000000004), ('h2. power', 0.2), ('h3. artsy', 0.2), ('v3. frame', 0.2), ('h3. fancy', 0.2), ('v4. sprue', 0.2), ('h3. gaudy', 0.1), ('v3. think', 0.1), ('h4. lodge', 0.1), ('v3. pique', 0.1), ('h4. suite', 0.1), ('v3. opine', 0.1), ('h1. agend', 0.1)]
+53
+['v5. drier', 'h5. sneer', 'h2. motor']
+Current Board:
+____D
+MOTOR
+____I
+____E
+SNEER
+
+{'r_letter': 0.44, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+54
+['v5. drier', 'h5. sneer', 'v1. amass']
+Current Board:
+A___D
+M___R
+A___I
+S___E
+SNEER
+
+{'r_letter': 0.44, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. motor', 6.5), ('h4. salle', 4.0), ('h3. artsy', 2.6), ('v3. ettle', 2.1999999999999997), ('h1. agend', 2.0), ('v5. dryer', 1.5), ('v4. spile', 1.1), ('v2. sasin', 0.5), ('h1. adeed', 0.30000000000000004), ('v2. goran', 0.30000000000000004), ('v4. nosle', 0.30000000000000004), ('h1. aneed', 0.2), ('v2. hiran', 0.2), ('h1. amend', 0.1), ('v2. goral', 0.1), ('v2. doran', 0.1), ('v2. takin', 0.1)]
+55
+['v5. drier', 'h5. sneer', 'v1. amass', 'h2. motor']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+56
+['v5. drier', 'h5. sneer', 'v1. amass', 'h4. salle']
+Current Board:
+A___D
+M___R
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+57
+['v5. drier', 'h5. sneer', 'v1. amass', 'v3. ettle']
+Current Board:
+A_E_D
+M_T_R
+A_T_I
+S_L_E
+SNEER
+
+{'r_letter': 0.6, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+58
+['v5. drier', 'h5. sneer', 'h4. salle']
+Current Board:
+____D
+____R
+____I
+SALLE
+SNEER
+
+{'r_letter': 0.44, 'r_word': 0.1, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+59
+['v5. drier', 'v1. amass']
+Current Board:
+A___D
+M___R
+A___I
+S___E
+S___R
+
+{'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. motor', 6.5), ('h5. sneer', 3.5), ('h3. artsy', 3.2), ('v5. dryer', 2.5), ('h4. salle', 2.2), ('v2. goral', 2.2), ('v3. ettle', 1.0), ('v4. spout', 1.0), ('h1. agend', 0.8999999999999999), ('h4. suite', 0.7), ('v4. nosle', 0.5), ('v5. drier', 0.5), ('h5. sleer', 0.4), ('v2. saiga', 0.4), ('v3. think', 0.2)]
+60
+['v5. drier', 'v1. amass', 'h2. motor']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+S___R
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h5. sneer', 5.5), ('h3. artsy', 3.0), ('h4. salle', 2.8000000000000003), ('v5. dryer', 2.2), ('v2. goral', 1.5999999999999999), ('h1. agend', 1.2999999999999998), ('v3. ettle', 0.7), ('v4. mouth', 0.5), ('h4. suite', 0.4), ('v2. goran', 0.2), ('v4. nosle', 0.2), ('h3. showy', 0.2), ('v3. sting', 0.2), ('v4. spout', 0.2), ('h5. sleer', 0.1), ('v2. kobus', 0.1), ('v4. nosel', 0.1), ('v4. hosel', 0.1), ('h1. adeed', 0.1), ('v2. bongo', 0.1)]
+61
+['v5. drier', 'v1. amass', 'h2. motor', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+62
+['v5. drier', 'v1. amass', 'h2. motor', 'h4. salle']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+S___R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. artsy', 4.0), ('v2. goral', 3.1), ('v5. dryer', 2.9000000000000004), ('h5. sneer', 2.5), ('v3. ettle', 1.9), ('h1. agend', 1.2000000000000002), ('v4. spout', 0.8), ('h5. sleer', 0.7), ('v4. nosle', 0.4), ('v4. nozle', 0.2), ('v4. snout', 0.2), ('v4. spile', 0.2), ('v2. goran', 0.1)]
+63
+['v5. drier', 'v1. amass', 'h2. motor', 'h4. salle', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SALLE
+SL__R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+64
+['v5. drier', 'v1. amass', 'h2. motor', 'h4. salle', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.68, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+65
+['v5. drier', 'v1. amass', 'h2. motor', 'h4. salle', 'v3. ettle']
+Current Board:
+A_E_D
+MOTOR
+A_T_I
+SALLE
+S_E_R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+66
+['v5. drier', 'v1. amass', 'h2. motor', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SA__E
+SL__R
+
+{'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+67
+['v5. drier', 'v1. amass', 'h5. sneer']
+Current Board:
+A___D
+M___R
+A___I
+S___E
+SNEER
+
+{'r_letter': 0.44, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. motor', 6.5), ('h4. salle', 4.0), ('h3. artsy', 2.6), ('v3. ettle', 2.1999999999999997), ('h1. agend', 2.0), ('v5. dryer', 1.5), ('v4. spile', 1.1), ('v2. sasin', 0.5), ('h1. adeed', 0.30000000000000004), ('v2. goran', 0.30000000000000004), ('v4. nosle', 0.30000000000000004), ('h1. aneed', 0.2), ('v2. hiran', 0.2), ('h1. amend', 0.1), ('v2. goral', 0.1), ('v2. doran', 0.1), ('v2. takin', 0.1)]
+68
+['v5. drier', 'v1. amass', 'h5. sneer', 'h2. motor']
+Current Board:
+A___D
+MOTOR
+A___I
+S___E
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+69
+['v5. drier', 'v1. amass', 'h5. sneer', 'h4. salle']
+Current Board:
+A___D
+M___R
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+70
+['v5. drier', 'v1. amass', 'h5. sneer', 'v3. ettle']
+Current Board:
+A_E_D
+M_T_R
+A_T_I
+S_L_E
+SNEER
+
+{'r_letter': 0.6, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+71
+['v5. drier', 'v1. amass', 'h4. salle']
+Current Board:
+A___D
+M___R
+A___I
+SALLE
+S___R
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. motor', 7.0), ('h5. sneer', 4.5), ('h3. artsy', 4.2), ('v3. ettle', 2.2), ('v5. dryer', 2.2), ('v2. goral', 2.1), ('h1. agend', 1.4), ('v4. spile', 1.0), ('v5. drier', 0.5), ('h5. sleer', 0.4), ('v2. sasin', 0.30000000000000004), ('v4. nosle', 0.30000000000000004), ('h1. adeed', 0.30000000000000004), ('h1. amend', 0.2), ('v2. saiga', 0.1), ('v2. urial', 0.1), ('v4. bocal', 0.1), ('h1. aneed', 0.1), ('h1. atask', 0.1), ('v3. opine', 0.1)]
+72
+['v5. drier', 'v1. amass', 'h4. salle', 'h2. motor']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+S___R
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 3, 'impossible': 0}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. artsy', 4.0), ('v2. goral', 3.1), ('v5. dryer', 2.9000000000000004), ('h5. sneer', 2.5), ('v3. ettle', 1.9), ('h1. agend', 1.2000000000000002), ('v4. spout', 0.8), ('h5. sleer', 0.7), ('v4. nosle', 0.4), ('v4. nozle', 0.2), ('v4. snout', 0.2), ('v4. spile', 0.2), ('v2. goran', 0.1)]
+73
+['v5. drier', 'v1. amass', 'h4. salle', 'h2. motor', 'v2. goral']
+Current Board:
+AG__D
+MOTOR
+AR__I
+SALLE
+SL__R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+74
+['v5. drier', 'v1. amass', 'h4. salle', 'h2. motor', 'h5. sneer']
+Current Board:
+A___D
+MOTOR
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.68, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 2}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+75
+['v5. drier', 'v1. amass', 'h4. salle', 'h2. motor', 'v3. ettle']
+Current Board:
+A_E_D
+MOTOR
+A_T_I
+SALLE
+S_E_R
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+76
+['v5. drier', 'v1. amass', 'h4. salle', 'h5. sneer']
+Current Board:
+A___D
+M___R
+A___I
+SALLE
+SNEER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 3, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+77
+['v5. drier', 'v1. amass', 'h4. salle', 'v3. ettle']
+Current Board:
+A_E_D
+M_T_R
+A_T_I
+SALLE
+S_E_R
+
+{'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 10, 'env_step': 6, 'actions': ['h2. motor', 'v1. amass', 'v5. dryer', 'h4. salle', 'v2. goral', 'h3. artsy'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+

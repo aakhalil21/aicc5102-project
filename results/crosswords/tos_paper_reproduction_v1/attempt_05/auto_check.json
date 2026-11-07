@@ -1,0 +1,35 @@
+{
+  "attempt": 5,
+  "status": "PASS",
+  "selections": [
+    {
+      "prefix": "01_successor",
+      "source_file": "01_successor_source.py",
+      "source_sha256": "59c026273987914ee71ad55baa6bf27d9293c6710520f58b593a1549df4741fc",
+      "entrypoint": "successors",
+      "parameter_roles": [
+        "state",
+        "horizontal",
+        "vertical"
+      ],
+      "functions": [
+        "successors"
+      ]
+    },
+    {
+      "prefix": "02_goal",
+      "source_file": "02_goal_source.py",
+      "source_sha256": "634933eb0802f2a4a46f445bcd11a92563f0503cf347f6cd41aa165eec560f47",
+      "entrypoint": "is_goal",
+      "parameter_roles": [
+        "state",
+        "horizontal",
+        "vertical"
+      ],
+      "functions": [
+        "is_goal"
+      ]
+    }
+  ],
+  "checks": "raw hash, finish reason, exact extraction, safe AST, unique function and supported signature"
+}

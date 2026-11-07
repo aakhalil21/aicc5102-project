@@ -1,0 +1,137 @@
+{
+  "status": "ok",
+  "request_sha256": "18ddb7be006b8e52cb22abc68b8c48cd52b55764f70d24ddf2ac72d913be4653",
+  "raw_sha256": "de6fb4d8860af48ca9c2638f6d61544ff33d182d062489257e35d00159667ed5",
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "**Impossible** — I can’t identify a five-letter word meaning “a nozzle” that fits **_ o s l e**. “Hosel” is nozzle-like, but its spelling is **h o s e l**, so it doesn’t fit.",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1793847995,
+    "id": "chatcmpl-Egi67EEV74PFcerwDV3pFCbhmeud2",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261028013813-46c98b50-prefill-r5-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 9,
+        "engine_ttft_ms": 155,
+        "engine_ttlt_ms": 5295,
+        "pre_inference_ms": 125,
+        "service_tbt_ms": 9,
+        "service_ttft_ms": 428,
+        "service_ttlt_ms": 5563,
+        "user_visible_ttft_ms": 303
+      },
+      "prompt_tokens": 722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1295
+    }
+  },
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "usage": {
+    "completion_tokens": 573,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 9,
+      "engine_ttft_ms": 155,
+      "engine_ttlt_ms": 5295,
+      "pre_inference_ms": 125,
+      "service_tbt_ms": 9,
+      "service_ttft_ms": 428,
+      "service_ttlt_ms": 5563,
+      "user_visible_ttft_ms": 303
+    },
+    "prompt_tokens": 722,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 1295
+  },
+  "duration_seconds": 6.262122499989346,
+  "saved_at_utc": "2026-11-05T03:06:42.049688+00:00"
+}

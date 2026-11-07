@@ -1,0 +1,1483 @@
+call gpt
+[('v5. tenor', 6.5), ('h1. eruct', 6.0), ('h5. enter', 6.0), ('v1. evade', 6.0), ('v4. curse', 6.0), ('h2. venue', 5.5), ('v2. rewin', 4.5), ('h4. dipso', 4.5), ('v3. unapt', 4.0), ('h3. awarn', 2.3000000000000003), ('h2. place', 0.5), ('h3. alert', 0.5), ('h3. alarm', 0.5), ('h4. drunk', 0.5), ('h4. souse', 0.5), ('v1. avoid', 0.5), ('v3. inapt', 0.5), ('v4. abhor', 0.5), ('h1. belch', 0.2), ('h2. locus', 0.2), ('v1. dodge', 0.2)]
+0
+['v5. tenor']
+Current Board:
+____T
+____E
+____N
+____O
+____R
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h5. enter', 7.0), ('v1. evade', 7.0), ('v4. curse', 7.0), ('h2. venue', 6.0), ('h1. eruct', 4.5), ('v3. unapt', 4.5), ('v2. rewin', 4.0), ('h4. dipso', 3.5), ('h3. awarn', 1.9999999999999998), ('v2. rewon', 0.5), ('h4. dopso', 0.1)]
+1
+['v5. tenor', 'h5. enter']
+Current Board:
+____T
+____E
+____N
+____O
+ENTER
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['v5. tenor'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. eruct', 6.5), ('h2. venue', 6.5), ('v1. evade', 6.5), ('v4. curse', 6.5), ('v3. unapt', 4.5), ('h4. dipso', 4.0), ('v2. rewin', 4.0), ('h3. awarn', 2.8000000000000003), ('v2. rewon', 0.5), ('h4. dopso', 0.2)]
+2
+['v5. tenor', 'h5. enter', 'h1. eruct']
+Current Board:
+ERUCT
+____E
+____N
+____O
+ENTER
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['v5. tenor', 'h5. enter'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 2, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. venue', 6.5), ('v1. evade', 6.5), ('v4. curse', 6.5), ('v3. unapt', 4.0), ('h4. dipso', 3.5), ('v2. rewin', 2.0), ('v2. rewon', 2), ('h3. awarn', 1.0), ('h4. drunk', 0.5), ('v2. rerun', 0.5), ('h3. alert', 0.2), ('h3. alarm', 0.2), ('h4. souse', 0.2), ('h4. dopso', 0.1)]
+3
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue']
+Current Board:
+ERUCT
+VENUE
+____N
+____O
+ENTER
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 5, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. evade', 7.5), ('v4. curse', 7.5), ('v2. rewin', 6.0), ('h4. dipso', 5.5), ('v3. unapt', 5.5), ('h3. awarn', 1.9000000000000001), ('h4. dopso', 0.1)]
+4
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+A___N
+D___O
+ENTER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 3, 'env_step': 4, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 0}}
+--------------
+
+5
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+___RN
+___SO
+ENTER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v1. evade'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+6
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin']
+Current Board:
+ERUCT
+VENUE
+_W__N
+_I__O
+ENTER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v1. evade'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. evade', 7.5), ('v4. curse', 7.5), ('h4. dipso', 7.0), ('v3. unapt', 6.5), ('h3. awarn', 3.1)]
+7
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AW__N
+DI__O
+ENTER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v1. evade'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. curse', 7.5), ('h4. dipso', 6.0), ('v3. unapt', 6.0), ('h3. awarn', 3.7)]
+8
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DI_SO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 7, 'env_step': 6, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h4. dipso', 7.5), ('v3. unapt', 6.5), ('h3. awarn', 5.0)]
+9
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 7, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+10
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 9, 'env_step': 8, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+11
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+12
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+13
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DI_SO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+14
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+AW__N
+DIPSO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unapt', 8), ('v4. curse', 8), ('h3. awarn', 4.5)]
+15
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. curse', 8), ('h3. awarn', 4.2)]
+16
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v3. unapt', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+17
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+18
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+19
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+20
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+21
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'h4. dipso', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+22
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIP_O
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. curse', 8), ('h4. dipso', 7.5), ('h3. awarn', 2.8000000000000003)]
+23
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v3. unapt', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+24
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 8), ('h3. awarn', 4.2)]
+25
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h4. dipso', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+26
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h4. dipso', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+27
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIP_O
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+28
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+_W_RN
+_I_SO
+ENTER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+29
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+_W__N
+DIPSO
+ENTER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. evade', 8), ('v4. curse', 8), ('v3. unapt', 7.5), ('h3. awarn', 4.0)]
+30
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AW__N
+DIPSO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 8), ('v4. curse', 8), ('h3. awarn', 4.5)]
+31
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 8), ('h3. awarn', 4.2)]
+32
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v3. unapt', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+33
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+34
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+35
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+36
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+37
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v1. evade', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+38
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+_W_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. evade', 8), ('v3. unapt', 7.5), ('h3. awarn', 2.3000000000000003)]
+39
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+40
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v1. evade', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+41
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v1. evade', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+42
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+_WARN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. evade', 6.5), ('h3. awarn', 3.3000000000000003)]
+43
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v3. unapt', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+44
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+45
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+46
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+_WA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. evade', 7.5), ('v4. curse', 7.5), ('h3. awarn', 3.0999999999999996)]
+47
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 8), ('h3. awarn', 4.2)]
+48
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt', 'v1. evade', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+49
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt', 'v1. evade', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+50
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+_WARN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. evade', 6.5), ('h3. awarn', 3.3000000000000003)]
+51
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt', 'v4. curse', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+52
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+53
+['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'h4. dipso', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+54
+['v5. tenor', 'h5. enter', 'h1. eruct', 'v1. evade']
+Current Board:
+ERUCT
+V___E
+A___N
+D___O
+ENTER
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+55
+['v5. tenor', 'h5. enter', 'h1. eruct', 'v4. curse']
+Current Board:
+ERUCT
+___UE
+___RN
+___SO
+ENTER
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+56
+['v5. tenor', 'h5. enter', 'h2. venue']
+Current Board:
+____T
+VENUE
+____N
+____O
+ENTER
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. evade', 8), ('v4. curse', 8), ('h1. eruct', 7.5), ('h4. dipso', 5.5), ('v2. rewin', 5.0), ('v3. unapt', 4.5), ('h3. awarn', 3.0000000000000004), ('v3. inapt', 0.5)]
+57
+['v5. tenor', 'h5. enter', 'h2. venue', 'v1. evade']
+Current Board:
+E___T
+VENUE
+A___N
+D___O
+ENTER
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+58
+['v5. tenor', 'h5. enter', 'h2. venue', 'v4. curse']
+Current Board:
+___CT
+VENUE
+___RN
+___SO
+ENTER
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 2}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+59
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct']
+Current Board:
+ERUCT
+VENUE
+____N
+____O
+ENTER
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. evade', 7.5), ('v4. curse', 7.5), ('v2. rewin', 6.0), ('h4. dipso', 5.5), ('v3. unapt', 5.5), ('h3. awarn', 1.9000000000000001), ('h4. dopso', 0.1)]
+60
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+A___N
+D___O
+ENTER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+61
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+___RN
+___SO
+ENTER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+62
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin']
+Current Board:
+ERUCT
+VENUE
+_W__N
+_I__O
+ENTER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. evade', 7.5), ('v4. curse', 7.5), ('h4. dipso', 7.0), ('v3. unapt', 6.5), ('h3. awarn', 3.1)]
+63
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AW__N
+DI__O
+ENTER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 7.5), ('h4. dipso', 6.0), ('v3. unapt', 6.0), ('h3. awarn', 3.7)]
+64
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DI_SO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h4. dipso', 7.5), ('v3. unapt', 6.5), ('h3. awarn', 5.0)]
+65
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+66
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+67
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+68
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+69
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DI_SO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+70
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+AW__N
+DIPSO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 8), ('v4. curse', 8), ('h3. awarn', 4.5)]
+71
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 8), ('h3. awarn', 4.2)]
+72
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v3. unapt', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+73
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+74
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+75
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+76
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+77
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'h4. dipso', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+78
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIP_O
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 8), ('h4. dipso', 7.5), ('h3. awarn', 2.8000000000000003)]
+79
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v3. unapt', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+80
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 8), ('h3. awarn', 4.2)]
+81
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h4. dipso', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+82
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h4. dipso', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+83
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v1. evade', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIP_O
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+84
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+_W_RN
+_I_SO
+ENTER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+85
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso']
+Current Board:
+ERUCT
+VENUE
+_W__N
+DIPSO
+ENTER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. evade', 8), ('v4. curse', 8), ('v3. unapt', 7.5), ('h3. awarn', 4.0)]
+86
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AW__N
+DIPSO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 8), ('v4. curse', 8), ('h3. awarn', 4.5)]
+87
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWA_N
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. curse', 8), ('h3. awarn', 4.2)]
+88
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v3. unapt', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+89
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v3. unapt', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+90
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+91
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+92
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade', 'v4. curse', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+93
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v1. evade', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+94
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v4. curse']
+Current Board:
+ERUCT
+VENUE
+_W_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. evade', 8), ('v3. unapt', 7.5), ('h3. awarn', 2.3000000000000003)]
+95
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AW_RN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unapt', 7.0), ('h3. awarn', 4.2)]
+96
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v1. evade', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+97
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v1. evade', 'h3. awarn']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+98
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v3. unapt']
+Current Board:
+ERUCT
+VENUE
+_WARN
+DIPSO
+ENTER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v1. evade', 6.5), ('h3. awarn', 3.3000000000000003)]
+99
+['v5. tenor', 'h5. enter', 'h2. venue', 'h1. eruct', 'v2. rewin', 'h4. dipso', 'v4. curse', 'v3. unapt', 'v1. evade']
+Current Board:
+ERUCT
+VENUE
+AWARN
+DIPSO
+ENTER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 9, 'actions': ['v5. tenor', 'h5. enter', 'h1. eruct', 'h2. venue', 'v2. rewin', 'v1. evade', 'v4. curse', 'h4. dipso', 'v3. unapt'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+

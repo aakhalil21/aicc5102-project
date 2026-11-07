@@ -1,0 +1,558 @@
+call gpt
+[('v3. elope', 8), ('h2. helix', 7.5), ('v1. chess', 6.5), ('h3. erose', 5.0), ('v5. enact', 4.2), ('h1. elect', 3.7), ('v2. heron', 3.4), ('v2. egret', 2.4000000000000004), ('v5. apply', 1.5999999999999999), ('v4. cider', 1.2), ('h5. pound', 1.2), ('h1. chose', 1.1), ('v4. cyder', 0.9), ('v2. stilt', 0.7), ('v5. exert', 0.7), ('h4. toper', 0.6000000000000001), ('h4. sopor', 0.6), ('h5. squid', 0.5), ('h5. libra', 0.4), ('v2. crane', 0.4), ('v2. snipe', 0.4), ('h1. adopt', 0.2), ('h4. drunk', 0.2), ('h5. pence', 0.2), ('v4. juice', 0.2), ('h2. whorl', 0.2), ('v5. adopt', 0.2), ('h5. fiver', 0.1), ('v4. sicer', 0.1), ('h4. souse', 0.1), ('v4. perry', 0.1), ('h4. doper', 0.1), ('v4. apple', 0.1), ('h5. livre', 0.1)]
+0
+['v3. elope']
+Current Board:
+__E__
+__L__
+__O__
+__P__
+__E__
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 0, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h2. helix', 7.5), ('v1. chess', 5.0), ('v2. heron', 4.2), ('h1. elect', 4.0), ('h3. erose', 4.0), ('v5. enact', 3.0), ('h4. toper', 1.3), ('v2. egret', 1.2), ('v5. exert', 0.9), ('v4. cyder', 0.9), ('v5. apply', 0.6000000000000001), ('h4. sopor', 0.6), ('h1. chose', 0.5), ('v4. cider', 0.4), ('h5. piece', 0.30000000000000004), ('v4. apple', 0.2), ('h4. doper', 0.2), ('v4. perry', 0.2), ('v5. wield', 0.2), ('v2. snipe', 0.2), ('v2. stilt', 0.2), ('h1. steer', 0.1), ('h5. cable', 0.1), ('h5. money', 0.1), ('h5. green', 0.1), ('h5. bread', 0.1)]
+1
+['v3. elope', 'h2. helix']
+Current Board:
+__E__
+HELIX
+__O__
+__P__
+__E__
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 0, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['v3. elope'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 0, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. chess', 5.5), ('h3. erose', 5.0), ('v2. heron', 4.5), ('h1. elect', 3.7), ('v5. exert', 3.1000000000000005), ('h4. toper', 2.1), ('v4. cider', 1.9), ('v4. sicer', 0.8), ('h4. sopor', 0.7999999999999999), ('h5. squid', 0.5), ('h5. fiver', 0.5), ('h3. erode', 0.4), ('v1. thame', 0.4), ('v2. pewit', 0.30000000000000004), ('h1. chese', 0.30000000000000004), ('h5. piece', 0.2), ('h5. spond', 0.2), ('h4. soper', 0.2), ('h1. check', 0.2), ('h4. doper', 0.1)]
+2
+['v3. elope', 'h2. helix', 'v1. chess']
+Current Board:
+C_E__
+HELIX
+E_O__
+S_P__
+S_E__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 3, 'maybe': 2, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['v3. elope', 'h2. helix'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 0, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h3. erose', 6.5), ('v2. heron', 4.5), ('v5. exert', 3.4000000000000004), ('h4. sopor', 1.2000000000000002), ('v4. cider', 1.0999999999999999), ('h5. squid', 1.0), ('h4. soper', 0.7), ('v4. sicer', 0.7), ('h1. elect', 0.7), ('h1. chose', 0.5), ('v2. egret', 0.5), ('h1. cream', 0.30000000000000004), ('h1. check', 0.2), ('h5. screw', 0.2), ('v4. ciser', 0.2), ('h1. chuse', 0.1), ('h1. chese', 0.1)]
+3
+['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose']
+Current Board:
+C_E__
+HELIX
+EROSE
+S_P__
+S_E__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['v3. elope', 'h2. helix', 'v1. chess'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 3, 'maybe': 2, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. heron', 7.5), ('v5. exert', 3.1), ('h4. sopor', 1.0), ('h5. squid', 0.8), ('h1. chose', 0.7), ('h1. elect', 0.30000000000000004), ('v4. sicer', 0.30000000000000004), ('h4. soper', 0.30000000000000004), ('h1. cream', 0.2), ('h1. cheer', 0.1), ('h5. pound', 0.1), ('v4. cider', 0.1), ('h1. chese', 0.1)]
+4
+['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron']
+Current Board:
+CHE__
+HELIX
+EROSE
+SOP__
+SNE__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 2}
+best {'total_step': 3, 'env_step': 4, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 5, 'maybe': 3, 'impossible': 0}}
+--------------
+
+5
+['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v5. exert']
+Current Board:
+C_E_E
+HELIX
+EROSE
+S_P_R
+S_E_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 3, 'maybe': 3, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+6
+['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'h4. sopor']
+Current Board:
+C_E__
+HELIX
+EROSE
+SOPOR
+S_E__
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+7
+['v3. elope', 'h2. helix', 'v1. chess', 'v2. heron']
+Current Board:
+CHE__
+HELIX
+ERO__
+SOP__
+SNE__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+8
+['v3. elope', 'h2. helix', 'v1. chess', 'v5. exert']
+Current Board:
+C_E_E
+HELIX
+E_O_E
+S_P_R
+S_E_T
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 2, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+9
+['v3. elope', 'h2. helix', 'h3. erose']
+Current Board:
+__E__
+HELIX
+EROSE
+__P__
+__E__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+call gpt
+[('v1. chess', 7), ('v2. heron', 7), ('v5. exert', 3.1), ('h1. elect', 2.7), ('h4. sopor', 1.4), ('h5. pound', 0.8), ('v5. enact', 0.5), ('h5. piece', 0.4), ('v4. pisco', 0.2), ('h5. squid', 0.2), ('h4. doper', 0.1), ('h1. chese', 0.1), ('h1. check', 0.1), ('v4. cyder', 0.1), ('h4. soper', 0.1), ('h4. toper', 0.1)]
+10
+['v3. elope', 'h2. helix', 'h3. erose', 'v1. chess']
+Current Board:
+C_E__
+HELIX
+EROSE
+S_P__
+S_E__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+cache hit
+[('v2. heron', 7.5), ('v5. exert', 3.1), ('h4. sopor', 1.0), ('h5. squid', 0.8), ('h1. chose', 0.7), ('h1. elect', 0.30000000000000004), ('v4. sicer', 0.30000000000000004), ('h4. soper', 0.30000000000000004), ('h1. cream', 0.2), ('h1. cheer', 0.1), ('h5. pound', 0.1), ('v4. cider', 0.1), ('h1. chese', 0.1)]
+11
+['v3. elope', 'h2. helix', 'h3. erose', 'v1. chess', 'v2. heron']
+Current Board:
+CHE__
+HELIX
+EROSE
+SOP__
+SNE__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+12
+['v3. elope', 'h2. helix', 'h3. erose', 'v1. chess', 'v5. exert']
+Current Board:
+C_E_E
+HELIX
+EROSE
+S_P_R
+S_E_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 3, 'maybe': 3, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+13
+['v3. elope', 'h2. helix', 'h3. erose', 'v1. chess', 'h4. sopor']
+Current Board:
+C_E__
+HELIX
+EROSE
+SOPOR
+S_E__
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+14
+['v3. elope', 'h2. helix', 'h3. erose', 'v2. heron']
+Current Board:
+_HE__
+HELIX
+EROSE
+_OP__
+_NE__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 4, 'maybe': 3, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+15
+['v3. elope', 'h2. helix', 'h3. erose', 'v5. exert']
+Current Board:
+__E_E
+HELIX
+EROSE
+__P_R
+__E_T
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+call gpt
+[('v1. chess', 5), ('v2. heron', 5), ('h1. elect', 2.1), ('h4. toper', 0.7), ('h4. sopor', 0.5), ('h5. pound', 0.5), ('h1. sieve', 0.30000000000000004), ('h4. soper', 0.2), ('h1. chose', 0.2)]
+16
+['v3. elope', 'h2. helix', 'h3. erose', 'v5. exert', 'v1. chess']
+Current Board:
+C_E_E
+HELIX
+EROSE
+S_P_R
+S_E_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 3, 'maybe': 3, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+17
+['v3. elope', 'h2. helix', 'h3. erose', 'v5. exert', 'v2. heron']
+Current Board:
+_HE_E
+HELIX
+EROSE
+_OP_R
+_NE_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+18
+['v3. elope', 'h2. helix', 'h3. erose', 'v5. exert', 'h4. toper']
+Current Board:
+__E_E
+HELIX
+EROSE
+TOPER
+__E_T
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 2, 'maybe': 3, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+19
+['v3. elope', 'h2. helix', 'v2. heron']
+Current Board:
+_HE__
+HELIX
+_RO__
+_OP__
+_NE__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 2, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+20
+['v3. elope', 'v1. chess']
+Current Board:
+C_E__
+H_L__
+E_O__
+S_P__
+S_E__
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+call gpt
+[('h2. helix', 8), ('h3. erose', 5.5), ('v2. heron', 5.2), ('h4. sopor', 1.7), ('v5. enact', 1.5999999999999999), ('v5. exert', 1.5999999999999999), ('v4. cider', 1.5), ('h1. elect', 1.2999999999999998), ('v2. crane', 0.8999999999999999), ('v4. cyder', 0.7999999999999999), ('h5. squid', 0.7000000000000001), ('v4. sicer', 0.6000000000000001), ('v2. egret', 0.4), ('v4. sider', 0.4), ('v2. stilt', 0.30000000000000004), ('h1. chose', 0.30000000000000004), ('v5. apply', 0.2), ('h1. cream', 0.2), ('h5. screw', 0.2), ('h3. erode', 0.2)]
+21
+['v3. elope', 'v1. chess', 'h2. helix']
+Current Board:
+C_E__
+HELIX
+E_O__
+S_P__
+S_E__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 3, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+cache hit
+[('h3. erose', 6.5), ('v2. heron', 4.5), ('v5. exert', 3.4000000000000004), ('h4. sopor', 1.2000000000000002), ('v4. cider', 1.0999999999999999), ('h5. squid', 1.0), ('h4. soper', 0.7), ('v4. sicer', 0.7), ('h1. elect', 0.7), ('h1. chose', 0.5), ('v2. egret', 0.5), ('h1. cream', 0.30000000000000004), ('h1. check', 0.2), ('h5. screw', 0.2), ('v4. ciser', 0.2), ('h1. chuse', 0.1), ('h1. chese', 0.1)]
+22
+['v3. elope', 'v1. chess', 'h2. helix', 'h3. erose']
+Current Board:
+C_E__
+HELIX
+EROSE
+S_P__
+S_E__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+cache hit
+[('v2. heron', 7.5), ('v5. exert', 3.1), ('h4. sopor', 1.0), ('h5. squid', 0.8), ('h1. chose', 0.7), ('h1. elect', 0.30000000000000004), ('v4. sicer', 0.30000000000000004), ('h4. soper', 0.30000000000000004), ('h1. cream', 0.2), ('h1. cheer', 0.1), ('h5. pound', 0.1), ('v4. cider', 0.1), ('h1. chese', 0.1)]
+23
+['v3. elope', 'v1. chess', 'h2. helix', 'h3. erose', 'v2. heron']
+Current Board:
+CHE__
+HELIX
+EROSE
+SOP__
+SNE__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+24
+['v3. elope', 'v1. chess', 'h2. helix', 'h3. erose', 'v5. exert']
+Current Board:
+C_E_E
+HELIX
+EROSE
+S_P_R
+S_E_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 3, 'maybe': 3, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+25
+['v3. elope', 'v1. chess', 'h2. helix', 'h3. erose', 'h4. sopor']
+Current Board:
+C_E__
+HELIX
+EROSE
+SOPOR
+S_E__
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+26
+['v3. elope', 'v1. chess', 'h2. helix', 'v2. heron']
+Current Board:
+CHE__
+HELIX
+ERO__
+SOP__
+SNE__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+27
+['v3. elope', 'v1. chess', 'h2. helix', 'v5. exert']
+Current Board:
+C_E_E
+HELIX
+E_O_E
+S_P_R
+S_E_T
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 2, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+28
+['v3. elope', 'v1. chess', 'h3. erose']
+Current Board:
+C_E__
+H_L__
+EROSE
+S_P__
+S_E__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+call gpt
+[('h2. helix', 8), ('v2. heron', 7.5), ('v5. exert', 2.9), ('h4. sopor', 1.8000000000000003), ('v4. cyser', 0.7), ('h5. squid', 0.6), ('h1. cream', 0.4), ('h1. chose', 0.4), ('h4. soper', 0.2), ('v5. wield', 0.2), ('v4. cyder', 0.2), ('h1. elect', 0.2), ('h5. smack', 0.1)]
+29
+['v3. elope', 'v1. chess', 'h3. erose', 'h2. helix']
+Current Board:
+C_E__
+HELIX
+EROSE
+S_P__
+S_E__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 3, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+cache hit
+[('v2. heron', 7.5), ('v5. exert', 3.1), ('h4. sopor', 1.0), ('h5. squid', 0.8), ('h1. chose', 0.7), ('h1. elect', 0.30000000000000004), ('v4. sicer', 0.30000000000000004), ('h4. soper', 0.30000000000000004), ('h1. cream', 0.2), ('h1. cheer', 0.1), ('h5. pound', 0.1), ('v4. cider', 0.1), ('h1. chese', 0.1)]
+30
+['v3. elope', 'v1. chess', 'h3. erose', 'h2. helix', 'v2. heron']
+Current Board:
+CHE__
+HELIX
+EROSE
+SOP__
+SNE__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+31
+['v3. elope', 'v1. chess', 'h3. erose', 'h2. helix', 'v5. exert']
+Current Board:
+C_E_E
+HELIX
+EROSE
+S_P_R
+S_E_T
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 3, 'maybe': 3, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+32
+['v3. elope', 'v1. chess', 'h3. erose', 'h2. helix', 'h4. sopor']
+Current Board:
+C_E__
+HELIX
+EROSE
+SOPOR
+S_E__
+
+{'r_letter': 0.72, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+33
+['v3. elope', 'v1. chess', 'h3. erose', 'v2. heron']
+Current Board:
+CHE__
+HEL__
+EROSE
+SOP__
+SNE__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+34
+['v3. elope', 'v1. chess', 'h3. erose', 'v5. exert']
+Current Board:
+C_E_E
+H_L_X
+EROSE
+S_P_R
+S_E_T
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 3, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+35
+['v3. elope', 'v1. chess', 'v2. heron']
+Current Board:
+CHE__
+HEL__
+ERO__
+SOP__
+SNE__
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+36
+['v3. elope', 'v2. heron']
+Current Board:
+_HE__
+_EL__
+_RO__
+_OP__
+_NE__
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 3, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+37
+['h2. helix']
+Current Board:
+_____
+HELIX
+_____
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 0, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['v3. elope', 'h2. helix', 'v1. chess', 'h3. erose', 'v2. heron'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 2}}
+--------------
+
+call gpt

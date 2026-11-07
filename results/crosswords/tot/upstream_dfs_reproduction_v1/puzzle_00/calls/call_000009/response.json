@@ -1,0 +1,137 @@
+{
+  "status": "ok",
+  "request_sha256": "1f71c408b2e1218b33573d09c6530c37632319803c92730a4942d73d046f0a58",
+  "raw_sha256": "6e20c8e624e3958e1143e92938c10dbfa4166f9a16ab1995094b7a9b0dc56e26",
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "**Sure — “dryer”** fits `_ r y _ _`. A *dryer* is a desiccator, and *dryer* can mean more dry.",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1793847498,
+    "id": "chatcmpl-Eghy6SbUXIrTTFms02Sjhjwz7ie8m",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261028013813-46c98b50-prefill-r7-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 151,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 8,
+        "engine_ttft_ms": 95,
+        "engine_ttlt_ms": 1304,
+        "pre_inference_ms": 89,
+        "service_tbt_ms": 8,
+        "service_ttft_ms": 329,
+        "service_ttlt_ms": 1537,
+        "user_visible_ttft_ms": 241
+      },
+      "prompt_tokens": 725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 876
+    }
+  },
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "usage": {
+    "completion_tokens": 151,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 109,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 8,
+      "engine_ttft_ms": 95,
+      "engine_ttlt_ms": 1304,
+      "pre_inference_ms": 89,
+      "service_tbt_ms": 8,
+      "service_ttft_ms": 329,
+      "service_ttlt_ms": 1537,
+      "user_visible_ttft_ms": 241
+    },
+    "prompt_tokens": 725,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 876
+  },
+  "duration_seconds": 1.9617689000442624,
+  "saved_at_utc": "2026-11-05T02:58:20.562060+00:00"
+}

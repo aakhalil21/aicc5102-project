@@ -1,0 +1,138 @@
+{
+  "status": "ok",
+  "request_sha256": "bea9e58340b8118bea1e893f794495aac1e0061ef53b6d91d0c1e75386354027",
+  "raw_sha256": "32b23cd591bc24199cc5df3e704d5c981bab3c5984fa3ed7ae2a5904c6fb1302",
+  "duration_seconds": 20.585268500028178,
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "usage": {
+    "completion_tokens": 2099,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1408,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 9,
+      "engine_ttft_ms": 85,
+      "engine_ttlt_ms": 19538,
+      "pre_inference_ms": 80,
+      "service_tbt_ms": 9,
+      "service_ttft_ms": 215,
+      "service_ttlt_ms": 19665,
+      "user_visible_ttft_ms": 135
+    },
+    "prompt_tokens": 489,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2588
+  },
+  "request_id": "d86653f3-4784-42cc-84d7-c868c920a53f",
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "Treat each clue answer as a candidate for its corresponding row or column. Ignore candidates whose length is not exactly five. The function below returns all successor grids formed by filling one unfinished row or column; it chooses the line with the fewest compatible candidates first.\n\n```python\ndef successors(state, horizontal_answers, vertical_answers):\n    \"\"\"Return successor 5x5 grids, each formed by filling one row or column.\"\"\"\n    n = 5\n\n    if len(state) != n or any(len(row) != n for row in state):\n        raise ValueError(\"state must be a 5x5 grid\")\n\n    # Keep only five-character candidates and remove duplicates.\n    def clean(words):\n        return list(dict.fromkeys(\n            word.strip().lower()\n            for word in words\n            if isinstance(word, str) and len(word.strip()) == n\n        ))\n\n    across = [clean(words) for words in horizontal_answers]\n    down = [clean(words) for words in vertical_answers]\n\n    if len(across) != n or len(down) != n:\n        raise ValueError(\"There must be five horizontal and five vertical clue lists\")\n\n    # Work on a normalized copy; do not modify the input state.\n    grid = []\n    for row in state:\n        new_row = []\n        for cell in row:\n            if cell is None:\n                new_row.append(None)\n            elif isinstance(cell, str) and len(cell) == 1:\n                new_row.append(cell.lower())\n            else:\n                raise ValueError(\"Each cell must be None or a single character\")\n        grid.append(new_row)\n\n    # Collect compatible candidates for every row and column.\n    slots = []\n    for kind, pools in ((\"row\", across), (\"col\", down)):\n        for i, words in enumerate(pools):\n            cells = grid[i] if kind == \"row\" else [grid[r][i] for r in range(n)]\n            compatible = [\n                word for word in words\n                if all(cell is None or cell == letter\n                       for cell, letter in zip(cells, word))\n            ]\n\n            # An impossible line means this state cannot be extended.\n            if not compatible:\n                return []\n\n            blanks = sum(cell is None for cell in cells)\n            if blanks:\n                slots.append((len(compatible), kind, i, compatible))\n\n    # No unfinished lines: this is a complete state.\n    if not slots:\n        return []\n\n    # Minimum remaining values: branch on the most constrained line.\n    _, kind, i, compatible = min(slots, key=lambda slot: slot[0])\n\n    result = []\n    seen = set()\n\n    for word in compatible:\n        next_grid = [row[:] for row in grid]\n\n        if kind == \"row\":\n            next_grid[i] = list(word)\n        else:\n            for r, letter in enumerate(word):\n                next_grid[r][i] = letter\n\n        key = tuple(tuple(row) for row in next_grid)\n        if key not in seen:\n            seen.add(key)\n            result.append(next_grid)\n\n    return result\n```\n\nFor example, call it with `successors(state, horizontal_answers, vertical_answers)`. A completed valid grid has no successors; an inconsistent state also returns an empty list.",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1793817220,
+    "id": "chatcmpl-Ega5kGbkeyk2FSHWLsbvX35DtoGkU",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025045734-9bc187ff-prefill-r6-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 2099,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1408,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 9,
+        "engine_ttft_ms": 85,
+        "engine_ttlt_ms": 19538,
+        "pre_inference_ms": 80,
+        "service_tbt_ms": 9,
+        "service_ttft_ms": 215,
+        "service_ttlt_ms": 19665,
+        "user_visible_ttft_ms": 135
+      },
+      "prompt_tokens": 489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2588
+    }
+  },
+  "saved_at_utc": "2026-11-04T18:34:00.765921+00:00"
+}

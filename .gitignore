@@ -224,12 +224,64 @@ __marimo__/
 **/.ipynb_checkpoints/
 awwab_key_gpt-6-luna.docx
 
-# Game24 ToT raw API logs — preserved locally
+# Legacy underscore-named Game24 ToT raw API logs — preserved locally
 /results/game24/tot/**/*_request.json
 /results/game24/tot/**/*_response.json
 /results/game24/tot/**/*_error.json
+
+# Full-fidelity v5 request/result records: keep a separate evidence archive
+# before relying on a fresh clone for network-disabled replay or resume.
+# Per-puzzle result/state, manifest, pilot review, and compatibility stay visible.
+/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/**/calls/*.request.json
+/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/**/calls/*.result.json
+# Keep the six failed request/error pairs for review without the full archive.
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0941/calls/000013.request.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0941/calls/000013.result.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0956/calls/000031.request.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0956/calls/000031.result.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0968/calls/000021.request.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0968/calls/000021.result.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0969/calls/000001.request.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0969/calls/000001.result.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0970/calls/000001.request.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0970/calls/000001.result.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0971/calls/000001.request.json
+!/results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/puzzle_0971/calls/000001.result.json
+
+# Crossword value-format DFS: per-call API/format records and cache snapshots.
+# Keep per-puzzle result/error/trace files, manifests, and the ID 2 rejection request.
+# Full saved-call replay and cost reconstruction require the local evidence archive.
+/results/crosswords/tot/upstream_dfs_value_format_v1/puzzle_*/calls/call_*/request.json
+/results/crosswords/tot/upstream_dfs_value_format_v1/puzzle_*/calls/call_*/response.json
+/results/crosswords/tot/upstream_dfs_value_format_v1/puzzle_*/calls/call_*/raw_response.txt
+/results/crosswords/tot/upstream_dfs_value_format_v1/puzzle_*/calls/call_*/formatting.json
+/results/crosswords/tot/upstream_dfs_value_format_v1/puzzle_*/cache_after.json
+/results/crosswords/tot/upstream_dfs_value_format_v1/puzzle_*/cache_live.json
+!/results/crosswords/tot/upstream_dfs_value_format_v1/puzzle_02/calls/call_000079/request.json
+
+/results/crosswords/tot/upstream_dfs_value_format_recovery_v1/attempt_*/puzzle_*/calls/call_*/request.json
+/results/crosswords/tot/upstream_dfs_value_format_recovery_v1/attempt_*/puzzle_*/calls/call_*/response.json
+/results/crosswords/tot/upstream_dfs_value_format_recovery_v1/attempt_*/puzzle_*/calls/call_*/raw_response.txt
+/results/crosswords/tot/upstream_dfs_value_format_recovery_v1/attempt_*/puzzle_*/calls/call_*/formatting.json
+/results/crosswords/tot/upstream_dfs_value_format_recovery_v1/attempt_*/puzzle_*/cache_after.json
+/results/crosswords/tot/upstream_dfs_value_format_recovery_v1/attempt_*/puzzle_*/cache_live.json
 
 # Game24 CoT raw API logs — preserved locally
 /results/game24/cot/**/request.json
 /results/game24/cot/**/response.json
 /results/game24/cot/**/error.json
+
+# Local scratch, environment, and credential files (not experiment records).
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+/.direnv/
+/.conda/
+/secrets/
+/credentials.json
+/azure_credentials.json
+/*.pem
+/*.p12
+/*.pfx

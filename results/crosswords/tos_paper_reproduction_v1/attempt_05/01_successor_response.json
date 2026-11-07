@@ -1,0 +1,138 @@
+{
+  "status": "ok",
+  "request_sha256": "73f8e09bbff54021b3d6ec78e319c1a0af303a48d74e639185987d7585280db8",
+  "raw_sha256": "63001ee3670f3f4a3f019845f973508c89ce09421f05ee5dece663efb9f1b01d",
+  "duration_seconds": 22.185267199994996,
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "usage": {
+    "completion_tokens": 2278,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1607,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 9,
+      "engine_ttft_ms": 77,
+      "engine_ttlt_ms": 21119,
+      "pre_inference_ms": 94,
+      "service_tbt_ms": 9,
+      "service_ttft_ms": 236,
+      "service_ttlt_ms": 21258,
+      "user_visible_ttft_ms": 142
+    },
+    "prompt_tokens": 489,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2767
+  },
+  "request_id": "365d0c82-3847-43cc-8f54-fc5ceaf1ef74",
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "A successor can be any grid formed by filling one incomplete row or column with a compatible answer. The function below also checks that every other row and column still has at least one possible answer. Answers not exactly five characters long are ignored.\n\n```python\ndef successors(state, horizontal_answers, vertical_answers):\n    \"\"\"Return all valid one-line successor states for a 5x5 crossword.\"\"\"\n\n    def valid_words(answers):\n        # Normalize words and remove duplicates while preserving order.\n        return list(dict.fromkeys(\n            word.strip().lower()\n            for answer_list in answers\n            for word in answer_list\n            if len(word.strip()) == 5\n        ))\n\n    horizontal = valid_words(horizontal_answers)\n    vertical = valid_words(vertical_answers)\n\n    if len(state) != 5 or any(len(row) != 5 for row in state):\n        raise ValueError(\"state must be a 5x5 grid\")\n\n    def cell_matches(cell, letter):\n        return cell is None or (\n            isinstance(cell, str) and cell.lower() == letter\n        )\n\n    def word_matches(word, line):\n        return all(cell_matches(cell, word[i])\n                   for i, cell in enumerate(line))\n\n    def grid_is_consistent(grid):\n        # Every row and column must still match at least one candidate.\n        for r in range(5):\n            if not any(word_matches(w, grid[r]) for w in horizontal):\n                return False\n\n        for c in range(5):\n            column = [grid[r][c] for r in range(5)]\n            if not any(word_matches(w, column) for w in vertical):\n                return False\n\n        return True\n\n    if not grid_is_consistent(state):\n        return []\n\n    results = []\n    seen = set()\n\n    # Try filling each incomplete row.\n    for r in range(5):\n        if all(cell is not None for cell in state[r]):\n            continue\n\n        for word in horizontal:\n            if not word_matches(word, state[r]):\n                continue\n\n            grid = [row[:] for row in state]\n            grid[r] = list(word)\n\n            if grid_is_consistent(grid):\n                key = tuple(tuple(row) for row in grid)\n                if key not in seen:\n                    seen.add(key)\n                    results.append(grid)\n\n    # Try filling each incomplete column.\n    for c in range(5):\n        column = [state[r][c] for r in range(5)]\n        if all(cell is not None for cell in column):\n            continue\n\n        for word in vertical:\n            if not word_matches(word, column):\n                continue\n\n            grid = [row[:] for row in state]\n            for r, letter in enumerate(word):\n                grid[r][c] = letter\n\n            if grid_is_consistent(grid):\n                key = tuple(tuple(row) for row in grid)\n                if key not in seen:\n                    seen.add(key)\n                    results.append(grid)\n\n    return results\n```\n\nFor example, call `successors(state, horizontal_answers, vertical_answers)`; it returns a list of new 5×5 states. Each successor fills exactly one previously incomplete row or column.",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1793817245,
+    "id": "chatcmpl-Ega699cqXggSbDrGE513ZEg2yZACh",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025045734-9bc187ff-prefill-r7-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 2278,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1607,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 9,
+        "engine_ttft_ms": 77,
+        "engine_ttlt_ms": 21119,
+        "pre_inference_ms": 94,
+        "service_tbt_ms": 9,
+        "service_ttft_ms": 236,
+        "service_ttlt_ms": 21258,
+        "user_visible_ttft_ms": 142
+      },
+      "prompt_tokens": 489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2767
+    }
+  },
+  "saved_at_utc": "2026-11-04T18:34:27.674872+00:00"
+}

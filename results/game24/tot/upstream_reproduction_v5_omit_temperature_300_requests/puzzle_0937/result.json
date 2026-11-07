@@ -1,0 +1,319 @@
+{
+  "status": "complete",
+  "upstream_index": 936,
+  "project_id": 937,
+  "input": "6 11 12 13",
+  "ys": [
+    "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n\n",
+    "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n8 / 2 = 4 (left: 4 6)  \n",
+    "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n\n",
+    "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n6 / 2 = 3 (left: 3 8)  \n",
+    "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n2 / 8 = 1/4 (left: 1/4 6)  \n"
+  ],
+  "search_info": {
+    "steps": [
+      {
+        "step": 0,
+        "x": "6 11 12 13",
+        "ys": [
+          ""
+        ],
+        "new_ys": [
+          "Using the same apparent rule as the example—positive integer results no greater than 20, with distinct values combined:\n",
+          "\n",
+          "Possible next steps:\n",
+          "6 + 11 = 17 (left: 12 13 17)\n",
+          "11 - 6 = 5 (left: 5 12 13)\n",
+          "6 + 12 = 18 (left: 11 13 18)\n",
+          "12 - 6 = 6 (left: 6 11 13)\n",
+          "12 / 6 = 2 (left: 2 11 13)\n",
+          "6 + 13 = 19 (left: 11 12 19)\n",
+          "13 - 6 = 7 (left: 7 11 12)\n",
+          "12 - 11 = 1 (left: 1 6 13)\n",
+          "13 - 11 = 2 (left: 2 6 12)\n",
+          "13 - 12 = 1 (left: 1 6 11)\n"
+        ],
+        "values": [
+          0.003,
+          0.0,
+          0.003,
+          0.0,
+          0.001,
+          0.001,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "Using the same apparent rule as the example—positive integer results no greater than 20, with distinct values combined:\n",
+          "Possible next steps:\n",
+          "11 - 6 = 5 (left: 5 12 13)\n",
+          "6 + 12 = 18 (left: 11 13 18)\n",
+          "\n"
+        ]
+      },
+      {
+        "step": 1,
+        "x": "6 11 12 13",
+        "ys": [
+          "Using the same apparent rule as the example—positive integer results no greater than 20, with distinct values combined:\n",
+          "Possible next steps:\n",
+          "11 - 6 = 5 (left: 5 12 13)\n",
+          "6 + 12 = 18 (left: 11 13 18)\n",
+          "\n"
+        ],
+        "new_ys": [
+          "Using the same apparent rule as the example—positive integer results no greater than 20, with distinct values combined:\nThe second input’s numbers are missing—the text after “Input:” only describes the rule. Please provide the values you want me to apply it to.\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n",
+          "11 - 6 = 5 (left: 5 12 13)\nInput: 5 12 13  \n",
+          "11 - 6 = 5 (left: 5 12 13)\nPossible next steps:  \n",
+          "11 - 6 = 5 (left: 5 12 13)\n12 - 5 = 7 (left: 7 13)  \n",
+          "11 - 6 = 5 (left: 5 12 13)\n13 - 5 = 8 (left: 8 12)  \n",
+          "11 - 6 = 5 (left: 5 12 13)\n13 - 12 = 1 (left: 1 5)\n",
+          "6 + 12 = 18 (left: 11 13 18)\nPossible next steps:\n",
+          "6 + 12 = 18 (left: 11 13 18)\n11 + 13 = 24 (left: 18 24)\n",
+          "6 + 12 = 18 (left: 11 13 18)\n13 - 11 = 2 (left: 2 18)\n",
+          "6 + 12 = 18 (left: 11 13 18)\n18 - 11 = 7 (left: 7 13)\n",
+          "6 + 12 = 18 (left: 11 13 18)\n18 - 13 = 5 (left: 5 11)\n",
+          "6 + 12 = 18 (left: 11 13 18)\n\n",
+          "6 + 12 = 18 (left: 11 13 18)\nNo pair divides evenly. The pairwise sums and products above 24 are omitted.\n",
+          "\nA solution is:\n",
+          "\n\n",
+          "\n1. \\(8 \\div 2 = 4\\) → left: \\(4, 8, 14\\)\n",
+          "\n2. \\(14 - 8 = 6\\) → left: \\(4, 6\\)\n",
+          "\n3. \\(4 \\times 6 = 24\\)\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.001,
+          0.003,
+          0.0,
+          0,
+          0.0,
+          0.001,
+          0.001,
+          0.003,
+          20.002,
+          0.0,
+          0,
+          0.0,
+          0.003
+        ],
+        "select_new_ys": [
+          "\nA solution is:\n",
+          "Using the same apparent rule as the example—positive integer results no greater than 20, with distinct values combined:\nThe second input’s numbers are missing—the text after “Input:” only describes the rule. Please provide the values you want me to apply it to.\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n"
+        ]
+      },
+      {
+        "step": 2,
+        "x": "6 11 12 13",
+        "ys": [
+          "\nA solution is:\n",
+          "Using the same apparent rule as the example—positive integer results no greater than 20, with distinct values combined:\nThe second input’s numbers are missing—the text after “Input:” only describes the rule. Please provide the values you want me to apply it to.\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n"
+        ],
+        "new_ys": [
+          "\nA solution is:\nPossible next steps:\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n",
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n",
+          "\nA solution is:\n4 * 6 = 24 (left: 24)\n",
+          "Using the same apparent rule as the example—positive integer results no greater than 20, with distinct values combined:\nThe second input’s numbers are missing—the text after “Input:” only describes the rule. Please provide the values you want me to apply it to.\nThe second input’s numbers are missing, so I can’t list its possible next steps. Please provide the numbers you want me to apply the rule to.\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\nAssuming \\((8 \\div 2)=4\\), the useful next step is:\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\n\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\n\\(14 - 8 = 6\\) (left: \\(4, 6\\))\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\n\n",
+          "Possible next steps:\nA solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\nThen \\(4 \\times 6 = 24\\), so a complete solution is \\((8 \\div 2) \\times (14 - 8) = 24\\).\n",
+          "Possible next steps:\n\nAssuming you want all distinct next steps using positive results and exact division, the list is missing:\n",
+          "Possible next steps:\n\n\n",
+          "Possible next steps:\n\n- 2 + 14 = 16 (same result as 14 + 2)\n",
+          "Possible next steps:\n\n- 2 × 14 = 28\n",
+          "Possible next steps:\n\n- 8 + 8 = 16\n",
+          "Possible next steps:\n\n- 8 × 8 = 64\n",
+          "Possible next steps:\n\n- 8 ÷ 8 = 1\n",
+          "Possible next steps:\n\n- 8 + 14 = 22\n",
+          "Possible next steps:\n\n- 8 × 14 = 112\n",
+          "Possible next steps:\n\n- 14 ÷ 8 = 7/4\n",
+          "Possible next steps:\n\n\n",
+          "Possible next steps:\n\nThe steps you listed are valid; some are duplicates in outcome when identical numbers are involved.\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\nPossible next steps:\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n2 + 6 = 8 (left: 8 8)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 − 2 = 4 (left: 4 8)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n2 × 6 = 12 (left: 8 12)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 + 2 = 10 (left: 6 10)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 − 2 = 6 (left: 6 6)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 × 2 = 16 (left: 6 16)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 ÷ 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 + 6 = 14 (left: 2 14)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 − 6 = 2 (left: 2 2)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 × 6 = 48 (left: 2 48)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 ÷ 6 = 4/3 (left: 2 4/3)\n"
+        ],
+        "values": [
+          0.003,
+          20.0,
+          40.0,
+          0.0,
+          0.003,
+          0.003,
+          0.003,
+          0.0,
+          0,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0,
+          0.003,
+          0.003,
+          0.0,
+          0.001,
+          0.0,
+          20.0,
+          0.001,
+          0.001,
+          0.001,
+          40.0,
+          0.0,
+          0.0,
+          40.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 ÷ 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 × 6 = 48 (left: 2 48)\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\n"
+        ]
+      },
+      {
+        "step": 3,
+        "x": "6 11 12 13",
+        "ys": [
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 ÷ 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 × 6 = 48 (left: 2 48)\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\n"
+        ],
+        "new_ys": [
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\nPossible next steps:\n",
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n4 + 6 = 10\n",
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n4 × 6 = 24\n",
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n6 − 4 = 2\n",
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n\n",
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n4 × 6 reaches 24 directly.\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 ÷ 2 = 4 (left: 4 6)\nInput: 4 6  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 ÷ 2 = 4 (left: 4 6)\nPossible next steps:  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 ÷ 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 × 6 = 48 (left: 2 48)\nInput: 2 48  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 × 6 = 48 (left: 2 48)\nPossible next steps:  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n8 × 6 = 48 (left: 2 48)\n48 / 2 = 24 (left: 24)\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\nFor reaching 24, the useful next steps are:\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n6 / 2 = 3 (left: 3 8)  \n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n8 / 2 = 4 (left: 4 6)  \n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n2 / 6 = 1/3 (left: 1/3 8)  \n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n2 / 8 = 1/4 (left: 1/4 6)  \n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\nEach can be finished with one more operation to make 24.\n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\nInput: 3 8  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\nPossible next steps:  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)  \n",
+          "Possible next steps:\nFrom your list, take **14 − 8 = 6**, leaving **2, 6, 8**. Then **8 ÷ 2 = 4**, and **6 × 4 = 24**.\n6 ÷ 2 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          40.0,
+          0.003,
+          0,
+          0.003,
+          0.0,
+          0,
+          0.003,
+          0.0,
+          0.003,
+          20.0,
+          20.0,
+          40.0,
+          0.0,
+          20.0,
+          0,
+          0.003,
+          0,
+          0.003,
+          0,
+          0.0,
+          0
+        ],
+        "select_new_ys": [
+          "\nA solution is:\n8 / 2 = 4 (left: 4 6)\n\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n8 / 2 = 4 (left: 4 6)  \n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n\n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n6 / 2 = 3 (left: 3 8)  \n",
+          "\nA solution is:\n14 - 8 = 6 (left: 2 6 8)\n2 / 8 = 1/4 (left: 1/4 6)  \n"
+        ]
+      }
+    ]
+  },
+  "upstream_infos": [
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    }
+  ],
+  "upstream_avg": 0.0,
+  "upstream_any": false,
+  "secondary_exact_valid": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "secondary_avg": 0.0,
+  "secondary_any": false,
+  "request_count": 58,
+  "elapsed_seconds": 579.5248509999947
+}

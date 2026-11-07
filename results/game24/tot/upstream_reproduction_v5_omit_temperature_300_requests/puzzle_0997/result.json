@@ -1,0 +1,313 @@
+{
+  "status": "complete",
+  "upstream_index": 996,
+  "project_id": 997,
+  "input": "2 5 6 6",
+  "ys": [
+    "Possible next steps:\n\nA solution is:\n8 ÷ 2 = 4 (left: 4 6)  \n",
+    "Possible next steps:\n\nA solution is:\nA solution is:\n",
+    "Possible next steps:\n\nA solution is:\n14 − 8 = 6 (left: 2 6 8)  \n",
+    "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \nInput: 4 6  \n",
+    "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \nPossible next steps:  \n"
+  ],
+  "search_info": {
+    "steps": [
+      {
+        "step": 0,
+        "x": "2 5 6 6",
+        "ys": [
+          ""
+        ],
+        "new_ys": [
+          "Possible next steps:\n",
+          "2 + 5 = 7 (left: 6 6 7)\n",
+          "2 * 5 = 10 (left: 6 6 10)\n",
+          "5 - 2 = 3 (left: 3 6 6)\n",
+          "2 + 6 = 8 (left: 5 6 8)\n",
+          "2 * 6 = 12 (left: 5 6 12)\n",
+          "6 - 2 = 4 (left: 4 5 6)\n",
+          "6 / 2 = 3 (left: 3 5 6)\n",
+          "5 + 6 = 11 (left: 6 6 11)\n",
+          "6 - 5 = 1 (left: 1 6 6)\n"
+        ],
+        "values": [
+          0.003,
+          0.0,
+          20.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0,
+          1.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "2 * 5 = 10 (left: 6 6 10)\n",
+          "5 + 6 = 11 (left: 6 6 11)\n",
+          "Possible next steps:\n",
+          "2 + 5 = 7 (left: 6 6 7)\n",
+          "5 - 2 = 3 (left: 3 6 6)\n"
+        ]
+      },
+      {
+        "step": 1,
+        "x": "2 5 6 6",
+        "ys": [
+          "2 * 5 = 10 (left: 6 6 10)\n",
+          "5 + 6 = 11 (left: 6 6 11)\n",
+          "Possible next steps:\n",
+          "2 + 5 = 7 (left: 6 6 7)\n",
+          "5 - 2 = 3 (left: 3 6 6)\n"
+        ],
+        "new_ys": [
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n",
+          "2 * 5 = 10 (left: 6 6 10)\n6 + 10 = 16 (left: 6 16)\n",
+          "2 * 5 = 10 (left: 6 6 10)\n10 - 6 = 4 (left: 4 6)\n",
+          "5 + 6 = 11 (left: 6 6 11)\n11 - 6 = 5 (left: 5 6)\n",
+          "Possible next steps:\nOne solution is:\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\n14 − 8 = 6  \n",
+          "Possible next steps:\n8 ÷ 2 = 4  \n",
+          "Possible next steps:\n6 × 4 = 24\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\nSo, \\((14 - 8) \\times (8 \\div 2) = 24\\).\n",
+          "2 + 5 = 7 (left: 6 6 7)\nPossible next steps:\n",
+          "2 + 5 = 7 (left: 6 6 7)\n6 + 6 = 12 (left: 7 12)\n",
+          "2 + 5 = 7 (left: 6 6 7)\n6 / 6 = 1 (left: 1 7)\n",
+          "2 + 5 = 7 (left: 6 6 7)\n6 * 6 = 36 (left: 7 36)\n",
+          "2 + 5 = 7 (left: 6 6 7)\n6 + 7 = 13 (left: 6 13)\n",
+          "2 + 5 = 7 (left: 6 6 7)\n7 - 6 = 1 (left: 1 6)\n",
+          "2 + 5 = 7 (left: 6 6 7)\n6 * 7 = 42 (left: 6 42)\n",
+          "5 - 2 = 3 (left: 3 6 6)\nInput: 3 6 6  \n",
+          "5 - 2 = 3 (left: 3 6 6)\nPossible next steps:  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 + 6 = 9 (left: 6 9)  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n6 / 3 = 2 (left: 2 6)  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n6 - 3 = 3 (left: 3 6)\n"
+        ],
+        "values": [
+          0.003,
+          0.001,
+          40.0,
+          0,
+          0.0,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0,
+          0.003,
+          0.003,
+          0.001,
+          0.001,
+          0.0,
+          0.001,
+          0.0,
+          0.002,
+          0.003,
+          0.003,
+          0.001,
+          0.0,
+          40.0,
+          0.001
+        ],
+        "select_new_ys": [
+          "2 * 5 = 10 (left: 6 6 10)\n10 - 6 = 4 (left: 4 6)\n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\n14 − 8 = 6  \n"
+        ]
+      },
+      {
+        "step": 2,
+        "x": "2 5 6 6",
+        "ys": [
+          "2 * 5 = 10 (left: 6 6 10)\n10 - 6 = 4 (left: 4 6)\n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\n14 − 8 = 6  \n"
+        ],
+        "new_ys": [
+          "2 * 5 = 10 (left: 6 6 10)\n10 - 6 = 4 (left: 4 6)\nInput: 4 6  \n",
+          "2 * 5 = 10 (left: 6 6 10)\n10 - 6 = 4 (left: 4 6)\nPossible next steps:  \n",
+          "2 * 5 = 10 (left: 6 6 10)\n10 - 6 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \nInput: 6 18  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \nPossible next steps:  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \n6 + 18 = 24 (left: 24)  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \n18 / 6 = 3 (left: 3)  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \n18 - 6 = 12 (left: 12)  \n",
+          "5 - 2 = 3 (left: 3 6 6)\n3 * 6 = 18 (left: 6 18)  \n6 * 18 = 108 (left: 108)\n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\nOne solution is:\n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n\n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n- \\(14 - 8 = 6\\) → left: \\(2, 8, 6\\)\n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n- \\(8 \\div 2 = 4\\) → left: \\(4, 6\\)\n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n- \\(6 \\times 4 = 24\\)\n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\n\n",
+          "2 * 5 = 10 (left: 6 6 10)\nPossible next steps:\nThe final “Input:” in your message doesn’t include any numbers, so I can’t list steps for a second input.\n",
+          "Possible next steps:\n\nA solution is:\n",
+          "Possible next steps:\n\n\n",
+          "Possible next steps:\n\n8 / 2 = 4 (left: 4 8 14)  \n",
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \n",
+          "Possible next steps:\n\n4 * 6 = 24\n",
+          "Possible next steps:\n14 − 8 = 6  \nPossible next steps:\n",
+          "Possible next steps:\n14 − 8 = 6  \n2 + 6 = 8 (left: 8 8)\n",
+          "Possible next steps:\n14 − 8 = 6  \n2 × 6 = 12 (left: 8 12)\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 − 2 = 4 (left: 4 8)\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\n",
+          "Possible next steps:\n14 − 8 = 6  \n2 + 8 = 10 (left: 6 10)\n",
+          "Possible next steps:\n14 − 8 = 6  \n2 × 8 = 16 (left: 6 16)\n",
+          "Possible next steps:\n14 − 8 = 6  \n8 − 2 = 6 (left: 6 6)\n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 + 8 = 14 (left: 2 14)\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 × 8 = 48 (left: 2 48)\n",
+          "Possible next steps:\n14 − 8 = 6  \n8 − 6 = 2 (left: 2 2)\n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 6 = 4/3 (left: 2 4/3)\n",
+          "Possible next steps:\n14 − 8 = 6  \n\n",
+          "Possible next steps:\n14 − 8 = 6  \nIf only exact divisions are allowed, omit the last step.\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          0.0,
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.003,
+          0.0,
+          0.0,
+          0.003,
+          0,
+          0.003,
+          20.0,
+          0.003,
+          0,
+          40.0,
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.001,
+          20.0,
+          0.001,
+          0.001,
+          0.001,
+          40.0,
+          0.0,
+          40.0,
+          0.0,
+          0.0,
+          0.003,
+          0.003
+        ],
+        "select_new_ys": [
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 × 8 = 48 (left: 2 48)\n",
+          "Possible next steps:\n\nA solution is:\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\n"
+        ]
+      },
+      {
+        "step": 3,
+        "x": "2 5 6 6",
+        "ys": [
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 × 8 = 48 (left: 2 48)\n",
+          "Possible next steps:\n\nA solution is:\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\n"
+        ],
+        "new_ys": [
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \nInput: 4 6  \n",
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \nPossible next steps:  \n",
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \n4 + 6 = 10 (left: 10)  \n",
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \n6 - 4 = 2 (left: 2)  \n",
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \n4 * 6 = 24 (left: 24)\n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\nInput: 4 6  \n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\nPossible next steps:  \n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\n4 + 6 = 10 (left: 10)  \n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\n6 - 4 = 2 (left: 2)  \n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\n6 / 4 = 1.5 (left: 1.5)  \n",
+          "Possible next steps:\n14 − 8 = 6  \n8 / 2 = 4 (left: 4 6)\n4 * 6 = 24 (left: 24)\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 × 8 = 48 (left: 2 48)\n48 / 2 = 24 (left: 24)\n",
+          "Possible next steps:\n\nA solution is:\nA solution is:\n",
+          "Possible next steps:\n\nA solution is:\n14 − 8 = 6 (left: 2 6 8)  \n",
+          "Possible next steps:\n\nA solution is:\n8 ÷ 2 = 4 (left: 4 6)  \n",
+          "Possible next steps:\n\nA solution is:\n6 × 4 = 24\n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\nInput: 3 8  \n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\nPossible next steps:  \n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)  \n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)  \n",
+          "Possible next steps:\n14 − 8 = 6  \n6 / 2 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.0,
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          20.0,
+          20.0,
+          40.0,
+          0.003,
+          0,
+          0.003,
+          0,
+          0.0,
+          0
+        ],
+        "select_new_ys": [
+          "Possible next steps:\n\nA solution is:\n8 ÷ 2 = 4 (left: 4 6)  \n",
+          "Possible next steps:\n\nA solution is:\nA solution is:\n",
+          "Possible next steps:\n\nA solution is:\n14 − 8 = 6 (left: 2 6 8)  \n",
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \nInput: 4 6  \n",
+          "Possible next steps:\n\n14 - 8 = 6 (left: 4 6)  \nPossible next steps:  \n"
+        ]
+      }
+    ]
+  },
+  "upstream_infos": [
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    }
+  ],
+  "upstream_avg": 0.0,
+  "upstream_any": false,
+  "secondary_exact_valid": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "secondary_avg": 0.0,
+  "secondary_any": false,
+  "request_count": 34,
+  "elapsed_seconds": 296.6310726000229
+}

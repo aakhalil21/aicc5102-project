@@ -1,0 +1,311 @@
+{
+  "status": "complete",
+  "upstream_index": 916,
+  "project_id": 917,
+  "input": "2 4 8 9",
+  "ys": [
+    "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n",
+    "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n",
+    "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \nInput: 3 8  \n",
+    "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \nInput: 3 8  \n",
+    "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \nPossible next steps:  \n"
+  ],
+  "search_info": {
+    "steps": [
+      {
+        "step": 0,
+        "x": "2 4 8 9",
+        "ys": [
+          ""
+        ],
+        "new_ys": [
+          "Possible next steps:\n",
+          "2 + 4 = 6 (left: 6 8 9)\n",
+          "9 - 2 = 7 (left: 4 7 8)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n"
+        ],
+        "values": [
+          0.002,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "select_new_ys": [
+          "2 + 4 = 6 (left: 6 8 9)\n",
+          "9 - 2 = 7 (left: 4 7 8)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n",
+          "Possible next steps:\n"
+        ]
+      },
+      {
+        "step": 1,
+        "x": "2 4 8 9",
+        "ys": [
+          "2 + 4 = 6 (left: 6 8 9)\n",
+          "9 - 2 = 7 (left: 4 7 8)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n",
+          "Possible next steps:\n"
+        ],
+        "new_ys": [
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nPossible next steps:  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n6 + 8 = 14 (left: 9 14)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 + 6 = 15 (left: 8 15)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 + 8 = 17 (left: 6 17)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n8 - 6 = 2 (left: 2 9)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 8 = 1 (left: 1 6)\n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nPossible next steps:  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n4 + 7 = 11 (left: 8 11)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n4 + 8 = 12 (left: 7 12)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n8 - 4 = 4 (left: 4 7)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n8 / 4 = 2 (left: 2 7)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 + 8 = 15 (left: 4 15)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n8 - 7 = 1 (left: 1 4)\n",
+          "9 - 4 = 5 (left: 2 5 8)\nPossible next steps:\n",
+          "9 - 4 = 5 (left: 2 5 8)\n2 + 5 = 7 (left: 7 8)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n2 * 5 = 10 (left: 8 10)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n2 + 8 = 10 (left: 5 10)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n8 / 2 = 4 (left: 4 5)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n8 - 2 = 6 (left: 5 6)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n2 * 8 = 16 (left: 5 16)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 + 8 = 13 (left: 2 13)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n8 - 5 = 3 (left: 2 3)\n",
+          "Possible next steps:\nA solution is:\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\n\\[\n",
+          "Possible next steps:\n(8 \\div 2)\\times(14-8)=4\\times6=24.\n",
+          "Possible next steps:\n\\]\n",
+          "Possible next steps:\n\n",
+          "Possible next steps:\nFrom the listed steps, take **8 / 2 = 4** and **14 − 8 = 6**, then multiply the results.\n"
+        ],
+        "values": [
+          0.003,
+          0.002,
+          0.002,
+          0.001,
+          0.001,
+          0.001,
+          20.0,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          20.0,
+          0.001,
+          0.0,
+          0.002,
+          0.0,
+          0.0,
+          0.002,
+          0.0,
+          20.0,
+          0,
+          0.001,
+          0.0,
+          0,
+          0.0,
+          0.002,
+          0.001,
+          0.0,
+          0.002,
+          0.003,
+          0.003,
+          0.003,
+          0,
+          0.003
+        ],
+        "select_new_ys": [
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n"
+        ]
+      },
+      {
+        "step": 2,
+        "x": "2 4 8 9",
+        "ys": [
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n"
+        ],
+        "new_ys": [
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nPossible next steps:  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \n3 + 8 = 11 (left: 11)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \n3 * 8 = 24 (left: 24)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \n8 - 3 = 5 (left: 5)\n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nPossible next steps:  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \n3 * 8 = 24 (left: 24)\n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\nInput: 3 8  \n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\nPossible next steps:  \n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 + 8 = 11 (left: 11)  \n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n3 * 8 = 24 (left: 24)  \n",
+          "9 - 4 = 5 (left: 2 5 8)\n5 - 2 = 3 (left: 3 8)\n8 - 3 = 5 (left: 5)\n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \nInput: 6 8 9  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \nPossible next steps:  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n6 + 8 = 14 (left: 9 14)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n8 - 6 = 2 (left: 2 9)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n6 + 9 = 15 (left: 8 15)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n8 + 9 = 17 (left: 6 17)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 8 = 1 (left: 1 6)\n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \nInput: 4 7 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \nPossible next steps:  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n4 + 7 = 11 (left: 8 11)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n4 + 8 = 12 (left: 7 12)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 - 4 = 4 (left: 4 7 4)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 / 4 = 2 (left: 2 7)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 + 8 = 15 (left: 4 15)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 - 7 = 1 (left: 1 4)\n"
+        ],
+        "values": [
+          0.003,
+          0.002,
+          0,
+          0.0,
+          0,
+          0.003,
+          0.002,
+          0.0,
+          0.003,
+          0.002,
+          0,
+          0.0,
+          0,
+          0.003,
+          0.002,
+          0.002,
+          0.001,
+          0.001,
+          20.0,
+          0.001,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          20.0,
+          0.001,
+          20.0,
+          0.002,
+          0.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 - 4 = 4 (left: 4 7 4)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n"
+        ]
+      },
+      {
+        "step": 3,
+        "x": "2 4 8 9",
+        "ys": [
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 - 4 = 4 (left: 4 7 4)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n"
+        ],
+        "new_ys": [
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \nPossible next steps:  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \n3 + 8 = 11 (left: 11)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \n3 * 8 = 24 (left: 24)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \n8 - 3 = 5 (left: 5)\n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \nPossible next steps:  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \n3 + 8 = 11 (left: 11)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \n3 * 8 = 24 (left: 24)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \n8 - 3 = 5 (left: 5)\n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 - 4 = 4 (left: 4 7 4)  \nPossible next steps:  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 - 4 = 4 (left: 4 7 4)  \n4 + 7 = 11 (left: 4 11)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n8 - 4 = 4 (left: 4 7 4)  \n7 - 4 = 3 (left: 3 4)\n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \nInput: 3 8  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \nPossible next steps:  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n3 + 8 = 11 (left: 11)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n3 * 8 = 24 (left: 24)  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n8 - 3 = 5 (left: 5)\n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \nInput: 3 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \nPossible next steps:  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n3 + 8 = 11 (left: 11)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n3 * 8 = 24 (left: 24)  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n8 - 3 = 5 (left: 5)\n"
+        ],
+        "values": [
+          0.003,
+          0.002,
+          0,
+          0.0,
+          0,
+          0.003,
+          0.002,
+          0,
+          0.0,
+          0,
+          0.002,
+          0.001,
+          0.0,
+          0.003,
+          0.002,
+          0,
+          0.0,
+          0,
+          0.003,
+          0.002,
+          0,
+          0.0,
+          0
+        ],
+        "select_new_ys": [
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\nInput: 4 7 8  \n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "2 + 4 = 6 (left: 6 8 9)\n9 - 6 = 3 (left: 3 8)  \nInput: 3 8  \nInput: 3 8  \n",
+          "9 - 2 = 7 (left: 4 7 8)\n7 - 4 = 3 (left: 3 8)  \nInput: 3 8  \nInput: 3 8  \n",
+          "2 + 4 = 6 (left: 6 8 9)\nInput: 6 8 9  \n9 - 6 = 3 (left: 3 8)  \nPossible next steps:  \n"
+        ]
+      }
+    ]
+  },
+  "upstream_infos": [
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    }
+  ],
+  "upstream_avg": 0.0,
+  "upstream_any": false,
+  "secondary_exact_valid": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "secondary_avg": 0.0,
+  "secondary_any": false,
+  "request_count": 33,
+  "elapsed_seconds": 463.0970162000158
+}

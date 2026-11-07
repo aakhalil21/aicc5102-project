@@ -1,0 +1,116 @@
+{
+  "puzzle_id": 16,
+  "upstream_index": 80,
+  "status": "OPERATIONAL_FAILURE",
+  "failure": "OPERATIONAL: Request timed out.",
+  "manifest_sha256": "fb682ae5244fd35fa84925c7c113bea85c309d983f3f1b0de00980acb076e579",
+  "infos": [
+    {
+      "total_step": 0,
+      "env_step": 1,
+      "actions": [
+        "h2. ovine"
+      ],
+      "info": {
+        "r_letter": 0.16,
+        "r_word": 0.0,
+        "r_game": false
+      },
+      "count": {
+        "sure": 1,
+        "maybe": 0,
+        "impossible": 0
+      }
+    }
+  ],
+  "raw_trace_file": "stdout_trace.txt",
+  "search_seconds": 219.6619705999983,
+  "paper_deepest_actions": [
+    "h2. ovine"
+  ],
+  "paper_deepest_board": [
+    "_____",
+    "OVINE",
+    "_____",
+    "_____",
+    "_____"
+  ],
+  "independent_evaluation": {
+    "letter_accuracy": 0.16,
+    "word_accuracy": 0.0,
+    "exact_board": false,
+    "complete": false
+  },
+  "oracle_best_actions": [
+    "h2. ovine"
+  ],
+  "oracle_best_board": [
+    "_____",
+    "OVINE",
+    "_____",
+    "_____",
+    "_____"
+  ],
+  "oracle_independent_evaluation": {
+    "letter_accuracy": 0.16,
+    "word_accuracy": 0.0,
+    "exact_board": false,
+    "complete": false
+  },
+  "upstream_oracle_r_word": 0.0,
+  "diagnostics": {
+    "proposal_calls": 1,
+    "proposal_choices": 8,
+    "parsed_proposal_choices": 8,
+    "parsed_proposals": 246,
+    "value_calls": 1,
+    "recognized_value_labels": 1,
+    "unrecognized_value_labels": 0,
+    "proposal_examples": [
+      {
+        "call": "call_000000",
+        "parsed_counts": [
+          25,
+          27,
+          33,
+          36,
+          28,
+          40,
+          24,
+          33
+        ],
+        "raw_examples": [
+          "The board is entirely blank, so these are clue-based candidates rather than cross-checked answers.\n\nh1. Sinai (medium)  \nh1. Sodom (medium)  \nh1. Gerar (low)  \nh1. Merom (low)  \nh1. Babel (low)  \n\nh2. ovine (certain)  \n\nh3. copse (high)  \nh3. grove (high)  \nh3. weald (medium)  \n\nh4. inner (high)  \nh4. intra (medium)  \n\nh5. state (high)  \nh5. world ",
+          "The board has no crossing letters yet, so these are clue-based candidates, not a cross-checked fill. The list may not be exhaustive.\n\nh1. Sinai (medium)  \nh1. Sodom (medium)  \nh1. Babel (medium)  \nh1. Egypt (medium)  \nh1. Gerar (low)  \n\nh2. ovine (high)  \n\nh3. grove (high)  \nh3. copse (high)  \nh3. glade (medium)  \nh3. weald (medium)  \n\nh4. inner (h"
+        ]
+      }
+    ],
+    "value_examples": [
+      {
+        "call": "call_000001",
+        "label": "**Sure.** “Ovine” means relating to or characteristic of sheep, and it fits the five-letter pattern **ovine**.",
+        "raw_example": "**Sure.** “Ovine” means relating to or characteristic of sheep, and it fits the five-letter pattern **ovine**."
+      }
+    ],
+    "raw_upstream_recognized_value_labels": 0,
+    "normalized_value_labels": 1,
+    "unrecognized_after_normalization": 0
+  },
+  "cost": {
+    "api_attempts": 3,
+    "successful_responses": 2,
+    "error_records": 1,
+    "ambiguous_attempts": 0,
+    "generated_completions": 9,
+    "input_tokens": 944,
+    "output_tokens": 51057,
+    "total_recorded_tokens": 52001,
+    "missing_usage": 1,
+    "summed_request_seconds": 219.61188230000698,
+    "logical_calls": 3,
+    "reused_saved_responses": 0,
+    "reused_saved_errors": 0,
+    "reused_completion_choices": 0
+  },
+  "saved_at_utc": "2026-11-06T20:31:55.300089+00:00"
+}

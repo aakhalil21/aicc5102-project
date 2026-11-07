@@ -1,0 +1,22 @@
+{
+  "experiment": "crossword-tos-paper-reproduction-v1",
+  "paper_run": 5,
+  "stage": "successor",
+  "source": "https://arxiv.org/html/2404.11833v3",
+  "prompt_sha256": "314c074ed43efaf73a636aff13d870f20a14277a9aaf7c4d985e413d6850780f",
+  "endpoint": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+  "api_version": "2024-12-01-preview",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The task is a 5x5 mini crosswords. Given an input of possible answers to horizontal clues and vertical clues, come up with a successor state function written in python, where a state is a 2D array representing the current puzzle state (initially all None). The possible clues for each row and each column are given separately. Here is an example:\n\nhorizontal_answers = [\n        [\"tasks\", \"goals\", \"plans\", \"agend\", \"chores\", \"works\", \"deeds\", \"items\", \"lists\", \"brief\"],\n        [\"motor\", \"power\", \"drive\", \"diesel\", \"steam\", \"pumps\", \"crank\", \"gears\", \"turbn\", \"motor\"],\n        [\"grand\", \"artsy\", \"showy\", \"ornate\", \"fancy\", \"vain\", \"proud\", \"vogue\", \"swank\", \"luxus\"], \n        [\"venue\", \"salle\", \"forum\", \"atria\", \"lobby\", \"parls\", \"court\", \"malls\", \"mall\", \"lobby\"], \n        [\"jeer\", \"scoff\", \"sleer\", \"deris\", \"sneer\", \"scorn\", \"derid\", \"gibes\", \"gibed\", \"flout\"] \n]\n\nvertical_answers = [\n        [\"amass\", \"stack\", \"hoard\", \"pile\", \"store\", \"heaps\", \"massy\", \"gathe\", \"lumps\", \"mound\"],\n        [\"nilga\", \"goral\", \"eland\", \"lepus\", \"gazal\", \"kudu\", \"oryx\", \"gnu\", \"imps\", \"carb\"],\n        [\"scheme\", \"design\", \"ettle\", \"nettle\", \"sting\", \"wiles\", \"plans\", \"ideas\", \"plots\", \"cocks\"], \n        [\"spout\", \"nosle\", \"snout\", \"mouth\", \"nostr\", \"ports\", \"inlet\", \"vents\", \"outlt\", \"beaks\"], \n        [\"drier\", \"arid\", \"sere\", \"parch\", \"dryer\", \"wring\", \"drear\", \"sear\", \"pall\", \"lack\"]\n]\n\nNote that some of the possible answers are not exactly 5 character long."
+      }
+    ]
+  },
+  "sdk_max_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "paper_generation_parameters": "unspecified",
+  "omitted_parameters": "temperature, top_p, n, max_tokens, max_completion_tokens, seed; effective provider defaults unknown"
+}

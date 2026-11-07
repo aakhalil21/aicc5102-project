@@ -1,0 +1,30 @@
+{
+  "experiment": "crossword-tos-paper-reproduction-v1",
+  "paper_run": 4,
+  "stage": "goal",
+  "source": "https://arxiv.org/html/2404.11833v3",
+  "prompt_sha256": "c134075ac10c20ada817fc8f519595055c368e4998e82a975a2e4aa289ff0107",
+  "endpoint": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+  "api_version": "2024-12-01-preview",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The task is a 5x5 mini crosswords. Given an input of possible answers to horizontal clues and vertical clues, come up with a successor state function written in python, where a state is a 2D array representing the current puzzle state (initially all None). The possible clues for each row and each column are given separately. Here is an example:\n\nhorizontal_answers = [\n        [\"tasks\", \"goals\", \"plans\", \"agend\", \"chores\", \"works\", \"deeds\", \"items\", \"lists\", \"brief\"],\n        [\"motor\", \"power\", \"drive\", \"diesel\", \"steam\", \"pumps\", \"crank\", \"gears\", \"turbn\", \"motor\"],\n        [\"grand\", \"artsy\", \"showy\", \"ornate\", \"fancy\", \"vain\", \"proud\", \"vogue\", \"swank\", \"luxus\"], \n        [\"venue\", \"salle\", \"forum\", \"atria\", \"lobby\", \"parls\", \"court\", \"malls\", \"mall\", \"lobby\"], \n        [\"jeer\", \"scoff\", \"sleer\", \"deris\", \"sneer\", \"scorn\", \"derid\", \"gibes\", \"gibed\", \"flout\"] \n]\n\nvertical_answers = [\n        [\"amass\", \"stack\", \"hoard\", \"pile\", \"store\", \"heaps\", \"massy\", \"gathe\", \"lumps\", \"mound\"],\n        [\"nilga\", \"goral\", \"eland\", \"lepus\", \"gazal\", \"kudu\", \"oryx\", \"gnu\", \"imps\", \"carb\"],\n        [\"scheme\", \"design\", \"ettle\", \"nettle\", \"sting\", \"wiles\", \"plans\", \"ideas\", \"plots\", \"cocks\"], \n        [\"spout\", \"nosle\", \"snout\", \"mouth\", \"nostr\", \"ports\", \"inlet\", \"vents\", \"outlt\", \"beaks\"], \n        [\"drier\", \"arid\", \"sere\", \"parch\", \"dryer\", \"wring\", \"drear\", \"sear\", \"pall\", \"lack\"]\n]\n\nNote that some of the possible answers are not exactly 5 character long."
+      },
+      {
+        "role": "assistant",
+        "content": "Treat each clue answer as a candidate for its corresponding row or column. Ignore candidates whose length is not exactly five. The function below returns all successor grids formed by filling one unfinished row or column; it chooses the line with the fewest compatible candidates first.\n\n```python\ndef successors(state, horizontal_answers, vertical_answers):\n    \"\"\"Return successor 5x5 grids, each formed by filling one row or column.\"\"\"\n    n = 5\n\n    if len(state) != n or any(len(row) != n for row in state):\n        raise ValueError(\"state must be a 5x5 grid\")\n\n    # Keep only five-character candidates and remove duplicates.\n    def clean(words):\n        return list(dict.fromkeys(\n            word.strip().lower()\n            for word in words\n            if isinstance(word, str) and len(word.strip()) == n\n        ))\n\n    across = [clean(words) for words in horizontal_answers]\n    down = [clean(words) for words in vertical_answers]\n\n    if len(across) != n or len(down) != n:\n        raise ValueError(\"There must be five horizontal and five vertical clue lists\")\n\n    # Work on a normalized copy; do not modify the input state.\n    grid = []\n    for row in state:\n        new_row = []\n        for cell in row:\n            if cell is None:\n                new_row.append(None)\n            elif isinstance(cell, str) and len(cell) == 1:\n                new_row.append(cell.lower())\n            else:\n                raise ValueError(\"Each cell must be None or a single character\")\n        grid.append(new_row)\n\n    # Collect compatible candidates for every row and column.\n    slots = []\n    for kind, pools in ((\"row\", across), (\"col\", down)):\n        for i, words in enumerate(pools):\n            cells = grid[i] if kind == \"row\" else [grid[r][i] for r in range(n)]\n            compatible = [\n                word for word in words\n                if all(cell is None or cell == letter\n                       for cell, letter in zip(cells, word))\n            ]\n\n            # An impossible line means this state cannot be extended.\n            if not compatible:\n                return []\n\n            blanks = sum(cell is None for cell in cells)\n            if blanks:\n                slots.append((len(compatible), kind, i, compatible))\n\n    # No unfinished lines: this is a complete state.\n    if not slots:\n        return []\n\n    # Minimum remaining values: branch on the most constrained line.\n    _, kind, i, compatible = min(slots, key=lambda slot: slot[0])\n\n    result = []\n    seen = set()\n\n    for word in compatible:\n        next_grid = [row[:] for row in grid]\n\n        if kind == \"row\":\n            next_grid[i] = list(word)\n        else:\n            for r, letter in enumerate(word):\n                next_grid[r][i] = letter\n\n        key = tuple(tuple(row) for row in next_grid)\n        if key not in seen:\n            seen.add(key)\n            result.append(next_grid)\n\n    return result\n```\n\nFor example, call it with `successors(state, horizontal_answers, vertical_answers)`. A completed valid grid has no successors; an inconsistent state also returns an empty list."
+      },
+      {
+        "role": "user",
+        "content": "Can you write a goal test as well?"
+      }
+    ]
+  },
+  "sdk_max_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "paper_generation_parameters": "unspecified",
+  "omitted_parameters": "temperature, top_p, n, max_tokens, max_completion_tokens, seed; effective provider defaults unknown"
+}

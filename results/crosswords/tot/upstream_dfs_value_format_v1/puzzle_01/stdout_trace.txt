@@ -1,0 +1,1479 @@
+call gpt
+[('h4. seder', 8), ('v3. evade', 5.0), ('v1. arise', 4.5), ('v4. filer', 4.5), ('v5. yearn', 4.0), ('h1. parch', 3.0), ('v5. covet', 3.0), ('v3. avoid', 2.0), ('h2. excel', 1.5999999999999999), ('h2. argue', 1.3), ('v2. reget', 1.2), ('h3. ijebu', 1.1), ('h5. eonic', 1.0999999999999999), ('h3. egbas', 1.0999999999999999), ('h5. etern', 0.8999999999999999), ('h3. igala', 0.8), ('h3. ijesa', 0.7), ('v3. dodge', 0.7), ('h1. arefy', 0.7), ('v1. mount', 0.6000000000000001), ('h2. revie', 0.6), ('v2. renew', 0.5), ('v2. rewin', 0.5), ('v3. elude', 0.5), ('h3. awori', 0.4), ('v4. clerk', 0.4), ('h2. rival', 0.30000000000000004), ('v1. raise', 0.2), ('h1. peter', 0.2), ('h1. abate', 0.2), ('h2. trade', 0.2), ('h3. nagos', 0.2), ('v4. taxer', 0.2), ('h1. wizen', 0.1), ('h2. match', 0.1), ('h5. aeval', 0.1)]
+0
+['h4. seder']
+Current Board:
+_____
+_____
+_____
+SEDER
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('v1. arise', 4.5), ('v4. filer', 4.5), ('v5. yearn', 4.5), ('v3. evade', 4.0), ('h1. parch', 1.9), ('v2. renew', 1.6), ('h3. egbas', 1.5999999999999999), ('h2. argue', 1.5), ('v3. elude', 1.5), ('h5. eonic', 1.3), ('h3. ijesa', 1.0999999999999999), ('h1. arefy', 1.0), ('h2. excel', 0.8999999999999999), ('h1. wizen', 0.5), ('h3. igala', 0.5), ('v2. reget', 0.4), ('h2. rival', 0.4), ('h3. ijebu', 0.4), ('v1. raise', 0.4), ('h2. revie', 0.30000000000000004), ('h5. etern', 0.30000000000000004), ('h1. waste', 0.2), ('h3. awori', 0.2), ('h3. anago', 0.2), ('h5. aeons', 0.1)]
+1
+['h4. seder', 'v1. arise']
+Current Board:
+A____
+R____
+I____
+SEDER
+E____
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h4. seder'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. evade', 5.5), ('v4. filer', 5.0), ('v5. yearn', 5.0), ('h3. igala', 1.7), ('h3. ijebu', 1.7), ('v2. reget', 1.6), ('h1. arefy', 1.4), ('h5. eonic', 1.1), ('h5. etern', 0.8), ('h1. abate', 0.8), ('h2. rival', 0.8), ('h3. ijesa', 0.8), ('h2. revie', 0.6000000000000001), ('v2. renew', 0.5), ('h2. rebut', 0.30000000000000004), ('v5. adore', 0.2), ('h1. arify', 0.2), ('v2. reset', 0.1), ('h1. asear', 0.1), ('v2. rewin', 0.1), ('h2. reply', 0.1)]
+2
+['h4. seder', 'v1. arise', 'v3. evade']
+Current Board:
+A_E__
+R_V__
+I_A__
+SEDER
+E_E__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h4. seder', 'v1. arise'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 2, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. yearn', 7.5), ('v4. filer', 7.0), ('h1. arefy', 3.0), ('h3. igala', 2.8), ('h5. etern', 2.0999999999999996), ('v2. reget', 1.9), ('h2. revie', 1.0), ('h2. rival', 0.7), ('h3. ijesa', 0.7), ('h5. eonic', 0.4), ('h1. wizen', 0.30000000000000004), ('h2. argue', 0.2), ('v2. renew', 0.2), ('h1. abate', 0.1)]
+3
+['h4. seder', 'v1. arise', 'v3. evade', 'v5. yearn']
+Current Board:
+A_E_Y
+R_V_E
+I_A_A
+SEDER
+E_E_N
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 2}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h4. seder', 'v1. arise', 'v3. evade'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 0}}
+--------------
+
+4
+['h4. seder', 'v1. arise', 'v3. evade', 'v4. filer']
+Current Board:
+A_EF_
+R_VI_
+I_AL_
+SEDER
+E_ER_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 1}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'v5. yearn'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 2}}
+--------------
+
+5
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy']
+Current Board:
+AREFY
+R_V__
+I_A__
+SEDER
+E_E__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'v5. yearn'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt
+[('v5. yearn', 7.5), ('v4. filer', 7.0), ('h3. igala', 3.7), ('v2. reget', 2.5), ('h5. etern', 2.2), ('h2. revie', 1.7999999999999998)]
+6
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'v5. yearn']
+Current Board:
+AREFY
+R_V_E
+I_A_A
+SEDER
+E_E_N
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'v5. yearn'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 2}}
+--------------
+
+7
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'v4. filer']
+Current Board:
+AREFY
+R_VI_
+I_AL_
+SEDER
+E_ER_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 6, 'env_step': 5, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'v5. yearn'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+8
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala']
+Current Board:
+AREFY
+R_V__
+IGALA
+SEDER
+E_E__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 2, 'impossible': 0}
+best {'total_step': 6, 'env_step': 5, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'v5. yearn'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. yearn', 6.5), ('v4. filer', 6.0), ('h5. etern', 2.5000000000000004), ('v2. reget', 1.8999999999999997), ('h2. revie', 1.6)]
+9
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'v5. yearn']
+Current Board:
+AREFY
+R_V_E
+IGALA
+SEDER
+E_E_N
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 6, 'env_step': 5, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'v5. yearn'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+10
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'v4. filer']
+Current Board:
+AREFY
+R_VI_
+IGALA
+SEDER
+E_ER_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 9, 'env_step': 6, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'v5. yearn'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+11
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern']
+Current Board:
+AREFY
+R_V__
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 9, 'env_step': 6, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'v5. yearn'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. filer', 8), ('v5. yearn', 8), ('v2. reget', 3.4000000000000004), ('h2. revie', 1.9999999999999998), ('h2. rival', 0.6)]
+12
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer']
+Current Board:
+AREFY
+R_VI_
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 9, 'env_step': 6, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'v5. yearn'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+13
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v5. yearn']
+Current Board:
+AREFY
+R_V_E
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+14
+['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v2. reget']
+Current Board:
+AREFY
+REV__
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+15
+['h4. seder', 'v1. arise', 'v4. filer']
+Current Board:
+A__F_
+R__I_
+I__L_
+SEDER
+E__R_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+16
+['h4. seder', 'v1. arise', 'v5. yearn']
+Current Board:
+A___Y
+R___E
+I___A
+SEDER
+E___N
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. evade', 7.0), ('v4. filer', 5.0), ('h3. igala', 3.0), ('h5. etern', 2.2), ('h1. arefy', 2.0), ('v2. reget', 1.4), ('h2. revie', 1.2), ('h3. ijesa', 0.7), ('v2. rewet', 0.5), ('v2. renew', 0.30000000000000004), ('h3. iwala', 0.2), ('h3. ibara', 0.2), ('v4. parer', 0.2)]
+17
+['h4. seder', 'v1. arise', 'v5. yearn', 'v3. evade']
+Current Board:
+A_E_Y
+R_V_E
+I_A_A
+SEDER
+E_E_N
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 2}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+18
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer']
+Current Board:
+A__FY
+R__IE
+I__LA
+SEDER
+E__RN
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. evade', 7.5), ('h3. igala', 4.0), ('h5. etern', 3.2), ('h1. arefy', 3.1), ('h2. revie', 2.0999999999999996), ('v2. reget', 1.8999999999999997)]
+19
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade']
+Current Board:
+A_EFY
+R_VIE
+I_ALA
+SEDER
+E_ERN
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. igala', 4.0), ('h2. revie', 3.1), ('h5. etern', 3.1), ('h1. arefy', 2.8000000000000003), ('v2. reget', 2.5)]
+20
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala']
+Current Board:
+A_EFY
+R_VIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. arefy', 4.0), ('v2. reget', 3.4000000000000004), ('h2. revie', 3.1000000000000005), ('h5. etern', 3.1000000000000005)]
+21
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h5. etern', 4.5), ('v2. reget', 3.4000000000000004), ('h2. revie', 3.1)]
+22
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 7, 'actions': ['h4. seder', 'v1. arise', 'v3. evade', 'h1. arefy', 'h3. igala', 'h5. etern', 'v4. filer'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+23
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 22, 'env_step': 8, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 9, 'maybe': 1, 'impossible': 0}}
+--------------
+
+24
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+25
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+26
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+27
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+28
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h2. revie']
+Current Board:
+A_EFY
+REVIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+29
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h2. revie']
+Current Board:
+A_EFY
+REVIE
+I_ALA
+SEDER
+E_ERN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+30
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern']
+Current Board:
+A_EFY
+R_VIE
+I_ALA
+SEDER
+ETERN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. igala', 5.0), ('h1. arefy', 3.4000000000000004), ('v2. reget', 2.9), ('h2. revie', 2.8000000000000003), ('v2. reset', 1), ('h3. isala', 0.2)]
+31
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h3. igala']
+Current Board:
+A_EFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. arefy', 3.2), ('v2. reget', 3.0000000000000004), ('h2. revie', 2.3), ('h1. parch', 0.2), ('h2. rival', 0.2), ('h2. argue', 0.2), ('h1. abate', 0.1), ('h1. peter', 0.1)]
+32
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h3. igala', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+33
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h3. igala', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+34
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h3. igala', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+35
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h3. igala', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+36
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h3. igala', 'h2. revie']
+Current Board:
+A_EFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+37
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+I_ALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. igala', 4.0), ('h2. revie', 3.7), ('v2. reget', 2.2), ('v2. reset', 2.2), ('h3. isala', 0.6000000000000001)]
+38
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h1. arefy', 'h3. igala']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+39
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h1. arefy', 'h3. igala', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+40
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h1. arefy', 'h3. igala', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+41
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+I_ALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+42
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+43
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h5. etern', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+44
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala']
+Current Board:
+A__FY
+R__IE
+IGALA
+SEDER
+E__RN
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. evade', 6.0), ('h5. etern', 3.1000000000000005), ('v2. reget', 2.8000000000000003), ('h1. arefy', 2.5000000000000004), ('h2. revie', 1.8)]
+45
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade']
+Current Board:
+A_EFY
+R_VIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. arefy', 4.0), ('v2. reget', 3.4000000000000004), ('h2. revie', 3.1000000000000005), ('h5. etern', 3.1000000000000005)]
+46
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h5. etern', 4.5), ('v2. reget', 3.4000000000000004), ('h2. revie', 3.1)]
+47
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'h1. arefy', 'h5. etern']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+48
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'h1. arefy', 'h5. etern', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+49
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'h1. arefy', 'h5. etern', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+50
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+51
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+52
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+53
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v3. evade', 'h2. revie']
+Current Board:
+A_EFY
+REVIE
+IGALA
+SEDER
+E_ERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+54
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern']
+Current Board:
+A__FY
+R__IE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. evade', 7.5), ('h1. arefy', 3.7), ('v2. reget', 3.4), ('h2. revie', 2.1999999999999997)]
+55
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'v3. evade']
+Current Board:
+A_EFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. arefy', 3.2), ('v2. reget', 3.0000000000000004), ('h2. revie', 2.3), ('h1. parch', 0.2), ('h2. rival', 0.2), ('h2. argue', 0.2), ('h1. abate', 0.1), ('h1. peter', 0.1)]
+56
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'v3. evade', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+57
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'v3. evade', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+58
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'v3. evade', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+59
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'v3. evade', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+60
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'v3. evade', 'h2. revie']
+Current Board:
+A_EFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+61
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy']
+Current Board:
+AREFY
+R__IE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 2, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. evade', 8), ('v2. reget', 4.7), ('h2. revie', 2.5)]
+62
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy', 'v3. evade']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+63
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy', 'v3. evade', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+64
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy', 'v3. evade', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+65
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+RE_IE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 2, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. evade', 8), ('h2. revie', 3.7)]
+66
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy', 'v2. reget', 'v3. evade']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+67
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy', 'v2. reget', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+68
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+69
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'h5. etern', 'v2. reget']
+Current Board:
+AR_FY
+RE_IE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+70
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h3. igala', 'v2. reget']
+Current Board:
+AR_FY
+RE_IE
+IGALA
+SEDER
+ET_RN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+71
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern']
+Current Board:
+A__FY
+R__IE
+I__LA
+SEDER
+ETERN
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. evade', 6.5), ('h3. igala', 3.0), ('v2. reget', 2.1), ('h1. arefy', 2.0999999999999996), ('h2. revie', 1.2), ('v2. reset', 0.6), ('h3. isala', 0.5), ('h1. wizen', 0.2), ('h3. ijebu', 0.2), ('h3. ijesa', 0.2), ('h2. argue', 0.1), ('h2. rival', 0.1)]
+72
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade']
+Current Board:
+A_EFY
+R_VIE
+I_ALA
+SEDER
+ETERN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. igala', 5.0), ('h1. arefy', 3.4000000000000004), ('v2. reget', 2.9), ('h2. revie', 2.8000000000000003), ('v2. reset', 1), ('h3. isala', 0.2)]
+73
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h3. igala']
+Current Board:
+A_EFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. arefy', 3.2), ('v2. reget', 3.0000000000000004), ('h2. revie', 2.3), ('h1. parch', 0.2), ('h2. rival', 0.2), ('h2. argue', 0.2), ('h1. abate', 0.1), ('h1. peter', 0.1)]
+74
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h3. igala', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+75
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h3. igala', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+76
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h3. igala', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+77
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h3. igala', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+78
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h3. igala', 'h2. revie']
+Current Board:
+A_EFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+79
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+I_ALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. igala', 4.0), ('h2. revie', 3.7), ('v2. reget', 2.2), ('v2. reset', 2.2), ('h3. isala', 0.6000000000000001)]
+80
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h1. arefy', 'h3. igala']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+81
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h1. arefy', 'h3. igala', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+82
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h1. arefy', 'h3. igala', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+83
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+I_ALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+84
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+85
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'v3. evade', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+86
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala']
+Current Board:
+A__FY
+R__IE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. evade', 7.5), ('h1. arefy', 3.7), ('v2. reget', 3.4), ('h2. revie', 2.1999999999999997)]
+87
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'v3. evade']
+Current Board:
+A_EFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. arefy', 3.2), ('v2. reget', 3.0000000000000004), ('h2. revie', 2.3), ('h1. parch', 0.2), ('h2. rival', 0.2), ('h2. argue', 0.2), ('h1. abate', 0.1), ('h1. peter', 0.1)]
+88
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'v3. evade', 'h1. arefy']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+89
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'v3. evade', 'h1. arefy', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+90
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'v3. evade', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+91
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'v3. evade', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+92
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'v3. evade', 'h2. revie']
+Current Board:
+A_EFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+93
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'h1. arefy']
+Current Board:
+AREFY
+R__IE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 2, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. evade', 8), ('v2. reget', 4.7), ('h2. revie', 2.5)]
+94
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'h1. arefy', 'v3. evade']
+Current Board:
+AREFY
+R_VIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. revie', 3.7), ('v2. reget', 3.7)]
+95
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'h1. arefy', 'v3. evade', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+96
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'h1. arefy', 'v3. evade', 'v2. reget']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+97
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'h1. arefy', 'v2. reget']
+Current Board:
+AREFY
+RE_IE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 2, 'impossible': 0}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. evade', 8), ('h2. revie', 3.7)]
+98
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'h1. arefy', 'v2. reget', 'v3. evade']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+
+99
+['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'h5. etern', 'h3. igala', 'h1. arefy', 'v2. reget', 'h2. revie']
+Current Board:
+AREFY
+REVIE
+IGALA
+SEDER
+ETERN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 23, 'env_step': 9, 'actions': ['h4. seder', 'v1. arise', 'v5. yearn', 'v4. filer', 'v3. evade', 'h3. igala', 'h1. arefy', 'h5. etern', 'h2. revie'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 1}}
+--------------
+

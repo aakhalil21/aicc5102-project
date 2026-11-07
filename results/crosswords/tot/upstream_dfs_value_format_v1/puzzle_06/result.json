@@ -1,0 +1,116 @@
+{
+  "puzzle_id": 6,
+  "upstream_index": 30,
+  "status": "OPERATIONAL_FAILURE",
+  "failure": "OPERATIONAL: Request timed out.",
+  "manifest_sha256": "d062470b683ea5756049a0dd5e15d33b07b26dcd4c4ea9d11a9332ff67d6a45b",
+  "infos": [
+    {
+      "total_step": 0,
+      "env_step": 1,
+      "actions": [
+        "h5. karst"
+      ],
+      "info": {
+        "r_letter": 0.2,
+        "r_word": 0.1,
+        "r_game": false
+      },
+      "count": {
+        "sure": 1,
+        "maybe": 0,
+        "impossible": 0
+      }
+    }
+  ],
+  "raw_trace_file": "stdout_trace.txt",
+  "search_seconds": 227.23021350000272,
+  "paper_deepest_actions": [
+    "h5. karst"
+  ],
+  "paper_deepest_board": [
+    "_____",
+    "_____",
+    "_____",
+    "_____",
+    "KARST"
+  ],
+  "independent_evaluation": {
+    "letter_accuracy": 0.2,
+    "word_accuracy": 0.1,
+    "exact_board": false,
+    "complete": false
+  },
+  "oracle_best_actions": [
+    "h5. karst"
+  ],
+  "oracle_best_board": [
+    "_____",
+    "_____",
+    "_____",
+    "_____",
+    "KARST"
+  ],
+  "oracle_independent_evaluation": {
+    "letter_accuracy": 0.2,
+    "word_accuracy": 0.1,
+    "exact_board": false,
+    "complete": false
+  },
+  "upstream_oracle_r_word": 0.1,
+  "diagnostics": {
+    "proposal_calls": 1,
+    "proposal_choices": 8,
+    "parsed_proposal_choices": 8,
+    "parsed_proposals": 107,
+    "value_calls": 1,
+    "recognized_value_labels": 1,
+    "unrecognized_value_labels": 0,
+    "proposal_examples": [
+      {
+        "call": "call_000000",
+        "parsed_counts": [
+          10,
+          8,
+          13,
+          10,
+          10,
+          18,
+          23,
+          15
+        ],
+        "raw_examples": [
+          "h1. cling (high)  \nh2. rimer (high)  \nh3. ombre (certain)  \nh4. amate (medium)  \nh5. karst (certain)  \nv1. croak (certain)  \nv2. limma (high)  \nv3. imbar (medium)  \nv4. nerts (medium)  \nv5. greet (certain)",
+          "h1. cling (high)  \nh2. riner (low; fits the crossings, but I can’t verify it as a word matching the clue)  \nh3. ombre (high)  \nh4. amate (medium)  \nh5. karst (certain)  \n\nv1. croak (certain)  \nv2. limma (high)  \nv3. inbar (low; an obscure verb meaning to bar or exclude)  \nv4. nerts (medium)  \nv5. greet (high)  \n\nThe crossings suggest **RINER** for "
+        ]
+      }
+    ],
+    "value_examples": [
+      {
+        "call": "call_000001",
+        "label": "karst (k a r s t): 5 letters and matches the definition. **Sure**.",
+        "raw_example": "karst (k a r s t): 5 letters and matches the definition. **Sure**."
+      }
+    ],
+    "raw_upstream_recognized_value_labels": 0,
+    "normalized_value_labels": 1,
+    "unrecognized_after_normalization": 0
+  },
+  "cost": {
+    "api_attempts": 3,
+    "successful_responses": 2,
+    "error_records": 1,
+    "ambiguous_attempts": 0,
+    "generated_completions": 9,
+    "input_tokens": 985,
+    "output_tokens": 60899,
+    "total_recorded_tokens": 61884,
+    "missing_usage": 1,
+    "summed_request_seconds": 227.1304190999981,
+    "logical_calls": 3,
+    "reused_saved_responses": 0,
+    "reused_saved_errors": 0,
+    "reused_completion_choices": 0
+  },
+  "saved_at_utc": "2026-11-06T16:13:10.570336+00:00"
+}

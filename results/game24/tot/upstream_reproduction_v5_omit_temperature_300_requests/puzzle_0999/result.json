@@ -1,0 +1,313 @@
+{
+  "status": "complete",
+  "upstream_index": 998,
+  "project_id": 999,
+  "input": "4 8 11 13",
+  "ys": [
+    "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \nInput: 2 12  \n",
+    "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \nInput: 2 12  \n",
+    "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \nInput: 2 12  \n",
+    "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \nInput: 4 6  \n",
+    "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \nPossible next steps:  \n"
+  ],
+  "search_info": {
+    "steps": [
+      {
+        "step": 0,
+        "x": "4 8 11 13",
+        "ys": [
+          ""
+        ],
+        "new_ys": [
+          "Possible next steps (using the same apparent filtering as the example):\n",
+          "\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n",
+          "8 / 4 = 2 (left: 2 11 13)  \n",
+          "8 - 4 = 4 (left: 4 11 13)  \n",
+          "4 + 11 = 15 (left: 8 13 15)  \n",
+          "11 - 4 = 7 (left: 7 8 13)  \n",
+          "4 + 13 = 17 (left: 8 11 17)  \n",
+          "13 - 4 = 9 (left: 8 9 11)  \n",
+          "8 + 11 = 19 (left: 4 13 19)  \n",
+          "11 - 8 = 3 (left: 3 4 13)  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n"
+        ],
+        "values": [
+          0.003,
+          20.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          20.0,
+          60.0
+        ],
+        "select_new_ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n",
+          "\n",
+          "13 - 8 = 5 (left: 4 5 11)  \n",
+          "Possible next steps (using the same apparent filtering as the example):\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n"
+        ]
+      },
+      {
+        "step": 1,
+        "x": "4 8 11 13",
+        "ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n",
+          "\n",
+          "13 - 8 = 5 (left: 4 5 11)  \n",
+          "Possible next steps (using the same apparent filtering as the example):\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n"
+        ],
+        "new_ys": [
+          "13 - 11 = 2 (left: 2 4 8)\nInput: 2 4 8  \n",
+          "13 - 11 = 2 (left: 2 4 8)\nPossible next steps:  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n2 + 4 = 6 (left: 6 8)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n2 * 4 = 8 (left: 8 8)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 - 2 = 2 (left: 2 8)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 / 2 = 2 (left: 2 8)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n2 + 8 = 10 (left: 4 10)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n2 * 8 = 16 (left: 4 16)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 2 = 6 (left: 4 6)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 / 2 = 4 (left: 4 4)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 4 = 4 (left: 2 4)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 / 4 = 2 (left: 2 2)\n",
+          "\nPlease provide the numbers after the final “Input:” so I can list the possible next steps.\n",
+          "13 - 8 = 5 (left: 4 5 11)  \nInput: 4 5 11  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \nPossible next steps:  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\n",
+          "Possible next steps (using the same apparent filtering as the example):\nPlease provide the four numbers for the second input, and I’ll list the possible next steps using the same filtering as the example.\n",
+          "4 + 8 = 12 (left: 11 12 13)  \nPossible next steps:\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n11 + 12 = 23 (left: 13 23)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n11 + 13 = 24 (left: 12 24)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n12 + 13 = 25 (left: 11 25)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n12 - 11 = 1 (left: 1 13)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 12 = 1 (left: 1 11)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n11 × 12 = 132 (left: 13 132)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n11 × 13 = 143 (left: 12 143)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n12 × 13 = 156 (left: 11 156)\n"
+        ],
+        "values": [
+          0.003,
+          0.002,
+          0,
+          0.0,
+          0.0,
+          0.0,
+          0,
+          0.0,
+          40.0,
+          0.001,
+          60.0,
+          0,
+          0.0,
+          0.003,
+          0.003,
+          0.002,
+          40.0,
+          0.003,
+          0.002,
+          60.0,
+          0.0,
+          0,
+          0.001,
+          0.0,
+          60.0,
+          0.002,
+          0.0,
+          0.0,
+          0.001
+        ],
+        "select_new_ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 2 = 6 (left: 4 6)  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\n"
+        ]
+      },
+      {
+        "step": 2,
+        "x": "4 8 11 13",
+        "ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 2 = 6 (left: 4 6)  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\n"
+        ],
+        "new_ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nPossible next steps:  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \n2 + 12 = 14 (left: 14)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \n12 / 2 = 6 (left: 6)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \n12 - 2 = 10 (left: 10)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \n2 * 12 = 24 (left: 24)\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nPossible next steps:  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \n2 + 12 = 14 (left: 14)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \n12 / 2 = 6 (left: 6)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \n2 * 12 = 24 (left: 24)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \n12 - 2 = 10 (left: 10)\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nPossible next steps:  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \n2 + 12 = 14 (left: 14)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \n12 / 2 = 6 (left: 6)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \n12 - 2 = 10 (left: 10)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \n2 * 12 = 24 (left: 24)\n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 2 = 6 (left: 4 6)  \nPossible next steps:\n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 2 = 6 (left: 4 6)  \n4 + 6 = 10 (left: 10)\n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 2 = 6 (left: 4 6)  \n6 - 4 = 2 (left: 2)\n",
+          "13 - 11 = 2 (left: 2 4 8)\n8 - 2 = 6 (left: 4 6)  \n4 * 6 = 24 (left: 24)\n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nPossible next steps:  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\n4 + 6 = 10 (left: 10)  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\n6 - 4 = 2 (left: 2)  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\n4 * 6 = 24 (left: 24)\n"
+        ],
+        "values": [
+          0.003,
+          0.002,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.002,
+          0.0,
+          0.0,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nPossible next steps:  \n"
+        ]
+      },
+      {
+        "step": 3,
+        "x": "4 8 11 13",
+        "ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nPossible next steps:  \n"
+        ],
+        "new_ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \nInput: 2 12  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \nPossible next steps:  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \n2 + 12 = 14 (left: 14)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \n12 / 2 = 6 (left: 6)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \n2 * 12 = 24 (left: 24)  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \n12 - 2 = 10 (left: 10)\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \nPossible next steps:  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \n2 + 12 = 14 (left: 14)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \n12 - 2 = 10 (left: 10)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \n2 * 12 = 24 (left: 24)  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \n12 / 2 = 6 (left: 6)\n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \nPossible next steps:  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \n2 * 12 = 24 (left: 24)\n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \nInput: 4 6  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \nPossible next steps:  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \n4 + 6 = 10 (left: 10)  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \n6 - 4 = 2 (left: 2)\n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nPossible next steps:  \nIf you’re asking for the complete set of distinct next steps using \\(+,-,\\times,\\div\\), the list is incomplete. It omits, for example, \\(8+8=16\\) and \\(14+8=22\\).\n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nPossible next steps:  \n\n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nPossible next steps:  \nWhat would you like me to do—complete the list, check the listed steps, or solve a target-number puzzle?\n"
+        ],
+        "values": [
+          0.003,
+          0.002,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          0.003,
+          0.002,
+          0.0,
+          0.0,
+          0,
+          0.002,
+          0
+        ],
+        "select_new_ys": [
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12) — then 2 × 12 = 24  \nInput: 2 12  \nInput: 2 12  \n",
+          "4 + 8 = 12 (left: 11 12 13)  \n13 - 11 = 2 (left: 2 12)  \nInput: 2 12  \nInput: 2 12  \n",
+          "13 - 8 = 5 (left: 4 5 11)  \n11 - 5 = 6 (left: 4 6)\nInput: 4 6  \nInput: 4 6  \n",
+          "13 - 11 = 2 (left: 2 4 8)\n4 + 8 = 12 (left: 2 12)  \nInput: 2 12  \nPossible next steps:  \n"
+        ]
+      }
+    ]
+  },
+  "upstream_infos": [
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    }
+  ],
+  "upstream_avg": 0.0,
+  "upstream_any": false,
+  "secondary_exact_valid": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "secondary_avg": 0.0,
+  "secondary_any": false,
+  "request_count": 35,
+  "elapsed_seconds": 270.20532919996185
+}

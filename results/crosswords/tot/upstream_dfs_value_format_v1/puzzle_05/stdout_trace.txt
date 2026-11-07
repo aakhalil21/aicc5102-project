@@ -1,0 +1,1483 @@
+call gpt
+[('v3. iblis', 7.5), ('v1. crush', 7.0), ('v5. eater', 5.5), ('h4. slink', 3.0), ('v2. hello', 3.0), ('v4. sieve', 3.0), ('h1. elect', 2.7), ('h2. rupee', 2.4), ('h2. ruble', 2.4), ('h3. scops', 2.2), ('v2. aloha', 1.8), ('v2. hullo', 1.7), ('h5. hoser', 1.5000000000000002), ('h1. chose', 1.2999999999999998), ('h3. tawny', 1.1), ('h2. penny', 0.8), ('v5. diner', 0.8), ('h3. ullet', 0.8), ('v2. howdy', 0.8), ('h4. sneak', 0.7), ('v2. salut', 0.7), ('h4. glide', 0.6000000000000001), ('h2. dinar', 0.4), ('h4. creep', 0.4), ('h5. angel', 0.4), ('h2. franc', 0.4), ('h2. kopek', 0.4), ('h5. saint', 0.30000000000000004), ('h1. chise', 0.30000000000000004), ('h4. slive', 0.30000000000000004), ('v4. sleve', 0.30000000000000004), ('h1. adopt', 0.30000000000000004), ('h2. token', 0.2), ('h2. paisa', 0.2), ('v4. parse', 0.2), ('v3. eblis', 0.2), ('h2. zloty', 0.2), ('h2. krona', 0.2), ('h2. piece', 0.1), ('h3. eagle', 0.1), ('h1. chuse', 0.1)]
+0
+['v3. iblis']
+Current Board:
+__I__
+__B__
+__L__
+__I__
+__S__
+
+{'r_letter': 0.16, 'r_word': 0.0, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('v1. crush', 8), ('v5. eater', 5.0), ('h2. ruble', 4.0), ('h4. slink', 4.0), ('v4. sieve', 4.0), ('v2. hello', 2.8000000000000003), ('h5. hoser', 1.4), ('v2. aloha', 1.4), ('v2. hullo', 1.3), ('v2. howdy', 1.0999999999999999), ('v5. diner', 1.0), ('h2. dobra', 0.7), ('h1. elect', 0.6), ('h3. ullet', 0.6), ('h3. scops', 0.5), ('h4. slide', 0.4), ('h4. skive', 0.4), ('h3. tawny', 0.30000000000000004), ('v2. salut', 0.30000000000000004), ('v2. salve', 0.30000000000000004), ('v4. glean', 0.30000000000000004), ('v4. parse', 0.2), ('h3. owlet', 0.2), ('h4. glide', 0.2), ('h3. eagle', 0.1), ('h5. saint', 0.1), ('h1. chose', 0.1), ('h5. jesus', 0.1), ('h1. seize', 0.1), ('h1. claim', 0.1), ('v4. grade', 0.1)]
+1
+['v3. iblis', 'v1. crush']
+Current Board:
+C_I__
+R_B__
+U_L__
+S_I__
+H_S__
+
+{'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 1}
+best {'total_step': 0, 'env_step': 1, 'actions': ['v3. iblis'], 'info': {'r_letter': 0.16, 'r_word': 0.0, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+2
+['v3. iblis', 'v5. eater']
+Current Board:
+__I_E
+__B_A
+__L_T
+__I_E
+__S_R
+
+{'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}
+{'sure': 3, 'maybe': 3, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['v3. iblis', 'v1. crush'], 'info': {'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. crush', 7.0), ('v4. sieve', 6.0), ('h5. hoser', 2.8000000000000003), ('v2. hello', 2.5999999999999996), ('h2. dobra', 1.9), ('h3. ullet', 1.4999999999999998), ('v2. hullo', 1.4), ('h4. slide', 1.2), ('v2. aloha', 1.2), ('v2. howdy', 0.6000000000000001), ('h4. slive', 0.6), ('h2. libra', 0.4), ('h4. glide', 0.4), ('h3. owlet', 0.30000000000000004), ('h1. chise', 0.30000000000000004), ('h4. skive', 0.30000000000000004), ('h2. rubia', 0.30000000000000004), ('v2. salve', 0.2), ('h3. scops', 0.2), ('h4. slink', 0.2), ('h1. prise', 0.1), ('h1. elect', 0.1), ('h1. chose', 0.1), ('h1. chuse', 0.1), ('h2. dobla', 0.1)]
+3
+['v3. iblis', 'v5. eater', 'v1. crush']
+Current Board:
+C_I_E
+R_B_A
+U_L_T
+S_I_E
+H_S_R
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 1, 'env_step': 2, 'actions': ['v3. iblis', 'v1. crush'], 'info': {'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 4, 'maybe': 2, 'impossible': 1}}
+--------------
+
+4
+['v3. iblis', 'v5. eater', 'v4. sieve']
+Current Board:
+__ISE
+__BIA
+__LET
+__IVE
+__SER
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 1}
+best {'total_step': 3, 'env_step': 3, 'actions': ['v3. iblis', 'v5. eater', 'v1. crush'], 'info': {'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 1}}
+--------------
+
+5
+['v3. iblis', 'v5. eater', 'h5. hoser']
+Current Board:
+__I_E
+__B_A
+__L_T
+__I_E
+HOSER
+
+{'r_letter': 0.48, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 0}
+best {'total_step': 3, 'env_step': 3, 'actions': ['v3. iblis', 'v5. eater', 'v1. crush'], 'info': {'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. crush', 8), ('v4. sieve', 7.5), ('v2. hullo', 2.7), ('h3. ullet', 2.6), ('v2. hello', 2), ('h2. rubia', 1.0), ('h4. slive', 1.0), ('h2. dobra', 1.0), ('h1. chise', 0.6000000000000001), ('h4. slide', 0.5), ('h4. skive', 0.5), ('h2. libra', 0.4), ('h1. chuse', 0.30000000000000004), ('h1. cuise', 0.2), ('h4. glide', 0.2), ('h1. chose', 0.1)]
+6
+['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush']
+Current Board:
+C_I_E
+R_B_A
+U_L_T
+S_I_E
+HOSER
+
+{'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 3, 'env_step': 3, 'actions': ['v3. iblis', 'v5. eater', 'v1. crush'], 'info': {'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 1}}
+--------------
+
+7
+['v3. iblis', 'v5. eater', 'h5. hoser', 'v4. sieve']
+Current Board:
+__ISE
+__BIA
+__LET
+__IVE
+HOSER
+
+{'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 0, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+8
+['v3. iblis', 'v5. eater', 'h5. hoser', 'v2. hullo']
+Current Board:
+_HI_E
+_UB_A
+_LL_T
+_LI_E
+HOSER
+
+{'r_letter': 0.6, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+9
+['v3. iblis', 'h2. ruble']
+Current Board:
+__I__
+RUBLE
+__L__
+__I__
+__S__
+
+{'r_letter': 0.2, 'r_word': 0.0, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v1. crush', 7), ('h4. slink', 3.2), ('v2. hullo', 3.2), ('v4. glean', 1.9), ('h5. hoser', 1.1), ('v5. leech', 0.8), ('h1. elect', 0.6000000000000001), ('h3. scops', 0.6), ('v4. sieve', 0.6), ('v5. eater', 0.6), ('h5. hosea', 0.5), ('h1. click', 0.4), ('h3. tawny', 0.30000000000000004), ('v4. flour', 0.2), ('h3. owlet', 0.2), ('h4. glide', 0.2), ('v2. bueno', 0.2), ('h5. jesus', 0.1)]
+10
+['v3. iblis', 'h2. ruble', 'v1. crush']
+Current Board:
+C_I__
+RUBLE
+U_L__
+S_I__
+H_S__
+
+{'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+11
+['v3. iblis', 'h2. ruble', 'h4. slink']
+Current Board:
+__I__
+RUBLE
+__L__
+SLINK
+__S__
+
+{'r_letter': 0.28, 'r_word': 0.0, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+12
+['v3. iblis', 'h2. ruble', 'v2. hullo']
+Current Board:
+_HI__
+RUBLE
+_LL__
+_LI__
+_OS__
+
+{'r_letter': 0.36, 'r_word': 0.0, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+13
+['v1. crush']
+Current Board:
+C____
+R____
+U____
+S____
+H____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 7.0), ('v5. eater', 6.0), ('v4. sieve', 4.0), ('h4. slink', 3.7), ('v2. hello', 3.7), ('h2. ruble', 3.4), ('h2. rupee', 3.2), ('v2. howdy', 3.2), ('h1. chose', 2.8000000000000003), ('v2. aloha', 2.6), ('h5. hoser', 1.0999999999999999), ('v2. salut', 1.0), ('v2. hullo', 0.8), ('h2. riyal', 0.6000000000000001), ('v5. diner', 0.6000000000000001), ('h1. culls', 0.4), ('v4. sifts', 0.4), ('h4. skulk', 0.2), ('h4. skive', 0.2), ('v4. parse', 0.2), ('h4. sneak', 0.2), ('h4. slide', 0.2), ('h2. rials', 0.2), ('v2. salve', 0.2), ('h2. reais', 0.1)]
+14
+['v1. crush', 'v3. iblis']
+Current Board:
+C_I__
+R_B__
+U_L__
+S_I__
+H_S__
+
+{'r_letter': 0.36, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 2, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+15
+['v1. crush', 'v5. eater']
+Current Board:
+C___E
+R___A
+U___T
+S___E
+H___R
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+16
+['v1. crush', 'v4. sieve']
+Current Board:
+C__S_
+R__I_
+U__E_
+S__V_
+H__E_
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 3, 'maybe': 1, 'impossible': 0}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 8), ('v5. eater', 6.0), ('h1. chose', 5.5), ('v2. hello', 2.1), ('h5. hoser', 1.9999999999999998), ('v2. hullo', 0.9), ('h3. ullet', 0.8999999999999999), ('h4. slive', 0.8), ('h2. rupee', 0.7), ('h4. skive', 0.6), ('h2. rupia', 0.5), ('h2. ruble', 0.5), ('v2. howdy', 0.30000000000000004), ('h4. shove', 0.2), ('h1. chuse', 0.1), ('v2. salam', 0.1), ('h2. rubai', 0.1), ('h2. rubia', 0.1), ('h2. reais', 0.1)]
+17
+['v1. crush', 'v4. sieve', 'v3. iblis']
+Current Board:
+C_IS_
+R_BI_
+U_LE_
+S_IV_
+H_SE_
+
+{'r_letter': 0.56, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 2}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+18
+['v1. crush', 'v4. sieve', 'v5. eater']
+Current Board:
+C__SE
+R__IA
+U__ET
+S__VE
+H__ER
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 7.5), ('v2. hullo', 3.7), ('h5. hoser', 3.0), ('h4. slive', 1.4), ('h3. ullet', 1.3), ('h2. rubia', 1.0), ('h1. chise', 0.9), ('h1. chose', 0.5), ('h2. rupia', 0.4)]
+19
+['v1. crush', 'v4. sieve', 'v5. eater', 'v3. iblis']
+Current Board:
+C_ISE
+R_BIA
+U_LET
+S_IVE
+H_SER
+
+{'r_letter': 0.76, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+20
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo']
+Current Board:
+CH_SE
+RU_IA
+UL_ET
+SL_VE
+HO_ER
+
+{'r_letter': 0.76, 'r_word': 0.3, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 8), ('h5. hoser', 3.7), ('h3. ullet', 3.4000000000000004), ('h4. slive', 3.0999999999999996), ('h1. chose', 1.5), ('h1. chise', 1.2), ('h2. rubia', 1.1), ('h2. rupia', 0.5)]
+21
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 6, 'env_step': 4, 'actions': ['v3. iblis', 'v5. eater', 'h5. hoser', 'v1. crush'], 'info': {'r_letter': 0.64, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 1}}
+--------------
+
+22
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser']
+Current Board:
+CH_SE
+RU_IA
+UL_ET
+SL_VE
+HOSER
+
+{'r_letter': 0.8, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 7), ('h3. ullet', 3.2), ('h4. slive', 2.0), ('h1. chise', 0.8999999999999999), ('h2. rubia', 0.6), ('h1. chuse', 0.2), ('h2. rupia', 0.2)]
+23
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+24
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SL_VE
+HOSER
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 8), ('h4. slive', 3.1), ('h2. rubia', 1.5000000000000004), ('h1. chise', 0.9), ('h1. chuse', 0.6000000000000001), ('h2. rupia', 0.6000000000000001), ('h1. chose', 0.30000000000000004)]
+25
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+26
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 7), ('h2. rupia', 1.2), ('h2. rubia', 1.0), ('h1. chose', 1.0), ('h1. chise', 0.7), ('h1. chuse', 0.5)]
+27
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+28
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rupia']
+Current Board:
+CH_SE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 7), ('h1. chose', 2.0), ('h2. rubia', 0.9), ('v3. eblis', 0.7), ('h2. ruble', 0.5), ('h1. chise', 0.4), ('h1. chuse', 0.2), ('h1. chese', 0.2)]
+29
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rupia', 'h1. chose']
+Current Board:
+CHOSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+30
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rupia', 'h1. chise']
+Current Board:
+CHISE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 2}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+31
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rupia', 'h1. chuse']
+Current Board:
+CHUSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+32
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. iblis', 7), ('h1. chose', 3.2), ('v3. eblis', 1.2), ('h1. chuse', 0.30000000000000004), ('h1. chese', 0.2)]
+33
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+34
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'h1. chose']
+Current Board:
+CHOSE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+35
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis']
+Current Board:
+CHESE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 21, 'env_step': 5, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'v3. iblis'], 'info': {'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. chese', 2.5999999999999996), ('h1. chose', 0.5)]
+36
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h2. rubia']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SL_VE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.5, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. iblis', 7), ('h4. slive', 3.4000000000000004), ('h1. chise', 1.2999999999999998), ('h1. chose', 0.5), ('h1. chese', 0.5), ('v3. eblis', 0.5), ('h1. chuse', 0.2)]
+37
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h2. rubia', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+38
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h2. rubia', 'h4. slive']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 3.2), ('v3. eblis', 1.2), ('h1. chuse', 0.30000000000000004), ('h1. chese', 0.2)]
+39
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h2. rubia', 'h4. slive', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+40
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h2. rubia', 'h4. slive', 'h1. chose']
+Current Board:
+CHOSE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+41
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h2. rubia', 'h4. slive', 'v3. eblis']
+Current Board:
+CHESE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. chese', 2.5999999999999996), ('h1. chose', 0.5)]
+42
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h2. rubia', 'h1. chise']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SL_VE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+43
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive']
+Current Board:
+CH_SE
+RU_IA
+UL_ET
+SLIVE
+HOSER
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. iblis', 6.5), ('h3. ullet', 3.4), ('h1. chise', 1.3), ('h1. chose', 1.2), ('h2. rubia', 1.0000000000000002), ('v3. eblis', 0.7), ('h2. rupia', 0.6000000000000001), ('h1. chuse', 0.2), ('h1. chese', 0.2)]
+44
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+45
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h2. rupia', 1.2), ('h2. rubia', 1.0), ('h1. chose', 1.0), ('h1. chise', 0.7), ('h1. chuse', 0.5)]
+46
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+47
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rupia']
+Current Board:
+CH_SE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 2.0), ('h2. rubia', 0.9), ('v3. eblis', 0.7), ('h2. ruble', 0.5), ('h1. chise', 0.4), ('h1. chuse', 0.2), ('h1. chese', 0.2)]
+48
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rupia', 'h1. chose']
+Current Board:
+CHOSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+49
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rupia', 'h1. chise']
+Current Board:
+CHISE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 2}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+50
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rupia', 'h1. chuse']
+Current Board:
+CHUSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+51
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rubia']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 3.2), ('v3. eblis', 1.2), ('h1. chuse', 0.30000000000000004), ('h1. chese', 0.2)]
+52
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rubia', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+53
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rubia', 'h1. chose']
+Current Board:
+CHOSE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+54
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h3. ullet', 'h2. rubia', 'v3. eblis']
+Current Board:
+CHESE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. chese', 2.5999999999999996), ('h1. chose', 0.5)]
+55
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h4. slive', 'h1. chise']
+Current Board:
+CHISE
+RU_IA
+UL_ET
+SLIVE
+HOSER
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+56
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SL_VE
+HO_ER
+
+{'r_letter': 0.8, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. iblis', 7.5), ('h5. hoser', 3.4000000000000004), ('h4. slive', 3.1000000000000005), ('h1. chose', 2.2), ('h2. rubia', 1.7), ('h1. chise', 0.7999999999999999), ('h1. chuse', 0.2), ('h2. rupia', 0.2)]
+57
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+58
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SL_VE
+HOSER
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 8), ('h4. slive', 3.1), ('h2. rubia', 1.5000000000000004), ('h1. chise', 0.9), ('h1. chuse', 0.6000000000000001), ('h2. rupia', 0.6000000000000001), ('h1. chose', 0.30000000000000004)]
+59
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+60
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h2. rupia', 1.2), ('h2. rubia', 1.0), ('h1. chose', 1.0), ('h1. chise', 0.7), ('h1. chuse', 0.5)]
+61
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+62
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rupia']
+Current Board:
+CH_SE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 2.0), ('h2. rubia', 0.9), ('v3. eblis', 0.7), ('h2. ruble', 0.5), ('h1. chise', 0.4), ('h1. chuse', 0.2), ('h1. chese', 0.2)]
+63
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rupia', 'h1. chose']
+Current Board:
+CHOSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+64
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rupia', 'h1. chise']
+Current Board:
+CHISE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 2}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+65
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rupia', 'h1. chuse']
+Current Board:
+CHUSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+66
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rubia']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 3.2), ('v3. eblis', 1.2), ('h1. chuse', 0.30000000000000004), ('h1. chese', 0.2)]
+67
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rubia', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+68
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rubia', 'h1. chose']
+Current Board:
+CHOSE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+69
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h4. slive', 'h2. rubia', 'v3. eblis']
+Current Board:
+CHESE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. chese', 2.5999999999999996), ('h1. chose', 0.5)]
+70
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h2. rubia']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SL_VE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.5, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h4. slive', 3.4000000000000004), ('h1. chise', 1.2999999999999998), ('h1. chose', 0.5), ('h1. chese', 0.5), ('v3. eblis', 0.5), ('h1. chuse', 0.2)]
+71
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h2. rubia', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+72
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h2. rubia', 'h4. slive']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 3.2), ('v3. eblis', 1.2), ('h1. chuse', 0.30000000000000004), ('h1. chese', 0.2)]
+73
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h2. rubia', 'h4. slive', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+74
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h2. rubia', 'h4. slive', 'h1. chose']
+Current Board:
+CHOSE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+75
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h2. rubia', 'h4. slive', 'v3. eblis']
+Current Board:
+CHESE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. chese', 2.5999999999999996), ('h1. chose', 0.5)]
+76
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h5. hoser', 'h2. rubia', 'h1. chise']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SL_VE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+77
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SLIVE
+HO_ER
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. iblis', 5), ('h5. hoser', 4.0), ('h2. rubia', 1.6), ('h1. chose', 1.1), ('h1. chise', 0.6000000000000001), ('v3. eblis', 0.5), ('h2. rupia', 0.4), ('h1. chuse', 0.2), ('h1. chese', 0.2)]
+78
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+79
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser']
+Current Board:
+CH_SE
+RU_IA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h2. rupia', 1.2), ('h2. rubia', 1.0), ('h1. chose', 1.0), ('h1. chise', 0.7), ('h1. chuse', 0.5)]
+80
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+81
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rupia']
+Current Board:
+CH_SE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 2.0), ('h2. rubia', 0.9), ('v3. eblis', 0.7), ('h2. ruble', 0.5), ('h1. chise', 0.4), ('h1. chuse', 0.2), ('h1. chese', 0.2)]
+82
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rupia', 'h1. chose']
+Current Board:
+CHOSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+83
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rupia', 'h1. chise']
+Current Board:
+CHISE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 2}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+84
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rupia', 'h1. chuse']
+Current Board:
+CHUSE
+RUPIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+85
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rubia']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 3.2), ('v3. eblis', 1.2), ('h1. chuse', 0.30000000000000004), ('h1. chese', 0.2)]
+86
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rubia', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+87
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rubia', 'h1. chose']
+Current Board:
+CHOSE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+88
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h5. hoser', 'h2. rubia', 'v3. eblis']
+Current Board:
+CHESE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. chese', 2.5999999999999996), ('h1. chose', 0.5)]
+89
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h2. rubia']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HO_ER
+
+{'r_letter': 0.88, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. iblis', 7.0), ('h5. hoser', 3.2), ('h1. chuse', 0.8), ('h1. chose', 0.7999999999999999), ('h1. chise', 0.7000000000000001), ('v3. eblis', 0.2), ('v3. ublis', 0.1), ('h1. chese', 0.1)]
+90
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+91
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h2. rubia', 'h5. hoser']
+Current Board:
+CH_SE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h1. chose', 3.2), ('v3. eblis', 1.2), ('h1. chuse', 0.30000000000000004), ('h1. chese', 0.2)]
+92
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h2. rubia', 'h5. hoser', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+93
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h2. rubia', 'h5. hoser', 'h1. chose']
+Current Board:
+CHOSE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+94
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h2. rubia', 'h5. hoser', 'v3. eblis']
+Current Board:
+CHESE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. chese', 2.5999999999999996), ('h1. chose', 0.5)]
+95
+['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h3. ullet', 'h4. slive', 'h2. rubia', 'h1. chuse']
+Current Board:
+CHUSE
+RUBIA
+ULLET
+SLIVE
+HO_ER
+
+{'r_letter': 0.88, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+96
+['v1. crush', 'v4. sieve', 'v5. eater', 'h5. hoser']
+Current Board:
+C__SE
+R__IA
+U__ET
+S__VE
+HOSER
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. iblis', 7.0), ('v2. hullo', 4.2), ('h3. ullet', 1.7999999999999998), ('h4. slive', 1.7999999999999998), ('h2. rubia', 1.1), ('h1. chise', 1.0), ('h1. chose', 1.0), ('v2. hello', 0.7), ('h2. rupia', 0.6), ('v3. eblis', 0.5), ('h1. chese', 0.2), ('h1. chuse', 0.1)]
+97
+['v1. crush', 'v4. sieve', 'v5. eater', 'h5. hoser', 'v3. iblis']
+Current Board:
+C_ISE
+R_BIA
+U_LET
+S_IVE
+HOSER
+
+{'r_letter': 0.8, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+98
+['v1. crush', 'v4. sieve', 'v5. eater', 'h5. hoser', 'v2. hullo']
+Current Board:
+CH_SE
+RU_IA
+UL_ET
+SL_VE
+HOSER
+
+{'r_letter': 0.8, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. iblis', 7), ('h3. ullet', 3.2), ('h4. slive', 2.0), ('h1. chise', 0.8999999999999999), ('h2. rubia', 0.6), ('h1. chuse', 0.2), ('h2. rupia', 0.2)]
+99
+['v1. crush', 'v4. sieve', 'v5. eater', 'h5. hoser', 'v2. hullo', 'v3. iblis']
+Current Board:
+CHISE
+RUBIA
+ULLET
+SLIVE
+HOSER
+
+{'r_letter': 0.92, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 35, 'env_step': 9, 'actions': ['v1. crush', 'v4. sieve', 'v5. eater', 'v2. hullo', 'h5. hoser', 'h3. ullet', 'h4. slive', 'h2. rubia', 'v3. eblis'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+

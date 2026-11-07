@@ -1,0 +1,21 @@
+{
+  "experiment": "crossword-tot-upstream-dfs-reproduction-v1",
+  "purpose": "native_n8_stop_null",
+  "config": {
+    "AZURE_OPENAI_ENDPOINT": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+    "AZURE_OPENAI_DEPLOYMENT": "gpt-6-luna-2",
+    "AZURE_OPENAI_API_VERSION": "2024-12-01-preview"
+  },
+  "api_kwargs": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reply with one short word."
+      }
+    ],
+    "n": 8,
+    "stop": null
+  },
+  "prior_n1_evidence": "results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/compatibility.json"
+}

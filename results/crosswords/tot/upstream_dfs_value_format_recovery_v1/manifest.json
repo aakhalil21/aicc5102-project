@@ -1,0 +1,69 @@
+{
+  "experiment": "crossword-tot-upstream-dfs-value-format-recovery-v1",
+  "initial_manifest_sha256": "ad6f00d690c74c5f362a1d7420ac2c89e08a3d07f09ed53bca85c40933b4bc33",
+  "recovery_source_sha256": {
+    "recovery.py": "b72e9d7471061439ab14c6fae045a795226ead29ff8a41f9bd33842d40aac388",
+    "format_adaptation.py": "5b609ec44e0739a5bf30c4c23eac6ad1a1b5be04ff8048c313010414e95216c1",
+    "runner.py": "d3da6402f9848a68bc46e5eae13fc8128c32c75000547e7efccee9cd576fd24b"
+  },
+  "initial_result_sha256": {
+    "0": "6ccc2ae0ee0183b9d2a083a09bb0db86a52184b28917c5481b9ba32648d0fd4e",
+    "1": "d3c7b34b16b8df98b794be69f5210bd42bdca5c5e264e1bbb8d39b2c0318b197",
+    "2": "9760f97b072668c3256057b7298c9be4073d4e8d93ab35fb1d7da53731448a54",
+    "3": "572065e1625d2ebfb32acb578d1558086ececb01376072d8dfb5be8fc1194906",
+    "4": "a2436936b7adac006625636d920795a5f56f125762ca4b9a7b0e1df0542f76d8",
+    "5": "5281c84ac327ecffaf4eb36973b7f3d04c6763455057da1809f41b688f97b42c",
+    "6": "6888a15579e89d572213eb5fcf8059e526e8e39e02f5ac777844c6d63f0bff42",
+    "7": "e224d74058e916a4c90b1b73a24add0a1df171bf4d568ef03d7708bfa7667a5c",
+    "8": "6afa6c0b87218e8342bcdd6675699b6a070b5a48248b8313decca3f91bf1b141",
+    "9": "d00adf70627376b977d4cfe28535fddfa16dbec4a8c73acf68bb9e1e6f84b815",
+    "10": "a044e9aa090202509ff6a0bc3a9d1b83376106794ebbb5a345df371fc05ca6f2",
+    "11": "43d9e694424a84544d2ea4668fe9fc21ebaa00c53db9e847d7fc776455b67acb",
+    "12": "5970f42ca4ee9d1782e5850e20fffca4858dc25e8cd2e19c48ecca6e0243026b",
+    "13": "e37150808a8220211b669371d74f84947fddcb078d9e4050210bc9d2c71ada91",
+    "14": "01d08b94a736d224894ee087dff62735b99c6ba48aa605778e02dc7cce658741",
+    "15": "72ba76620edce20035a05c5f574b1650c822a5bbafdbaa7a0f04b6c80c0586c4",
+    "16": "01785fad095f8bb247e9ba0b45dcabc6fa0be8c955f7dce030120626bc8b19ee",
+    "17": "d97d858664b11f8c4347961626e40ba75703cea433267bc5a7882caa4c168111",
+    "18": "cbae8e87b594e4e5a32f47c4adbef927a3406bbccfa94fbaed0c5e0917016d26",
+    "19": "9659ec1d992dcff1ecd2446447e99f4943c6b08436ed11e159961787e00f45d1"
+  },
+  "format_policy_sha256": "bcd126be612a5727aa300f65c287dbd432a706ada180873a1482b3b398081602",
+  "eligible_ids": [
+    3,
+    4,
+    6,
+    7,
+    10,
+    11,
+    15,
+    16,
+    17
+  ],
+  "max_recovery_attempts_per_puzzle": 2,
+  "sdk_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "backoff_seconds_between_attempts": 2,
+  "search_settings": {
+    "proposal_n": 8,
+    "value_n": 1,
+    "time_limit_visited_states": 100,
+    "max_per_state": 3,
+    "depth_condition": "env.steps < 10",
+    "prune": true,
+    "cross_puzzle_cache": true,
+    "max_api_requests_per_puzzle": null
+  },
+  "request_settings": {
+    "model": "gpt-6-luna-2",
+    "temperature": "omitted; unsupported by this deployment in saved Game24 v4 evidence",
+    "token_cap": "Explicit token cap omitted; provider/model defaults apply. This differs from upstream max_tokens=1000.",
+    "n": "native, unsplit",
+    "stop": "explicit null, matching upstream None",
+    "sdk_retries": 0,
+    "sdk_timeout_seconds": 120,
+    "failure_policy": "isolated operational/response failures end one puzzle; authentication and unsupported parameters stop batch"
+  },
+  "cache_policy": "Start from saved previous-puzzle initial-arm cache; replay exact saved responses through pinned DFS",
+  "cost_policy": "Count only newly sent recovery calls; linked replay is zero new API cost"
+}

@@ -1,0 +1,116 @@
+{
+  "puzzle_id": 10,
+  "upstream_index": 50,
+  "status": "OPERATIONAL_FAILURE",
+  "failure": "OPERATIONAL: Request timed out.",
+  "manifest_sha256": "fb682ae5244fd35fa84925c7c113bea85c309d983f3f1b0de00980acb076e579",
+  "infos": [
+    {
+      "total_step": 0,
+      "env_step": 1,
+      "actions": [
+        "v1. fleam"
+      ],
+      "info": {
+        "r_letter": 0.2,
+        "r_word": 0.1,
+        "r_game": false
+      },
+      "count": {
+        "sure": 1,
+        "maybe": 0,
+        "impossible": 0
+      }
+    }
+  ],
+  "raw_trace_file": "stdout_trace.txt",
+  "search_seconds": 120.45390510000288,
+  "paper_deepest_actions": [
+    "v1. fleam"
+  ],
+  "paper_deepest_board": [
+    "F____",
+    "L____",
+    "E____",
+    "A____",
+    "M____"
+  ],
+  "independent_evaluation": {
+    "letter_accuracy": 0.2,
+    "word_accuracy": 0.1,
+    "exact_board": false,
+    "complete": false
+  },
+  "oracle_best_actions": [
+    "v1. fleam"
+  ],
+  "oracle_best_board": [
+    "F____",
+    "L____",
+    "E____",
+    "A____",
+    "M____"
+  ],
+  "oracle_independent_evaluation": {
+    "letter_accuracy": 0.2,
+    "word_accuracy": 0.1,
+    "exact_board": false,
+    "complete": false
+  },
+  "upstream_oracle_r_word": 0.1,
+  "diagnostics": {
+    "proposal_calls": 1,
+    "proposal_choices": 8,
+    "parsed_proposal_choices": 8,
+    "parsed_proposals": 128,
+    "value_calls": 1,
+    "recognized_value_labels": 1,
+    "unrecognized_value_labels": 0,
+    "proposal_examples": [
+      {
+        "call": "call_000000",
+        "parsed_counts": [
+          16,
+          17,
+          10,
+          21,
+          19,
+          22,
+          13,
+          10
+        ],
+        "raw_examples": [
+          "h1. flawn (high)  \nh2. litho (high)  \nh3. entad (high)  \nh4. chore (medium)  \nh4. thing (low)  \nh5. merge (high)  \nh5. unite (high)  \nh5. blend (medium)  \n\nv1. fleam (certain)  \nv2. whale (medium)  \nv2. spank (medium)  \nv2. smite (medium)  \nv2. lunge (low)  \nv3. atter (high)  \nv4. whang (high)  \nv5. nould (low)",
+          "h1. flawn (high)  \nh2. litho (certain)  \nh3. ental (high)  \nh3. entad (medium)  \nh3. inner (medium)  \nh4. chore (medium)  \nh4. entry (low)  \nh5. merge (high)  \nh5. unite (high)  \nh5. blend (medium)  \nv1. fleam (certain)  \nv2. whack (high)  \nv2. smite (medium)  \nv3. atter (certain)  \nv4. whang (high)  \nv5. nould (high)  \nv5. nolle (medium)  \n\nThe st"
+        ]
+      }
+    ],
+    "value_examples": [
+      {
+        "call": "call_000001",
+        "label": "**Sure**.",
+        "raw_example": "A sharp surgical lancet used for opening veins to cause bloodletting; a bevel angle: **f l e a m**\n\nThe word **fleam** means a lancet used for bloodletting and also a bevel angle.\n\n**Sure**."
+      }
+    ],
+    "raw_upstream_recognized_value_labels": 0,
+    "normalized_value_labels": 1,
+    "unrecognized_after_normalization": 0
+  },
+  "cost": {
+    "api_attempts": 1,
+    "successful_responses": 0,
+    "error_records": 1,
+    "ambiguous_attempts": 0,
+    "generated_completions": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_recorded_tokens": 0,
+    "missing_usage": 1,
+    "summed_request_seconds": 120.36898249999649,
+    "logical_calls": 3,
+    "reused_saved_responses": 2,
+    "reused_saved_errors": 0,
+    "reused_completion_choices": 9
+  },
+  "saved_at_utc": "2026-11-06T20:17:59.413213+00:00"
+}

@@ -1,0 +1,1471 @@
+call gpt
+[('v1. crest', 6.5), ('v4. leave', 6.5), ('h4. sieve', 5.5), ('v3. unsew', 5.5), ('h3. essay', 5.0), ('v5. dryer', 5.0), ('h1. could', 4.2), ('h5. tawer', 2.8000000000000003), ('v2. ousia', 2.8000000000000003), ('h2. runer', 0.7999999999999999), ('h2. rimer', 0.5)]
+0
+['v1. crest']
+Current Board:
+C____
+R____
+E____
+S____
+T____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('v4. leave', 6.5), ('v3. unsew', 5.5), ('h1. could', 5.0), ('h3. essay', 5.0), ('h4. sieve', 5.0), ('v2. ousia', 3.2), ('v5. dryer', 3.2), ('h5. tawer', 2.5), ('v5. drier', 1.5), ('h2. runer', 1.1), ('h2. rimer', 0.4), ('v2. truth', 0.1), ('v2. ontos', 0.1)]
+1
+['v1. crest', 'v4. leave']
+Current Board:
+C__L_
+R__E_
+E__A_
+S__V_
+T__E_
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['v1. crest'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. unsew', 7.5), ('h4. sieve', 7.0), ('h3. essay', 6.5), ('h1. could', 5.5), ('v5. dryer', 4.7), ('h5. tawer', 3.1), ('v2. ousia', 3.0999999999999996), ('h2. runer', 1.1)]
+2
+['v1. crest', 'v4. leave', 'v3. unsew']
+Current Board:
+C_UL_
+R_NE_
+E_SA_
+S_EV_
+T_WE_
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 1}
+best {'total_step': 1, 'env_step': 2, 'actions': ['v1. crest', 'v4. leave'], 'info': {'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 0}}
+--------------
+
+3
+['v1. crest', 'v4. leave', 'h4. sieve']
+Current Board:
+C__L_
+R__E_
+E__A_
+SIEVE
+T__E_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['v1. crest', 'v4. leave', 'v3. unsew'], 'info': {'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 5, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unsew', 8), ('h3. essay', 7.5), ('h1. could', 6.5), ('v5. dryer', 4.0), ('v2. ousia', 3.7), ('h5. tawer', 3.1), ('v5. drier', 2.5), ('h2. runer', 1.3), ('h2. rimer', 0.2)]
+4
+['v1. crest', 'v4. leave', 'h4. sieve', 'v3. unsew']
+Current Board:
+C_UL_
+R_NE_
+E_SA_
+SIEVE
+T_WE_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 2, 'env_step': 3, 'actions': ['v1. crest', 'v4. leave', 'v3. unsew'], 'info': {'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 5, 'maybe': 0, 'impossible': 1}}
+--------------
+
+5
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay']
+Current Board:
+C__L_
+R__E_
+ESSAY
+SIEVE
+T__E_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 4, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'v3. unsew'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unsew', 8), ('v5. dryer', 7.0), ('h1. could', 6.0), ('v2. ousia', 3.7), ('h5. tawer', 3.4), ('h2. runer', 0.9999999999999999), ('h2. rimer', 0.5), ('h2. rymer', 0.2)]
+6
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v3. unsew']
+Current Board:
+C_UL_
+R_NE_
+ESSAY
+SIEVE
+T_WE_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 4, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'v3. unsew'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 1}}
+--------------
+
+7
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer']
+Current Board:
+C__LD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 6, 'env_step': 5, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v3. unsew'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. could', 6.5), ('v3. unsew', 6.5), ('h5. tawer', 3.6000000000000005), ('v2. ousia', 3.5), ('h2. runer', 1.5000000000000002)]
+8
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 6, 'env_step': 5, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v3. unsew'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unsew', 7.5), ('v2. ousia', 6.0), ('h5. tawer', 4.5), ('h2. runer', 1.5999999999999999), ('h2. rimer', 0.5)]
+9
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 8, 'env_step': 6, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 0}}
+--------------
+
+10
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TA_ER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 9, 'env_step': 7, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'v3. unsew'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+11
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 9, 'env_step': 7, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'v3. unsew'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+12
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 9, 'env_step': 7, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'v3. unsew'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+13
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+14
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+15
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'v3. unsew']
+Current Board:
+C_ULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+16
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h5. tawer']
+Current Board:
+C__LD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. could', 8), ('v3. unsew', 8), ('v2. ousia', 6.0), ('h2. runer', 1.0), ('h2. rimer', 0.2), ('h2. rymer', 0.1)]
+17
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h5. tawer', 'h1. could']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+18
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h5. tawer', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+19
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h5. tawer', 'h1. could', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+20
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h5. tawer', 'h1. could', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+21
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h5. tawer', 'v3. unsew']
+Current Board:
+C_ULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+22
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h5. tawer', 'v2. ousia']
+Current Board:
+CO_LD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+23
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could']
+Current Board:
+COULD
+R__E_
+ESSAY
+SIEVE
+T__E_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unsew', 7), ('v5. dryer', 6.0), ('v2. ousia', 5.5), ('h5. tawer', 3.7), ('h2. runer', 1.4000000000000001), ('h2. rimer', 0.2)]
+24
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NE_
+ESSAY
+SIEVE
+T_WE_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+25
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v5. dryer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7.5), ('v2. ousia', 6.0), ('h5. tawer', 4.5), ('h2. runer', 1.5999999999999999), ('h2. rimer', 0.5)]
+26
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v5. dryer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+27
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v5. dryer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TA_ER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+28
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v5. dryer', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+29
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v5. dryer', 'h5. tawer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+30
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v5. dryer', 'h5. tawer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+31
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v5. dryer', 'h5. tawer', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+32
+['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'h1. could', 'v2. ousia']
+Current Board:
+COULD
+RU_E_
+ESSAY
+SIEVE
+TA_E_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+33
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could']
+Current Board:
+COULD
+R__E_
+E__A_
+SIEVE
+T__E_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. essay', 7), ('v3. unsew', 7), ('v5. dryer', 5.0), ('v2. ousia', 3.5), ('h5. tawer', 3.2), ('h2. runer', 1.2), ('v5. drier', 1), ('h2. rimer', 0.2)]
+34
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay']
+Current Board:
+COULD
+R__E_
+ESSAY
+SIEVE
+T__E_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7), ('v5. dryer', 6.0), ('v2. ousia', 5.5), ('h5. tawer', 3.7), ('h2. runer', 1.4000000000000001), ('h2. rimer', 0.2)]
+35
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v3. unsew']
+Current Board:
+COULD
+R_NE_
+ESSAY
+SIEVE
+T_WE_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+36
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v5. dryer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7.5), ('v2. ousia', 6.0), ('h5. tawer', 4.5), ('h2. runer', 1.5999999999999999), ('h2. rimer', 0.5)]
+37
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v5. dryer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+38
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v5. dryer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TA_ER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+39
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v5. dryer', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+40
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v5. dryer', 'h5. tawer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+41
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v5. dryer', 'h5. tawer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+42
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v5. dryer', 'h5. tawer', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+43
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'h3. essay', 'v2. ousia']
+Current Board:
+COULD
+RU_E_
+ESSAY
+SIEVE
+TA_E_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+44
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NE_
+E_SA_
+SIEVE
+T_WE_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+45
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer']
+Current Board:
+COULD
+R__ER
+E__AY
+SIEVE
+T__ER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unsew', 7.5), ('h3. essay', 7.0), ('v2. ousia', 4.5), ('h5. tawer', 4.0), ('h2. runer', 1.0), ('h2. rimer', 0.7)]
+46
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+E_SAY
+SIEVE
+T_WER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+47
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'h3. essay']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7.5), ('v2. ousia', 6.0), ('h5. tawer', 4.5), ('h2. runer', 1.5999999999999999), ('h2. rimer', 0.5)]
+48
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'h3. essay', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+49
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'h3. essay', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TA_ER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+50
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'h3. essay', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+51
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'h3. essay', 'h5. tawer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+52
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'h3. essay', 'h5. tawer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+53
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'h3. essay', 'h5. tawer', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+54
+['v1. crest', 'v4. leave', 'h4. sieve', 'h1. could', 'v5. dryer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ES_AY
+SIEVE
+TA_ER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+55
+['v1. crest', 'v4. leave', 'h3. essay']
+Current Board:
+C__L_
+R__E_
+ESSAY
+S__V_
+T__E_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. unsew', 8), ('h4. sieve', 7.5), ('v5. dryer', 5.5), ('h1. could', 4.2), ('v2. ousia', 3.4000000000000004), ('h5. tawer', 2.8), ('v5. drier', 1), ('h2. runer', 0.8999999999999999)]
+56
+['v1. crest', 'v4. leave', 'h3. essay', 'v3. unsew']
+Current Board:
+C_UL_
+R_NE_
+ESSAY
+S_EV_
+T_WE_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+57
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve']
+Current Board:
+C__L_
+R__E_
+ESSAY
+SIEVE
+T__E_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v5. dryer', 7.0), ('h1. could', 6.0), ('v2. ousia', 3.7), ('h5. tawer', 3.4), ('h2. runer', 0.9999999999999999), ('h2. rimer', 0.5), ('h2. rymer', 0.2)]
+58
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v3. unsew']
+Current Board:
+C_UL_
+R_NE_
+ESSAY
+SIEVE
+T_WE_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+59
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer']
+Current Board:
+C__LD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. could', 6.5), ('v3. unsew', 6.5), ('h5. tawer', 3.6000000000000005), ('v2. ousia', 3.5), ('h2. runer', 1.5000000000000002)]
+60
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h1. could']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7.5), ('v2. ousia', 6.0), ('h5. tawer', 4.5), ('h2. runer', 1.5999999999999999), ('h2. rimer', 0.5)]
+61
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+62
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h1. could', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TA_ER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+63
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h1. could', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+64
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+65
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h1. could', 'h5. tawer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+66
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h1. could', 'h5. tawer', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+67
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'v3. unsew']
+Current Board:
+C_ULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+68
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h5. tawer']
+Current Board:
+C__LD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. could', 8), ('v3. unsew', 8), ('v2. ousia', 6.0), ('h2. runer', 1.0), ('h2. rimer', 0.2), ('h2. rymer', 0.1)]
+69
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h5. tawer', 'h1. could']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+70
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h5. tawer', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+71
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h5. tawer', 'h1. could', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+72
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h5. tawer', 'h1. could', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+73
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h5. tawer', 'v3. unsew']
+Current Board:
+C_ULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+74
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'v5. dryer', 'h5. tawer', 'v2. ousia']
+Current Board:
+CO_LD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+75
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could']
+Current Board:
+COULD
+R__E_
+ESSAY
+SIEVE
+T__E_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7), ('v5. dryer', 6.0), ('v2. ousia', 5.5), ('h5. tawer', 3.7), ('h2. runer', 1.4000000000000001), ('h2. rimer', 0.2)]
+76
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NE_
+ESSAY
+SIEVE
+T_WE_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+77
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v5. dryer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7.5), ('v2. ousia', 6.0), ('h5. tawer', 4.5), ('h2. runer', 1.5999999999999999), ('h2. rimer', 0.5)]
+78
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v5. dryer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+79
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v5. dryer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TA_ER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+80
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v5. dryer', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+81
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v5. dryer', 'h5. tawer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+82
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v5. dryer', 'h5. tawer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+83
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v5. dryer', 'h5. tawer', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+84
+['v1. crest', 'v4. leave', 'h3. essay', 'h4. sieve', 'h1. could', 'v2. ousia']
+Current Board:
+COULD
+RU_E_
+ESSAY
+SIEVE
+TA_E_
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+85
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer']
+Current Board:
+C__LD
+R__ER
+ESSAY
+S__VE
+T__ER
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. could', 8), ('h4. sieve', 8), ('v3. unsew', 8), ('v2. ousia', 4.0), ('h5. tawer', 3.7), ('h2. runer', 1.9000000000000001)]
+86
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could']
+Current Board:
+COULD
+R__ER
+ESSAY
+S__VE
+T__ER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h4. sieve', 8), ('v3. unsew', 7), ('h5. tawer', 4.2), ('v2. ousia', 4.0), ('h2. runer', 1.0999999999999999)]
+87
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h4. sieve']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+T__ER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 7.5), ('v2. ousia', 6.0), ('h5. tawer', 4.5), ('h2. runer', 1.5999999999999999), ('h2. rimer', 0.5)]
+88
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h4. sieve', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+T_WER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+89
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h4. sieve', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TA_ER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+90
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h4. sieve', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+91
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h4. sieve', 'h5. tawer', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+92
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h4. sieve', 'h5. tawer', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+93
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h4. sieve', 'h5. tawer', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+94
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+S_EVE
+T_WER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+95
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer']
+Current Board:
+COULD
+R__ER
+ESSAY
+S__VE
+TAWER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h4. sieve', 7), ('v3. unsew', 6), ('v2. ousia', 5.0), ('h2. rimer', 1.4), ('h2. runer', 0.6)]
+96
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'h4. sieve']
+Current Board:
+COULD
+R__ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. unsew', 8), ('v2. ousia', 7.0), ('h2. rimer', 1.5), ('h2. runer', 1.2)]
+97
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'h4. sieve', 'v3. unsew']
+Current Board:
+COULD
+R_NER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+98
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'h4. sieve', 'v2. ousia']
+Current Board:
+COULD
+RU_ER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+99
+['v1. crest', 'v4. leave', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'h4. sieve', 'h2. rimer']
+Current Board:
+COULD
+RIMER
+ESSAY
+SIEVE
+TAWER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 12, 'env_step': 8, 'actions': ['v1. crest', 'v4. leave', 'h4. sieve', 'h3. essay', 'v5. dryer', 'h1. could', 'h5. tawer', 'v3. unsew'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+

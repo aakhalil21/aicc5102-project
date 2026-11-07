@@ -1,0 +1,1350 @@
+call gpt
+[('h3. friar', 4.5), ('v2. error', 4.5), ('v3. being', 4.0), ('h1. bebop', 3.7), ('v1. buffo', 3.5), ('v4. onaga', 3.5), ('h2. urena', 3.2), ('h5. argal', 2.4000000000000004), ('h5. argol', 2.2), ('v1. buffa', 0.8), ('h4. admit', 0.7), ('h4. adopt', 0.5), ('v5. white', 0.5), ('h4. incur', 0.4), ('v5. glair', 0.4), ('h4. fonge', 0.30000000000000004), ('v5. parel', 0.30000000000000004), ('h3. frere', 0.2), ('v4. pargo', 0.2), ('v5. dress', 0.2), ('h1. avant', 0.1), ('h2. malva', 0.1), ('h2. abuta', 0.1), ('h4. fetch', 0.1), ('v5. array', 0.1)]
+0
+['h3. friar']
+Current Board:
+_____
+_____
+FRIAR
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('v2. error', 7.0), ('v3. being', 4.5), ('h5. argol', 4.2), ('h1. bebop', 4.0), ('h2. urena', 4.0), ('v4. onaga', 4.0), ('v1. buffo', 3.5), ('h5. argal', 2.2), ('v1. buffa', 1.2), ('h4. adopt', 0.8999999999999999), ('h4. fonge', 0.5), ('v3. thing', 0.4), ('v5. white', 0.30000000000000004), ('v5. parel', 0.2), ('h4. fetch', 0.2), ('v5. array', 0.2), ('h4. admit', 0.1), ('v5. pearl', 0.1), ('h4. incur', 0.1), ('h4. seize', 0.1)]
+1
+['h3. friar', 'v2. error']
+Current Board:
+_E___
+_R___
+FRIAR
+_O___
+_R___
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h3. friar'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. bebop', 4.5), ('v1. buffo', 4.5), ('v3. being', 4.5), ('h2. urena', 4.0), ('v4. onaga', 4.0), ('h5. argal', 2.6), ('h5. argol', 2.2), ('v1. buffa', 1.0), ('v3. thing', 0.6000000000000001), ('v5. white', 0.30000000000000004), ('h4. lodge', 0.2), ('h4. score', 0.1), ('v5. shell', 0.1), ('h4. house', 0.1), ('v4. onago', 0.1)]
+2
+['h3. friar', 'v2. error', 'h1. bebop']
+Current Board:
+BEBOP
+_R___
+FRIAR
+_O___
+_R___
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h3. friar', 'v2. error'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 2, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. being', 8), ('h2. urena', 6.5), ('v1. buffo', 5.2), ('v4. onaga', 5.0), ('h5. argol', 3.7), ('h5. argal', 2.4), ('v1. buffa', 0.8999999999999999), ('h4. fonge', 0.7), ('v5. parel', 0.30000000000000004), ('h4. house', 0.2), ('v5. white', 0.1)]
+3
+['h3. friar', 'v2. error', 'h1. bebop', 'v3. being']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h3. friar', 'v2. error', 'h1. bebop'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 5, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+4
+['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 2, 'impossible': 0}}
+--------------
+
+5
+['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+6
+['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+7
+['h3. friar', 'v2. error', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_O___
+_R___
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+8
+['h3. friar', 'v2. error', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+UR___
+FRIAR
+FO___
+OR___
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+9
+['h3. friar', 'v2. error', 'v1. buffo']
+Current Board:
+BE___
+UR___
+FRIAR
+FO___
+OR___
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+10
+['h3. friar', 'v2. error', 'v3. being']
+Current Board:
+_EB__
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. bebop', 5.5), ('v1. buffo', 4.5), ('v4. onaga', 3.5), ('h2. urena', 3.0), ('h5. argal', 1.9), ('h5. argol', 1.4), ('v1. buffa', 0.5), ('h4. fonge', 0.30000000000000004), ('h4. adopt', 0.2), ('v5. parel', 0.2), ('v5. array', 0.2), ('v5. white', 0.1), ('h4. honor', 0.1), ('h4. incur', 0.1), ('v4. onago', 0.1), ('h5. orgal', 0.1)]
+11
+['h3. friar', 'v2. error', 'v3. being', 'h1. bebop']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+12
+['h3. friar', 'v2. error', 'v3. being', 'h1. bebop', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+13
+['h3. friar', 'v2. error', 'v3. being', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+14
+['h3. friar', 'v2. error', 'v3. being', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+15
+['h3. friar', 'v2. error', 'v3. being', 'v1. buffo']
+Current Board:
+BEB__
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+16
+['h3. friar', 'v2. error', 'v3. being', 'v4. onaga']
+Current Board:
+_EBO_
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+17
+['h3. friar', 'v3. being']
+Current Board:
+__B__
+__E__
+FRIAR
+__N__
+__G__
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v2. error', 7.5), ('h1. bebop', 6.5), ('v1. buffo', 5.0), ('h2. urena', 4.5), ('v4. onaga', 4.0), ('h5. argal', 3.2), ('h5. argol', 3.2), ('h4. annex', 1.2000000000000002), ('v1. buffa', 1.2), ('v5. glair', 0.7), ('v5. white', 0.2), ('h4. adopt', 0.2), ('v4. opaka', 0.2), ('v5. array', 0.1), ('h4. fancy', 0.1), ('v5. dress', 0.1), ('h4. incur', 0.1)]
+18
+['h3. friar', 'v3. being', 'v2. error']
+Current Board:
+_EB__
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. bebop', 5.5), ('v1. buffo', 4.5), ('v4. onaga', 3.5), ('h2. urena', 3.0), ('h5. argal', 1.9), ('h5. argol', 1.4), ('v1. buffa', 0.5), ('h4. fonge', 0.30000000000000004), ('h4. adopt', 0.2), ('v5. parel', 0.2), ('v5. array', 0.2), ('v5. white', 0.1), ('h4. honor', 0.1), ('h4. incur', 0.1), ('v4. onago', 0.1), ('h5. orgal', 0.1)]
+19
+['h3. friar', 'v3. being', 'v2. error', 'h1. bebop']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+20
+['h3. friar', 'v3. being', 'v2. error', 'h1. bebop', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+21
+['h3. friar', 'v3. being', 'v2. error', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+22
+['h3. friar', 'v3. being', 'v2. error', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+23
+['h3. friar', 'v3. being', 'v2. error', 'v1. buffo']
+Current Board:
+BEB__
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+24
+['h3. friar', 'v3. being', 'v2. error', 'v4. onaga']
+Current Board:
+_EBO_
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+25
+['h3. friar', 'v3. being', 'h1. bebop']
+Current Board:
+BEBOP
+__E__
+FRIAR
+__N__
+__G__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v2. error', 7.5), ('h2. urena', 6.0), ('v1. buffo', 5.9), ('h5. argol', 5.5), ('v4. onaga', 5.0), ('h5. argal', 1.2), ('v1. buffa', 0.7), ('h4. annex', 0.7), ('v4. onago', 0.5), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('v5. glair', 0.2), ('h4. fonga', 0.1), ('h4. admit', 0.1)]
+26
+['h3. friar', 'v3. being', 'h1. bebop', 'v2. error']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+27
+['h3. friar', 'v3. being', 'h1. bebop', 'v2. error', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+28
+['h3. friar', 'v3. being', 'h1. bebop', 'v2. error', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+29
+['h3. friar', 'v3. being', 'h1. bebop', 'v2. error', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+30
+['h3. friar', 'v3. being', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+__N__
+__G__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+31
+['h3. friar', 'v3. being', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+U_E__
+FRIAR
+F_N__
+O_G__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 3, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v2. error', 8), ('h2. urena', 7.5), ('v4. onaga', 5.5), ('h5. argol', 4.0), ('h5. orgal', 1.1), ('v1. buffa', 0.5), ('h4. fancy', 0.2), ('h4. fetch', 0.2), ('h5. argal', 0.2), ('h4. fongs', 0.1), ('h4. fangs', 0.1), ('v5. white', 0.1), ('v5. pareo', 0.1)]
+32
+['h3. friar', 'v3. being', 'h1. bebop', 'v1. buffo', 'v2. error']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+33
+['h3. friar', 'v3. being', 'h1. bebop', 'v1. buffo', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+F_N__
+O_G__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+34
+['h3. friar', 'v3. being', 'h1. bebop', 'v1. buffo', 'v4. onaga']
+Current Board:
+BEBOP
+U_EN_
+FRIAR
+F_NG_
+O_GA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+35
+['h3. friar', 'v3. being', 'v1. buffo']
+Current Board:
+B_B__
+U_E__
+FRIAR
+F_N__
+O_G__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. bebop', 7), ('v2. error', 6.5), ('h2. urena', 4.5), ('v4. onaga', 3.5), ('h5. argol', 3.1), ('h5. orgol', 0.7), ('h5. argal', 0.7), ('h4. fangs', 0.5), ('h5. orgal', 0.30000000000000004), ('v5. white', 0.30000000000000004), ('h4. fetch', 0.1), ('h4. fancy', 0.1), ('h4. adopt', 0.1), ('h4. admit', 0.1)]
+36
+['h3. friar', 'v3. being', 'v1. buffo', 'h1. bebop']
+Current Board:
+BEBOP
+U_E__
+FRIAR
+F_N__
+O_G__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 3, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v2. error', 8), ('h2. urena', 7.5), ('v4. onaga', 5.5), ('h5. argol', 4.0), ('h5. orgal', 1.1), ('v1. buffa', 0.5), ('h4. fancy', 0.2), ('h4. fetch', 0.2), ('h5. argal', 0.2), ('h4. fongs', 0.1), ('h4. fangs', 0.1), ('v5. white', 0.1), ('v5. pareo', 0.1)]
+37
+['h3. friar', 'v3. being', 'v1. buffo', 'h1. bebop', 'v2. error']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+38
+['h3. friar', 'v3. being', 'v1. buffo', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+F_N__
+O_G__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+39
+['h3. friar', 'v3. being', 'v1. buffo', 'h1. bebop', 'v4. onaga']
+Current Board:
+BEBOP
+U_EN_
+FRIAR
+F_NG_
+O_GA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+40
+['h3. friar', 'v3. being', 'v1. buffo', 'v2. error']
+Current Board:
+BEB__
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+41
+['h3. friar', 'v3. being', 'v1. buffo', 'h2. urena']
+Current Board:
+B_B__
+URENA
+FRIAR
+F_N__
+O_G__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. bebop', 6), ('v2. error', 6), ('v4. onaga', 3.5), ('h5. argol', 3.0), ('h4. fetch', 0.4), ('v5. white', 0.30000000000000004), ('h4. fonge', 0.2), ('v5. parel', 0.1)]
+42
+['h3. friar', 'v3. being', 'v1. buffo', 'h2. urena', 'h1. bebop']
+Current Board:
+BEBOP
+URENA
+FRIAR
+F_N__
+O_G__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+43
+['h3. friar', 'v3. being', 'v1. buffo', 'h2. urena', 'v2. error']
+Current Board:
+BEB__
+URENA
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+44
+['h3. friar', 'v3. being', 'v1. buffo', 'h2. urena', 'v4. onaga']
+Current Board:
+B_BO_
+URENA
+FRIAR
+F_NG_
+O_GA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+45
+['h3. friar', 'h5. argol']
+Current Board:
+_____
+_____
+FRIAR
+_____
+ARGOL
+
+{'r_letter': 0.32, 'r_word': 0.1, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+46
+['v2. error']
+Current Board:
+_E___
+_R___
+_R___
+_O___
+_R___
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. being', 6.0), ('h3. friar', 5.0), ('v4. onaga', 5.0), ('h2. urena', 4.5), ('h1. bebop', 4.0), ('h5. argal', 3.1000000000000005), ('v1. buffo', 1.2), ('v1. buffa', 1.2), ('h4. fonge', 0.9999999999999999), ('h5. argol', 0.7), ('v5. parel', 0.4), ('v5. white', 0.30000000000000004), ('h4. house', 0.1)]
+47
+['v2. error', 'v3. being']
+Current Board:
+_EB__
+_RE__
+_RI__
+_ON__
+_RG__
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. bebop', 7), ('h3. friar', 7), ('h2. urena', 4.5), ('v4. onaga', 4.0), ('h5. argal', 2.2), ('h5. argol', 2.2), ('v1. buffo', 2.0), ('v1. buffa', 0.7), ('h4. fonge', 0.6000000000000001), ('v5. parel', 0.5), ('v4. onago', 0.1)]
+48
+['v2. error', 'v3. being', 'h1. bebop']
+Current Board:
+BEBOP
+_RE__
+_RI__
+_ON__
+_RG__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. friar', 8), ('h2. urena', 7.0), ('v4. onaga', 5.5), ('v1. buffo', 5.0), ('h5. argal', 2.4), ('h5. argol', 1.5), ('h4. fonge', 0.7), ('v1. buffa', 0.6000000000000001), ('h4. honor', 0.30000000000000004), ('v5. parel', 0.30000000000000004), ('h4. ponge', 0.1)]
+49
+['v2. error', 'v3. being', 'h1. bebop', 'h3. friar']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+50
+['v2. error', 'v3. being', 'h1. bebop', 'h3. friar', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+51
+['v2. error', 'v3. being', 'h1. bebop', 'h3. friar', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+52
+['v2. error', 'v3. being', 'h1. bebop', 'h3. friar', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+53
+['v2. error', 'v3. being', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+_RI__
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. friar', 8), ('v4. onaga', 7.5), ('v1. buffo', 6.0), ('h5. argol', 5.5), ('h5. argal', 1.4), ('h4. adopt', 0.30000000000000004), ('h4. admit', 0.30000000000000004), ('h4. fonge', 0.2), ('v1. buffa', 0.2), ('v5. parel', 0.2), ('h4. honor', 0.1), ('v5. pants', 0.1)]
+54
+['v2. error', 'v3. being', 'h1. bebop', 'h2. urena', 'h3. friar']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+55
+['v2. error', 'v3. being', 'h1. bebop', 'h2. urena', 'v4. onaga']
+Current Board:
+BEBOP
+URENA
+_RIA_
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+56
+['v2. error', 'v3. being', 'h1. bebop', 'h2. urena', 'v1. buffo']
+Current Board:
+BEBOP
+URENA
+FRI__
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+57
+['v2. error', 'v3. being', 'h1. bebop', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+_RIA_
+_ONG_
+_RGA_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+58
+['v2. error', 'v3. being', 'h3. friar']
+Current Board:
+_EB__
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. bebop', 5.5), ('v1. buffo', 4.5), ('v4. onaga', 3.5), ('h2. urena', 3.0), ('h5. argal', 1.9), ('h5. argol', 1.4), ('v1. buffa', 0.5), ('h4. fonge', 0.30000000000000004), ('h4. adopt', 0.2), ('v5. parel', 0.2), ('v5. array', 0.2), ('v5. white', 0.1), ('h4. honor', 0.1), ('h4. incur', 0.1), ('v4. onago', 0.1), ('h5. orgal', 0.1)]
+59
+['v2. error', 'v3. being', 'h3. friar', 'h1. bebop']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+60
+['v2. error', 'v3. being', 'h3. friar', 'h1. bebop', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+61
+['v2. error', 'v3. being', 'h3. friar', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+62
+['v2. error', 'v3. being', 'h3. friar', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+63
+['v2. error', 'v3. being', 'h3. friar', 'v1. buffo']
+Current Board:
+BEB__
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+64
+['v2. error', 'v3. being', 'h3. friar', 'v4. onaga']
+Current Board:
+_EBO_
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+65
+['v2. error', 'v3. being', 'h2. urena']
+Current Board:
+_EB__
+URENA
+_RI__
+_ON__
+_RG__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. bebop', 6.5), ('h3. friar', 6.0), ('v4. onaga', 4.5), ('h5. argal', 2.7), ('v1. buffo', 2.0), ('v1. buffa', 0.8999999999999999), ('h5. argol', 0.7), ('h4. fonge', 0.2), ('v5. parel', 0.1), ('h4. admit', 0.1), ('h4. adopt', 0.1), ('v5. white', 0.1)]
+66
+['v2. error', 'v3. being', 'h2. urena', 'h1. bebop']
+Current Board:
+BEBOP
+URENA
+_RI__
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. friar', 8), ('v4. onaga', 7.5), ('v1. buffo', 6.0), ('h5. argol', 5.5), ('h5. argal', 1.4), ('h4. adopt', 0.30000000000000004), ('h4. admit', 0.30000000000000004), ('h4. fonge', 0.2), ('v1. buffa', 0.2), ('v5. parel', 0.2), ('h4. honor', 0.1), ('v5. pants', 0.1)]
+67
+['v2. error', 'v3. being', 'h2. urena', 'h1. bebop', 'h3. friar']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+68
+['v2. error', 'v3. being', 'h2. urena', 'h1. bebop', 'v4. onaga']
+Current Board:
+BEBOP
+URENA
+_RIA_
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+69
+['v2. error', 'v3. being', 'h2. urena', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+URENA
+FRI__
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+70
+['v2. error', 'v3. being', 'h2. urena', 'h3. friar']
+Current Board:
+_EB__
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h1. bebop', 5), ('v1. buffo', 3.5), ('v4. onaga', 3.5), ('h5. argol', 2.5), ('h5. argal', 1.5), ('v1. buffa', 0.5), ('h4. adopt', 0.1), ('h4. honor', 0.1), ('v5. white', 0.1)]
+71
+['v2. error', 'v3. being', 'h2. urena', 'h3. friar', 'h1. bebop']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+72
+['v2. error', 'v3. being', 'h2. urena', 'h3. friar', 'v1. buffo']
+Current Board:
+BEB__
+URENA
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+73
+['v2. error', 'v3. being', 'h2. urena', 'h3. friar', 'v4. onaga']
+Current Board:
+_EBO_
+URENA
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+74
+['v2. error', 'v3. being', 'h2. urena', 'v4. onaga']
+Current Board:
+_EBO_
+URENA
+_RIA_
+_ONG_
+_RGA_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+75
+['v2. error', 'h3. friar']
+Current Board:
+_E___
+_R___
+FRIAR
+_O___
+_R___
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. bebop', 4.5), ('v1. buffo', 4.5), ('v3. being', 4.5), ('h2. urena', 4.0), ('v4. onaga', 4.0), ('h5. argal', 2.6), ('h5. argol', 2.2), ('v1. buffa', 1.0), ('v3. thing', 0.6000000000000001), ('v5. white', 0.30000000000000004), ('h4. lodge', 0.2), ('h4. score', 0.1), ('v5. shell', 0.1), ('h4. house', 0.1), ('v4. onago', 0.1)]
+76
+['v2. error', 'h3. friar', 'h1. bebop']
+Current Board:
+BEBOP
+_R___
+FRIAR
+_O___
+_R___
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v3. being', 8), ('h2. urena', 6.5), ('v1. buffo', 5.2), ('v4. onaga', 5.0), ('h5. argol', 3.7), ('h5. argal', 2.4), ('v1. buffa', 0.8999999999999999), ('h4. fonge', 0.7), ('v5. parel', 0.30000000000000004), ('h4. house', 0.2), ('v5. white', 0.1)]
+77
+['v2. error', 'h3. friar', 'h1. bebop', 'v3. being']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+78
+['v2. error', 'h3. friar', 'h1. bebop', 'v3. being', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+79
+['v2. error', 'h3. friar', 'h1. bebop', 'v3. being', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+80
+['v2. error', 'h3. friar', 'h1. bebop', 'v3. being', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+81
+['v2. error', 'h3. friar', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_O___
+_R___
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+82
+['v2. error', 'h3. friar', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+UR___
+FRIAR
+FO___
+OR___
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+83
+['v2. error', 'h3. friar', 'v1. buffo']
+Current Board:
+BE___
+UR___
+FRIAR
+FO___
+OR___
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+84
+['v2. error', 'h3. friar', 'v3. being']
+Current Board:
+_EB__
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('h1. bebop', 5.5), ('v1. buffo', 4.5), ('v4. onaga', 3.5), ('h2. urena', 3.0), ('h5. argal', 1.9), ('h5. argol', 1.4), ('v1. buffa', 0.5), ('h4. fonge', 0.30000000000000004), ('h4. adopt', 0.2), ('v5. parel', 0.2), ('v5. array', 0.2), ('v5. white', 0.1), ('h4. honor', 0.1), ('h4. incur', 0.1), ('v4. onago', 0.1), ('h5. orgal', 0.1)]
+85
+['v2. error', 'h3. friar', 'v3. being', 'h1. bebop']
+Current Board:
+BEBOP
+_RE__
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 2, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+cache hit
+[('v4. onaga', 4.5), ('h2. urena', 3.5), ('v1. buffo', 2.7), ('h5. argol', 2.2), ('h5. argal', 1.9), ('v1. buffa', 0.6000000000000001), ('h4. fonge', 0.2), ('v5. parel', 0.2), ('h4. adopt', 0.1), ('h4. fongs', 0.1)]
+86
+['v2. error', 'h3. friar', 'v3. being', 'h1. bebop', 'v4. onaga']
+Current Board:
+BEBOP
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+87
+['v2. error', 'h3. friar', 'v3. being', 'h1. bebop', 'h2. urena']
+Current Board:
+BEBOP
+URENA
+FRIAR
+_ON__
+_RG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+88
+['v2. error', 'h3. friar', 'v3. being', 'h1. bebop', 'v1. buffo']
+Current Board:
+BEBOP
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+89
+['v2. error', 'h3. friar', 'v3. being', 'v1. buffo']
+Current Board:
+BEB__
+URE__
+FRIAR
+FON__
+ORG__
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+90
+['v2. error', 'h3. friar', 'v3. being', 'v4. onaga']
+Current Board:
+_EBO_
+_REN_
+FRIAR
+_ONG_
+_RGA_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+91
+['v2. error', 'v4. onaga']
+Current Board:
+_E_O_
+_R_N_
+_R_A_
+_O_G_
+_R_A_
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h3. friar', 'v2. error', 'h1. bebop', 'v3. being', 'v4. onaga'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt

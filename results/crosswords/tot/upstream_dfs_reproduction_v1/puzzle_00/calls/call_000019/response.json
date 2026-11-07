@@ -1,0 +1,137 @@
+{
+  "status": "ok",
+  "request_sha256": "0a48ea44844f5a7c2b6658848aebb96d9b07c60137c23385fc288f20f7d8a2fa",
+  "raw_sha256": "9127e4de18cc8cd975482da00d3b96ff3a4481a98a6959e0bbd4159190bd21e8",
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "An Indian antelope: **goral**  \nIt has five letters and fits the clue. **Sure.**",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1793847688,
+    "id": "chatcmpl-Egi1A9OlTgGjLvlbcfrZcng7dl1q4",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261028013813-46c98b50-prefill-r5-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 86,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 9,
+        "engine_ttft_ms": 94,
+        "engine_ttlt_ms": 903,
+        "pre_inference_ms": 87,
+        "service_tbt_ms": 9,
+        "service_ttft_ms": 317,
+        "service_ttlt_ms": 1122,
+        "user_visible_ttft_ms": 230
+      },
+      "prompt_tokens": 724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 810
+    }
+  },
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "usage": {
+    "completion_tokens": 86,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 54,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 9,
+      "engine_ttft_ms": 94,
+      "engine_ttlt_ms": 903,
+      "pre_inference_ms": 87,
+      "service_tbt_ms": 9,
+      "service_ttft_ms": 317,
+      "service_ttlt_ms": 1122,
+      "user_visible_ttft_ms": 230
+    },
+    "prompt_tokens": 724,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 810
+  },
+  "duration_seconds": 1.5822163000702858,
+  "saved_at_utc": "2026-11-05T03:01:29.889200+00:00"
+}

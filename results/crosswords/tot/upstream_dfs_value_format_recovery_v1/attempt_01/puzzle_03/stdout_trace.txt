@@ -1,0 +1,1601 @@
+call gpt
+[('h1. canis', 8), ('h4. prone', 8), ('v5. sheen', 7.0), ('v3. nomos', 6.0), ('v1. corps', 5.7), ('v4. iceni', 5.5), ('h5. sasin', 3.7), ('h3. ramee', 3.1), ('h2. oroch', 3.0), ('v2. arara', 2.9000000000000004), ('h2. tatar', 1.0), ('h3. ramie', 0.8999999999999999), ('v4. celts', 0.4), ('v4. icini', 0.2), ('h2. uzbek', 0.2), ('h2. oirat', 0.2), ('h2. tuvan', 0.2), ('v1. quota', 0.2), ('v4. picts', 0.2), ('h2. azeri', 0.1), ('h5. goral', 0.1), ('v1. troop', 0.1), ('v1. group', 0.1)]
+0
+['h1. canis']
+Current Board:
+CANIS
+_____
+_____
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h4. prone', 7.5), ('v4. iceni', 7.5), ('v5. sheen', 6.5), ('v1. corps', 4.7), ('h5. sasin', 4.2), ('v3. nomos', 4.2), ('h2. oroch', 3.5), ('h3. ramee', 3.0), ('v2. arara', 2.9), ('h3. ramie', 1.5), ('h2. tatar', 0.7), ('h3. china', 0.5), ('v1. cadre', 0.5), ('h2. azeri', 0.2), ('h2. uzbek', 0.2), ('h2. oirat', 0.2), ('v2. azure', 0.1)]
+1
+['h1. canis', 'h4. prone']
+Current Board:
+CANIS
+_____
+_____
+PRONE
+_____
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h1. canis'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. corps', 7.5), ('v4. iceni', 7.5), ('v5. sheen', 7.5), ('v3. nomos', 5.5), ('v2. arara', 4.2), ('h2. oroch', 4.0), ('h5. sasin', 4.0), ('h3. ramee', 2.5), ('h3. ramie', 2)]
+2
+['h1. canis', 'h4. prone', 'v1. corps']
+Current Board:
+CANIS
+O____
+R____
+PRONE
+S____
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h1. canis', 'h4. prone'], 'info': {'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. sheen', 8), ('v4. iceni', 7.5), ('v3. nomos', 5.5), ('v2. arara', 4.5), ('h2. oroch', 4.0), ('h5. sasin', 4.0), ('h3. ramee', 2.9), ('h3. ramie', 1)]
+3
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen']
+Current Board:
+CANIS
+O___H
+R___E
+PRONE
+S___N
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h1. canis', 'h4. prone', 'v1. corps'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. iceni', 7.5), ('v3. nomos', 6.5), ('h2. oroch', 4.7), ('v2. arara', 4.2), ('h5. sasin', 4.0), ('h3. ramee', 3.2), ('h3. ramie', 1)]
+4
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni']
+Current Board:
+CANIS
+O__CH
+R__EE
+PRONE
+S__IN
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 5.5), ('v3. nomos', 5.5), ('h5. sasin', 5.0), ('h3. ramee', 3.9000000000000004), ('v2. arara', 3.4000000000000004)]
+5
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+R__EE
+PRONE
+S__IN
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. nomos', 7.0), ('v2. arara', 5.5), ('h5. sasin', 5.0), ('h3. ramee', 2.7), ('h3. ramie', 2)]
+6
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+S_SIN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. sasin', 5.0), ('v2. arara', 4.5), ('h3. ramee', 3.0), ('h3. ramie', 2)]
+7
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 6, 'env_step': 7, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 10, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. arara', 5.5), ('h3. ramie', 3), ('h3. ramee', 2.5)]
+8
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+9
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. arara', 7.5)]
+10
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. sasin', 7.5), ('h3. ramee', 4.7), ('h3. ramie', 0.5)]
+11
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'v2. arara', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+12
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. sasin', 8)]
+13
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+S_SIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. sasin', 7.5), ('v2. arara', 5.5)]
+14
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h3. ramee', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+15
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h3. ramee', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 8)]
+16
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RA_EE
+PRONE
+SA_IN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. nomos', 7.5), ('h5. sasin', 6.5), ('h3. ramee', 4.0), ('h3. ramie', 1)]
+17
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 7.5), ('h3. ramee', 4.7), ('h3. ramie', 0.5)]
+18
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'v3. nomos', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+19
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'v3. nomos', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 8)]
+20
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RA_EE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. nomos', 7.5), ('h3. ramee', 4.0), ('h3. ramie', 1.1)]
+21
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'h5. sasin', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+22
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'h5. sasin', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. nomos', 8)]
+23
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SA_IN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. sasin', 7.0), ('v3. nomos', 7.0)]
+24
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'h3. ramee', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 8)]
+25
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v2. arara', 'h3. ramee', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 8)]
+26
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+R__EE
+PRONE
+SASIN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. arara', 6.0), ('v3. nomos', 6.0), ('h3. ramee', 3.7), ('h3. ramie', 1.5)]
+27
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RA_EE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 7.5), ('h3. ramee', 4.0), ('h3. ramie', 1.1)]
+28
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'v2. arara', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+29
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 8)]
+30
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 5.5), ('h3. ramie', 3), ('h3. ramee', 2.5)]
+31
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'v3. nomos', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+32
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'v3. nomos', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+33
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. arara', 8), ('v3. nomos', 8)]
+34
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'h3. ramee', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 8)]
+35
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'h5. sasin', 'h3. ramee', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+36
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos']
+Current Board:
+CANIS
+O_OCH
+R_MEE
+PRONE
+S_SIN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. sasin', 6.0), ('h2. oroch', 5.5), ('v2. arara', 3.7), ('h3. ramee', 3.5), ('h3. ramie', 1)]
+37
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin']
+Current Board:
+CANIS
+O_OCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 5.0), ('v2. arara', 5.0), ('h3. ramee', 4.2)]
+38
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 5.5), ('h3. ramie', 3), ('h3. ramee', 2.5)]
+39
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'h2. oroch', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+40
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'h2. oroch', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+41
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 8), ('h3. ramee', 4.5), ('h3. ramie', 0.8)]
+42
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'v2. arara', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+43
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 8)]
+44
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'h3. ramee']
+Current Board:
+CANIS
+O_OCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 7.5), ('v2. arara', 6.0)]
+45
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'h3. ramee', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+46
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h5. sasin', 'h3. ramee', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8)]
+47
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+S_SIN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 5.0), ('v2. arara', 4.5), ('h3. ramee', 3.0), ('h3. ramie', 2)]
+48
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 5.5), ('h3. ramie', 3), ('h3. ramee', 2.5)]
+49
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'h5. sasin', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+50
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'h5. sasin', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+51
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 7.5), ('h3. ramee', 4.7), ('h3. ramie', 0.5)]
+52
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'v2. arara', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+53
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 8)]
+54
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+S_SIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 7.5), ('v2. arara', 5.5)]
+55
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'h3. ramee', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+56
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'h2. oroch', 'h3. ramee', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 8)]
+57
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 7.5), ('h5. sasin', 6.0), ('h3. ramee', 5.0), ('h3. ramie', 0.1)]
+58
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 7.5), ('h3. ramee', 4.7), ('h3. ramie', 0.5)]
+59
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h2. oroch', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+60
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h2. oroch', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 8)]
+61
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8), ('h3. ramee', 4.5), ('h3. ramie', 0.8)]
+62
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h5. sasin', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+63
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h5. sasin', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8)]
+64
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 8), ('h5. sasin', 8)]
+65
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h3. ramee', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 8)]
+66
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'v3. nomos', 'v2. arara', 'h3. ramee', 'h5. sasin']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8)]
+67
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin']
+Current Board:
+CANIS
+O__CH
+R__EE
+PRONE
+SASIN
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. nomos', 6.0), ('v2. arara', 5.5), ('h2. oroch', 5.0), ('h3. ramee', 4.7)]
+68
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos']
+Current Board:
+CANIS
+O_OCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 5.0), ('v2. arara', 5.0), ('h3. ramee', 4.2)]
+69
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 5.5), ('h3. ramie', 3), ('h3. ramee', 2.5)]
+70
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'h2. oroch', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+71
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'h2. oroch', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+72
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8), ('h3. ramee', 4.5), ('h3. ramie', 0.8)]
+73
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'v2. arara', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+74
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8)]
+75
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'h3. ramee']
+Current Board:
+CANIS
+O_OCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 7.5), ('v2. arara', 6.0)]
+76
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'h3. ramee', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+77
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v3. nomos', 'h3. ramee', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8)]
+78
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara']
+Current Board:
+CANIS
+OR_CH
+RA_EE
+PRONE
+SASIN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. oroch', 6.5), ('v3. nomos', 6.5), ('h3. ramee', 4.7)]
+79
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RA_EE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 7.5), ('h3. ramee', 4.0), ('h3. ramie', 1.1)]
+80
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'h2. oroch', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+81
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'h2. oroch', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 8)]
+82
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8), ('h3. ramee', 4.5), ('h3. ramie', 0.8)]
+83
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'v3. nomos', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+84
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'v3. nomos', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8)]
+85
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OR_CH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. nomos', 7.5), ('h2. oroch', 7.0)]
+86
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'h3. ramee', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. oroch', 8)]
+87
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'v2. arara', 'h3. ramee', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 8)]
+88
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch']
+Current Board:
+CANIS
+OROCH
+R__EE
+PRONE
+SASIN
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 6.0), ('v3. nomos', 6.0), ('h3. ramee', 3.7), ('h3. ramie', 1.5)]
+89
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RA_EE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 7.5), ('h3. ramee', 4.0), ('h3. ramie', 1.1)]
+90
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'v2. arara', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+91
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'v2. arara', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 8)]
+92
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+R_MEE
+PRONE
+SASIN
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 5.5), ('h3. ramie', 3), ('h3. ramee', 2.5)]
+93
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'v3. nomos', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. ramee', 4.5), ('h3. ramie', 3.5)]
+94
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'v3. nomos', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+95
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'h3. ramee']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 8), ('v3. nomos', 8)]
+96
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'h3. ramee', 'v2. arara']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. nomos', 8)]
+97
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h5. sasin', 'h2. oroch', 'h3. ramee', 'v3. nomos']
+Current Board:
+CANIS
+OROCH
+RAMEE
+PRONE
+SASIN
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v2. arara', 7.5)]
+98
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v3. nomos']
+Current Board:
+CANIS
+O_O_H
+R_M_E
+PRONE
+S_S_N
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 10, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. iceni', 7.5), ('h2. oroch', 5.0), ('v2. arara', 4.5), ('h5. sasin', 4.0), ('h3. ramie', 2.5), ('h3. ramee', 2.1)]
+99
+['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v3. nomos', 'v4. iceni']
+Current Board:
+CANIS
+O_OCH
+R_MEE
+PRONE
+S_SIN
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h1. canis', 'h4. prone', 'v1. corps', 'v5. sheen', 'v4. iceni', 'h2. oroch', 'v3. nomos', 'h5. sasin', 'v2. arara'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h5. sasin', 6.0), ('h2. oroch', 5.5), ('v2. arara', 3.7), ('h3. ramee', 3.5), ('h3. ramie', 1)]

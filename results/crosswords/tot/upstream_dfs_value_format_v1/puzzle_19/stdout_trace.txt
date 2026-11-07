@@ -1,0 +1,1601 @@
+call gpt
+[('h4. sense', 7.5), ('h5. tread', 7.5), ('v2. ricer', 7.5), ('v5. treed', 7.5), ('h1. print', 7.0), ('h2. simar', 5.5), ('v1. pssst', 5.0), ('v3. imine', 5.0), ('h3. scise', 4.7), ('v4. nassa', 4.7)]
+0
+['h4. sense']
+Current Board:
+_____
+_____
+_____
+SENSE
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h1. print', 8), ('v2. ricer', 8), ('v5. treed', 8), ('h5. tread', 7.5), ('h2. simar', 5.0), ('v3. imine', 5.0), ('v1. pssst', 4.5), ('v4. nassa', 4.0), ('h3. scise', 3.7)]
+1
+['h4. sense', 'h1. print']
+Current Board:
+PRINT
+_____
+_____
+SENSE
+_____
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h4. sense'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. ricer', 8), ('v5. treed', 8), ('h5. tread', 7.0), ('v3. imine', 6.0), ('v1. pssst', 5.5), ('h2. simar', 5.0), ('h3. scise', 5.0), ('v4. nassa', 5.0)]
+2
+['h4. sense', 'h1. print', 'v2. ricer']
+Current Board:
+PRINT
+_I___
+_C___
+SENSE
+_R___
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h4. sense', 'h1. print'], 'info': {'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 5, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. treed', 6.0), ('h5. tread', 5.5), ('v3. imine', 5.5), ('h2. simar', 4.0), ('h3. scise', 4.0), ('v1. pssst', 4.0), ('v4. nassa', 4.0)]
+3
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed']
+Current Board:
+PRINT
+_I__R
+_C__E
+SENSE
+_R__D
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h4. sense', 'h1. print', 'v2. ricer'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. tread', 7.5), ('v3. imine', 6.0), ('h2. simar', 4.5), ('v1. pssst', 4.5), ('v4. nassa', 4.0), ('h3. scise', 3.7)]
+4
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread']
+Current Board:
+PRINT
+_I__R
+_C__E
+SENSE
+TREAD
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 6.0), ('v1. pssst', 5.5), ('h2. simar', 5.0), ('v4. nassa', 5.0), ('h3. scise', 3.4)]
+5
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine']
+Current Board:
+PRINT
+_IM_R
+_CI_E
+SENSE
+TREAD
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. pssst', 7.0), ('v4. nassa', 7.0), ('h2. simar', 5.5), ('h3. scise', 5.0), ('h2. cimar', 1)]
+6
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst']
+Current Board:
+PRINT
+SIM_R
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. nassa', 7.5), ('h2. simar', 6.5), ('h3. scise', 4.5)]
+7
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 6, 'env_step': 7, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. simar', 7.5), ('h3. scise', 7.0)]
+8
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h3. scise', 7.0)]
+9
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. simar', 8)]
+10
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. nassa', 7.5), ('h3. scise', 6.0)]
+11
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'h2. simar', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+12
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'h2. simar', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. nassa', 7.0)]
+13
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'h3. scise']
+Current Board:
+PRINT
+SIM_R
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. simar', 8), ('v4. nassa', 8)]
+14
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'h3. scise', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+15
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'h3. scise', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8)]
+16
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa']
+Current Board:
+PRINT
+_IMAR
+_CISE
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. simar', 6.5), ('v1. pssst', 6.0), ('h3. scise', 5.5)]
+17
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+_CISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. pssst', 6.0), ('h3. scise', 4.5)]
+18
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'h2. simar', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+19
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'h2. simar', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. pssst', 8)]
+20
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 7.5), ('h3. scise', 7.0)]
+21
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'v1. pssst', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+22
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'v1. pssst', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8)]
+23
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+_IMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. simar', 7.0), ('v1. pssst', 6.5)]
+24
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'h3. scise', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8)]
+25
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v4. nassa', 'h3. scise', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8)]
+26
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+_CI_E
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. nassa', 7.5), ('v1. pssst', 6.5), ('h3. scise', 5.2)]
+27
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+_CISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 6.0), ('h3. scise', 4.5)]
+28
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'v4. nassa', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+29
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8)]
+30
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.5), ('h3. scise', 6.0)]
+31
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'v1. pssst', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+32
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'v1. pssst', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+33
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. pssst', 8), ('v4. nassa', 8)]
+34
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'h3. scise', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+35
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'h2. simar', 'h3. scise', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8)]
+36
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst']
+Current Board:
+PRINT
+SI__R
+SC__E
+SENSE
+TREAD
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 5.5), ('v4. nassa', 5.5), ('h2. simar', 4.5), ('h3. scise', 4.0)]
+37
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine']
+Current Board:
+PRINT
+SIM_R
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.5), ('h2. simar', 6.5), ('h3. scise', 4.5)]
+38
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 7.5), ('h3. scise', 7.0)]
+39
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'v4. nassa', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+40
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8)]
+41
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.5), ('h3. scise', 6.0)]
+42
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'h2. simar', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+43
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'h2. simar', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+44
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'h3. scise']
+Current Board:
+PRINT
+SIM_R
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8), ('v4. nassa', 8)]
+45
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'h3. scise', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+46
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v3. imine', 'h3. scise', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8)]
+47
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa']
+Current Board:
+PRINT
+SI_AR
+SC_SE
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 7.5), ('h2. simar', 6.5), ('h3. scise', 6.5)]
+48
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 7.5), ('h3. scise', 7.0)]
+49
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'v3. imine', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+50
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'v3. imine', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8)]
+51
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SC_SE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 8), ('h3. scise', 5.0)]
+52
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'h2. simar', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+53
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'h2. simar', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 8)]
+54
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SI_AR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 8), ('h2. simar', 5.5)]
+55
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'h3. scise', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. simar', 8)]
+56
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'v4. nassa', 'h3. scise', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8)]
+57
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+SC__E
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 7.5), ('v4. nassa', 7.5), ('h3. scise', 5.0)]
+58
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.5), ('h3. scise', 6.0)]
+59
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'v3. imine', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+60
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'v3. imine', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+61
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SC_SE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8), ('h3. scise', 5.0)]
+62
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'v4. nassa', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+63
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8)]
+64
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 8), ('v4. nassa', 8)]
+65
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'h3. scise', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+66
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v1. pssst', 'h2. simar', 'h3. scise', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8)]
+67
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar']
+Current Board:
+PRINT
+SIMAR
+_C__E
+SENSE
+TREAD
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 8), ('v1. pssst', 5.5), ('v4. nassa', 5.0), ('h3. scise', 4.0)]
+68
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+_CI_E
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.5), ('v1. pssst', 6.5), ('h3. scise', 5.2)]
+69
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+_CISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 6.0), ('h3. scise', 4.5)]
+70
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'v4. nassa', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+71
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8)]
+72
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.5), ('h3. scise', 6.0)]
+73
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'v1. pssst', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+74
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'v1. pssst', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+75
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8), ('v4. nassa', 8)]
+76
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'h3. scise', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+77
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v3. imine', 'h3. scise', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8)]
+78
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SC__E
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 7.5), ('v4. nassa', 7.5), ('h3. scise', 5.0)]
+79
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCI_E
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.5), ('h3. scise', 6.0)]
+80
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'v3. imine', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+81
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'v3. imine', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+82
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SC_SE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8), ('h3. scise', 5.0)]
+83
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'v4. nassa', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+84
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8)]
+85
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8), ('v4. nassa', 8)]
+86
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'h3. scise', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. nassa', 7.0)]
+87
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v1. pssst', 'h3. scise', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8)]
+88
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa']
+Current Board:
+PRINT
+SIMAR
+_C_SE
+SENSE
+TREAD
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. imine', 7.5), ('v1. pssst', 6.5), ('h3. scise', 3.7)]
+89
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+_CISE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 6.0), ('h3. scise', 4.5)]
+90
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'v3. imine', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+91
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'v3. imine', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8)]
+92
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SC_SE
+SENSE
+TREAD
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8), ('h3. scise', 5.0)]
+93
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'v1. pssst', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('h3. scise', 7.0)]
+94
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'v1. pssst', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8)]
+95
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'h3. scise']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. pssst', 8), ('v3. imine', 8)]
+96
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'h3. scise', 'v1. pssst']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. imine', 8)]
+97
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'h2. simar', 'v4. nassa', 'h3. scise', 'v3. imine']
+Current Board:
+PRINT
+SIMAR
+SCISE
+SENSE
+TREAD
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 8)]
+98
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'v3. imine']
+Current Board:
+PRINT
+_IM_R
+_CI_E
+SENSE
+_RE_D
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. tread', 8), ('h2. simar', 4.5), ('v1. pssst', 4.5), ('v4. nassa', 4.0), ('h3. scise', 3.7)]
+99
+['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'v3. imine', 'h5. tread']
+Current Board:
+PRINT
+_IM_R
+_CI_E
+SENSE
+TREAD
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. sense', 'h1. print', 'v2. ricer', 'v5. treed', 'h5. tread', 'v3. imine', 'v1. pssst', 'v4. nassa'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+cache hit
+[('v1. pssst', 7.0), ('v4. nassa', 7.0), ('h2. simar', 5.5), ('h3. scise', 5.0), ('h2. cimar', 1)]

@@ -1,0 +1,41 @@
+{
+  "revision": "attempt_05_feedback_revision_01",
+  "original_attempt": 5,
+  "successor_selection": {
+    "prefix": "01_successor",
+    "source_file": "C:\\Users\\PC\\Documents\\GitHub\\aicc5102-project\\results\\crosswords\\tos_paper_reproduction_v1\\attempt_05_feedback_revision_01\\02_revised_successor_source.py",
+    "source_sha256": "f2f962507a7b169f1cfabe617f3d208beff6dec8ba1d3435f690a525fb3546ea",
+    "entrypoint": "successors",
+    "parameter_roles": [
+      "state",
+      "horizontal",
+      "vertical"
+    ]
+  },
+  "reused_original_goal": {
+    "prefix": "02_goal",
+    "source_file": "02_goal_source.py",
+    "source_sha256": "634933eb0802f2a4a46f445bcd11a92563f0503cf347f6cd41aa165eec560f47",
+    "entrypoint": "is_goal",
+    "parameter_roles": [
+      "state",
+      "horizontal",
+      "vertical"
+    ],
+    "functions": [
+      "is_goal"
+    ]
+  },
+  "semantic_fixtures": {
+    "cross_clue_row_example": null,
+    "cross_clue_column_example": null,
+    "cross_clue_successor_count": 10,
+    "changes_filled_letter": false,
+    "mutates_board_or_candidates": false,
+    "accepts_invalid_goal": false,
+    "rejects_valid_goal": false,
+    "rejects_valid_one_cell_completion": false
+  },
+  "status": "PASS",
+  "reason": ""
+}

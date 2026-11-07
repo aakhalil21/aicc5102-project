@@ -1,0 +1,1593 @@
+call gpt
+[('h4. raise', 7.5), ('v1. glare', 7.5), ('h5. eider', 6.5), ('h3. anole', 6.0), ('v2. lanai', 6.0), ('v4. dulse', 5.5), ('h1. glade', 4.9), ('v3. aroid', 4.5), ('h2. larum', 3.2), ('v5. emeer', 1.7), ('h1. grove', 1.5), ('h1. copse', 1.5), ('h2. siren', 1.5), ('v2. porch', 1.5), ('v4. laver', 1.5), ('h3. gecko', 1.2), ('v3. calla', 1.0), ('v5. ameer', 1.0), ('h2. alert', 0.9), ('h3. agama', 0.9), ('h1. woods', 0.7), ('v5. sheik', 0.5), ('h2. alarm', 0.2), ('h3. skink', 0.2), ('h2. scare', 0.2), ('h5. duvet', 0.2), ('h2. clang', 0.2), ('h2. flare', 0.2)]
+0
+['h4. raise']
+Current Board:
+_____
+_____
+_____
+RAISE
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h3. anole', 8), ('v1. glare', 8), ('v2. lanai', 8), ('v4. dulse', 8), ('h5. eider', 7.5), ('h1. glade', 6.0), ('v3. aroid', 5.0), ('h2. larum', 4.5), ('v5. emeer', 3.4000000000000004)]
+1
+['h4. raise', 'h3. anole']
+Current Board:
+_____
+_____
+ANOLE
+RAISE
+_____
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h4. raise'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. eider', 8), ('v1. glare', 8), ('v2. lanai', 8), ('v4. dulse', 8), ('v3. aroid', 7.0), ('h1. glade', 6.5), ('h2. larum', 4.0), ('v5. emeer', 3.7)]
+2
+['h4. raise', 'h3. anole', 'h5. eider']
+Current Board:
+_____
+_____
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h4. raise', 'h3. anole'], 'info': {'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 6, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v1. glare', 8), ('v2. lanai', 7.5), ('v3. aroid', 7.5), ('h1. glade', 7.0), ('v4. dulse', 7.0), ('h2. larum', 4.0), ('v5. emeer', 2.8)]
+3
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare']
+Current Board:
+G____
+L____
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h4. raise', 'h3. anole', 'h5. eider'], 'info': {'r_letter': 0.6, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v2. lanai', 8), ('v4. dulse', 8), ('v3. aroid', 7.5), ('h1. glade', 7.0), ('h2. larum', 4.5), ('v5. emeer', 3.7)]
+4
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai']
+Current Board:
+GL___
+LA___
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare'], 'info': {'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8), ('v4. dulse', 8), ('h1. glade', 7.0), ('h2. larum', 4.0), ('v5. emeer', 3.4000000000000004)]
+5
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid']
+Current Board:
+GLA__
+LAR__
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 1, 'impossible': 0}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 9, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 8), ('v4. dulse', 8), ('h2. larum', 4.0), ('v5. emeer', 2.6000000000000005), ('v5. ameer', 1)]
+6
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade']
+Current Board:
+GLADE
+LAR__
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 9, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. dulse', 8), ('h2. larum', 4.5), ('v5. emeer', 4.5)]
+7
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse']
+Current Board:
+GLADE
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 6, 'env_step': 7, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. larum', 6.0), ('v5. emeer', 4.5)]
+8
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 7, 'env_step': 8, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse'], 'info': {'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. emeer', 7.0)]
+9
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. larum', 8)]
+10
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. dulse', 8), ('v5. emeer', 7.5)]
+11
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'h2. larum', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+12
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'h2. larum', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. dulse', 8)]
+13
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v5. emeer']
+Current Board:
+GLADE
+LAR_M
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. dulse', 8), ('h2. larum', 7.0)]
+14
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v5. emeer', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+15
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v5. emeer', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8)]
+16
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse']
+Current Board:
+GLAD_
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 6.5), ('h2. larum', 4.5), ('v5. emeer', 2.9), ('v5. ameer', 1)]
+17
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'h1. glade']
+Current Board:
+GLADE
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 6.0), ('v5. emeer', 4.5)]
+18
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'h1. glade', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+19
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'h1. glade', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+20
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'h2. larum']
+Current Board:
+GLAD_
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 7.5), ('v5. emeer', 2.9), ('v5. ameer', 1.5)]
+21
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'h2. larum', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+22
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'h2. larum', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 7.5)]
+23
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'h2. larum', 'v5. ameer']
+Current Board:
+GLADA
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+24
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. larum', 7.5), ('h1. glade', 6.5)]
+25
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'v5. emeer', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5)]
+26
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'v4. dulse', 'v5. emeer', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+27
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum']
+Current Board:
+GLA__
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 8), ('v4. dulse', 8), ('v5. emeer', 3.5), ('v5. ameer', 1.5)]
+28
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8), ('v5. emeer', 7.5)]
+29
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'h1. glade', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+30
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'h1. glade', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8)]
+31
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'v4. dulse']
+Current Board:
+GLAD_
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5), ('v5. emeer', 2.9), ('v5. ameer', 1.5)]
+32
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'v4. dulse', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+33
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'v4. dulse', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5)]
+34
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'v4. dulse', 'v5. ameer']
+Current Board:
+GLADA
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+35
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'v5. emeer']
+Current Board:
+GLA_E
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. dulse', 8), ('h1. glade', 7.5)]
+36
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'v5. emeer', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5)]
+37
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h2. larum', 'v5. emeer', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8)]
+38
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse']
+Current Board:
+GL_D_
+LA_U_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 7.5), ('v3. aroid', 7.5), ('h2. larum', 4.0), ('v5. emeer', 3.2), ('v5. ameer', 0.5)]
+39
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade']
+Current Board:
+GLADE
+LA_U_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8), ('h2. larum', 4.5), ('v5. emeer', 4.5)]
+40
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'v3. aroid']
+Current Board:
+GLADE
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 6.0), ('v5. emeer', 4.5)]
+41
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'v3. aroid', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+42
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'v3. aroid', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+43
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8), ('v5. emeer', 7.0)]
+44
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'h2. larum', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+45
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'h2. larum', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8)]
+46
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'v5. emeer']
+Current Board:
+GLADE
+LA_UM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8), ('h2. larum', 7.5)]
+47
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'v5. emeer', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+48
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h1. glade', 'v5. emeer', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8)]
+49
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid']
+Current Board:
+GLAD_
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 6.5), ('h2. larum', 4.5), ('v5. emeer', 2.9), ('v5. ameer', 1)]
+50
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'h1. glade']
+Current Board:
+GLADE
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 6.0), ('v5. emeer', 4.5)]
+51
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'h1. glade', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+52
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'h1. glade', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+53
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'h2. larum']
+Current Board:
+GLAD_
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5), ('v5. emeer', 2.9), ('v5. ameer', 1.5)]
+54
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'h2. larum', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+55
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'h2. larum', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5)]
+56
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'h2. larum', 'v5. ameer']
+Current Board:
+GLADA
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+57
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 7.5), ('h1. glade', 6.5)]
+58
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'v5. emeer', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5)]
+59
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'v3. aroid', 'v5. emeer', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+60
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum']
+Current Board:
+GL_D_
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 8), ('v3. aroid', 8), ('v5. emeer', 3.0), ('v5. ameer', 2)]
+61
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8), ('v5. emeer', 7.0)]
+62
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'h1. glade', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+63
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'h1. glade', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8)]
+64
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'v3. aroid']
+Current Board:
+GLAD_
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5), ('v5. emeer', 2.9), ('v5. ameer', 1.5)]
+65
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'v3. aroid', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+66
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'v3. aroid', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5)]
+67
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'v3. aroid', 'v5. ameer']
+Current Board:
+GLADA
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+68
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'v5. emeer']
+Current Board:
+GL_DE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h1. glade', 8), ('v3. aroid', 8)]
+69
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'v5. emeer', 'h1. glade']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8)]
+70
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v4. dulse', 'h2. larum', 'v5. emeer', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h1. glade', 7.5)]
+71
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade']
+Current Board:
+GLADE
+LA___
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8), ('v4. dulse', 8), ('h2. larum', 5.5), ('v5. emeer', 4.0)]
+72
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid']
+Current Board:
+GLADE
+LAR__
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8), ('h2. larum', 4.5), ('v5. emeer', 4.5)]
+73
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'v4. dulse']
+Current Board:
+GLADE
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 6.0), ('v5. emeer', 4.5)]
+74
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'v4. dulse', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+75
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'v4. dulse', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+76
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8), ('v5. emeer', 7.5)]
+77
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'h2. larum', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+78
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'h2. larum', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8)]
+79
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'v5. emeer']
+Current Board:
+GLADE
+LAR_M
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8), ('h2. larum', 7.0)]
+80
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'v5. emeer', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+81
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v3. aroid', 'v5. emeer', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8)]
+82
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse']
+Current Board:
+GLADE
+LA_U_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8), ('h2. larum', 4.5), ('v5. emeer', 4.5)]
+83
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'v3. aroid']
+Current Board:
+GLADE
+LARU_
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 6.0), ('v5. emeer', 4.5)]
+84
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'v3. aroid', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+85
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'v3. aroid', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+86
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8), ('v5. emeer', 7.0)]
+87
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'h2. larum', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+88
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'h2. larum', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8)]
+89
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'v5. emeer']
+Current Board:
+GLADE
+LA_UM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8), ('h2. larum', 7.5)]
+90
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'v5. emeer', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('h2. larum', 8)]
+91
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'v4. dulse', 'v5. emeer', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8)]
+92
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8), ('v4. dulse', 8), ('v5. emeer', 7.5)]
+93
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8), ('v5. emeer', 7.5)]
+94
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum', 'v3. aroid', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+95
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum', 'v3. aroid', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v4. dulse', 8)]
+96
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum', 'v4. dulse']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8), ('v5. emeer', 7.0)]
+97
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum', 'v4. dulse', 'v3. aroid']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v5. emeer', 7.0)]
+98
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum', 'v4. dulse', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+cache hit
+[('v3. aroid', 8)]
+99
+['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'h1. glade', 'h2. larum', 'v5. emeer']
+Current Board:
+GLADE
+LARUM
+ANOLE
+RAISE
+EIDER
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 8, 'env_step': 9, 'actions': ['h4. raise', 'h3. anole', 'h5. eider', 'v1. glare', 'v2. lanai', 'v3. aroid', 'h1. glade', 'v4. dulse', 'h2. larum'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. aroid', 8), ('v4. dulse', 8)]

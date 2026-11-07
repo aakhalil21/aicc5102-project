@@ -1,0 +1,1479 @@
+call gpt
+[('h1. pipit', 7.5), ('v3. palla', 7.5), ('v4. idler', 7.5), ('v5. teary', 7.5), ('h5. unary', 7.0), ('h4. haler', 5.2), ('h2. irade', 4.5), ('h3. silla', 4.5), ('v1. pishu', 4.2), ('v2. irian', 3.3000000000000003)]
+0
+['h1. pipit']
+Current Board:
+PIPIT
+_____
+_____
+_____
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('h5. unary', 8), ('v3. palla', 8), ('v4. idler', 8), ('v5. teary', 8), ('h2. irade', 5.0), ('h3. silla', 5.0), ('h4. haler', 4.5), ('v1. pishu', 3.4000000000000004), ('v2. irian', 1.8999999999999997)]
+1
+['h1. pipit', 'h5. unary']
+Current Board:
+PIPIT
+_____
+_____
+_____
+UNARY
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h1. pipit'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. idler', 7.5), ('v5. teary', 7.5), ('h2. irade', 6.0), ('v3. palla', 6.0), ('h3. silla', 5.0), ('h4. haler', 3.1), ('v1. pishu', 3.1), ('v2. irian', 1.7999999999999998)]
+2
+['h1. pipit', 'h5. unary', 'v4. idler']
+Current Board:
+PIPIT
+___D_
+___L_
+___E_
+UNARY
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h1. pipit', 'h5. unary'], 'info': {'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('v5. teary', 8), ('v3. palla', 6.5), ('h2. irade', 6.0), ('h3. silla', 5.5), ('h4. haler', 4.0), ('v1. pishu', 3.7), ('v2. irian', 1.9)]
+3
+['h1. pipit', 'h5. unary', 'v4. idler', 'v5. teary']
+Current Board:
+PIPIT
+___DE
+___LA
+___ER
+UNARY
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 4, 'maybe': 1, 'impossible': 0}}
+--------------
+
+4
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla']
+Current Board:
+PIPIT
+__AD_
+__LL_
+__LE_
+UNARY
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v5. teary'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. teary', 8), ('h3. silla', 6.0), ('h2. irade', 5.5), ('h4. haler', 3.5), ('v1. pishu', 3.4), ('v2. irian', 2.1999999999999997), ('h4. saler', 0.2)]
+5
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'v5. teary']
+Current Board:
+PIPIT
+__ADE
+__LLA
+__LER
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v5. teary'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 1}}
+--------------
+
+6
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla']
+Current Board:
+PIPIT
+__AD_
+SILLA
+__LE_
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 5, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'v5. teary'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. teary', 8), ('h2. irade', 6.0), ('h4. haler', 5.0), ('v1. pishu', 3.7), ('v2. irian', 2.1999999999999997)]
+7
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'v5. teary']
+Current Board:
+PIPIT
+__ADE
+SILLA
+__LER
+UNARY
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 5, 'env_step': 5, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'v5. teary'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 6, 'maybe': 1, 'impossible': 1}}
+--------------
+
+8
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+__LE_
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 7, 'env_step': 6, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'v5. teary'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+9
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler']
+Current Board:
+PIPIT
+__AD_
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 6, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'v5. teary'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. teary', 8), ('h2. irade', 7.0), ('v1. pishu', 6.0), ('v2. irian', 3.4000000000000004)]
+10
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary']
+Current Board:
+PIPIT
+__ADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 7, 'env_step': 6, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'v5. teary'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. irade', 7.5), ('v1. pishu', 5.0), ('v2. irian', 3.0)]
+11
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 10, 'env_step': 7, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary'], 'info': {'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}, 'count': {'sure': 9, 'maybe': 0, 'impossible': 0}}
+--------------
+
+12
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'v1. pishu']
+Current Board:
+PIPIT
+I_ADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h2. irade', 8), ('v2. irian', 4.2)]
+13
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'v1. pishu', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+14
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+15
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'v2. irian']
+Current Board:
+PIPIT
+_RADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+16
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+17
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu']
+Current Board:
+PIPIT
+I_AD_
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. teary', 8), ('h2. irade', 7.5), ('v2. irian', 3.9000000000000004)]
+18
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v5. teary']
+Current Board:
+PIPIT
+I_ADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. irade', 8), ('v2. irian', 4.2)]
+19
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v5. teary', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+20
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v5. teary', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+21
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+22
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRAD_
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+23
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+__LL_
+__LE_
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. teary', 7.5), ('h3. silla', 6.0), ('h4. haler', 6.0), ('v1. pishu', 4.0), ('v2. irian', 2.8000000000000003), ('h3. pilla', 0.5)]
+24
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'v5. teary']
+Current Board:
+PIPIT
+IRADE
+__LLA
+__LER
+UNARY
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+25
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+__LE_
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+26
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler']
+Current Board:
+PIPIT
+IRADE
+__LL_
+HALER
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. silla', 7.5), ('v5. teary', 7), ('v1. pishu', 4.5), ('v2. irian', 2.0)]
+27
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+28
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v5. teary']
+Current Board:
+PIPIT
+IRADE
+__LLA
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. silla', 8), ('v1. pishu', 4.0), ('v2. irian', 2.8000000000000003)]
+29
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v5. teary', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+30
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v5. teary', 'v1. pishu']
+Current Board:
+PIPIT
+IRADE
+S_LLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. silla', 8), ('v2. irian', 2.8)]
+31
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v5. teary', 'v1. pishu', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+32
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v5. teary', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+33
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v5. teary', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+_ILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+34
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu']
+Current Board:
+PIPIT
+IRADE
+S_LL_
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. silla', 8), ('v5. teary', 8), ('v2. irian', 3.4)]
+35
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+36
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v5. teary']
+Current Board:
+PIPIT
+IRADE
+S_LLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v2. irian', 2.8)]
+37
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v5. teary', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+38
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v5. teary', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+39
+['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILL_
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+40
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+___L_
+___E_
+UNARY
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v5. teary', 8), ('v3. palla', 7.0), ('h3. silla', 6.0), ('h4. haler', 4.5), ('v1. pishu', 4.0), ('v2. irian', 1.9)]
+41
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v5. teary']
+Current Board:
+PIPIT
+IRADE
+___LA
+___ER
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+42
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla']
+Current Board:
+PIPIT
+IRADE
+__LL_
+__LE_
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('v5. teary', 7.5), ('h3. silla', 6.0), ('h4. haler', 6.0), ('v1. pishu', 4.0), ('v2. irian', 2.8000000000000003), ('h3. pilla', 0.5)]
+43
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'v5. teary']
+Current Board:
+PIPIT
+IRADE
+__LLA
+__LER
+UNARY
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+44
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+__LE_
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+45
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler']
+Current Board:
+PIPIT
+IRADE
+__LL_
+HALER
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 7.5), ('v5. teary', 7), ('v1. pishu', 4.5), ('v2. irian', 2.0)]
+46
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+47
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v5. teary']
+Current Board:
+PIPIT
+IRADE
+__LLA
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v1. pishu', 4.0), ('v2. irian', 2.8000000000000003)]
+48
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v5. teary', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+49
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v5. teary', 'v1. pishu']
+Current Board:
+PIPIT
+IRADE
+S_LLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v2. irian', 2.8)]
+50
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v5. teary', 'v1. pishu', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+51
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v5. teary', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+52
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v5. teary', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+_ILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+53
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v1. pishu']
+Current Board:
+PIPIT
+IRADE
+S_LL_
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v5. teary', 8), ('v2. irian', 3.4)]
+54
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v1. pishu', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+55
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v1. pishu', 'v5. teary']
+Current Board:
+PIPIT
+IRADE
+S_LLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v2. irian', 2.8)]
+56
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v1. pishu', 'v5. teary', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+57
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v1. pishu', 'v5. teary', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+58
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'v3. palla', 'h4. haler', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILL_
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+59
+['h1. pipit', 'h5. unary', 'v4. idler', 'h2. irade', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+___E_
+UNARY
+
+{'r_letter': 0.84, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+60
+['h1. pipit', 'h5. unary', 'v5. teary']
+Current Board:
+PIPIT
+____E
+____A
+____R
+UNARY
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. palla', 8), ('v4. idler', 8), ('h2. irade', 7.5), ('h4. haler', 5.5), ('h3. silla', 5.0), ('v1. pishu', 3.7), ('v2. irian', 2.1999999999999997)]
+61
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla']
+Current Board:
+PIPIT
+__A_E
+__L_A
+__L_R
+UNARY
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. idler', 7.0), ('h3. silla', 6.5), ('h2. irade', 6.0), ('h4. haler', 5.0), ('v1. pishu', 3.7), ('v2. irian', 2.2)]
+62
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'v4. idler']
+Current Board:
+PIPIT
+__ADE
+__LLA
+__LER
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+63
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla']
+Current Board:
+PIPIT
+__A_E
+SILLA
+__L_R
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. idler', 8), ('h2. irade', 6.5), ('h4. haler', 6.0), ('v1. pishu', 4.0), ('v2. irian', 2.2)]
+64
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'v4. idler']
+Current Board:
+PIPIT
+__ADE
+SILLA
+__LER
+UNARY
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+65
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+__L_R
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+66
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler']
+Current Board:
+PIPIT
+__A_E
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. idler', 8), ('h2. irade', 6.5), ('v1. pishu', 4.5), ('v2. irian', 2.5)]
+67
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v4. idler']
+Current Board:
+PIPIT
+__ADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. irade', 7.5), ('v1. pishu', 5.0), ('v2. irian', 3.0)]
+68
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v4. idler', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+69
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v4. idler', 'v1. pishu']
+Current Board:
+PIPIT
+I_ADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. irade', 8), ('v2. irian', 4.2)]
+70
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v4. idler', 'v1. pishu', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+71
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v4. idler', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+72
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v4. idler', 'v2. irian']
+Current Board:
+PIPIT
+_RADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+73
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+74
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu']
+Current Board:
+PIPIT
+I_A_E
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. idler', 8), ('h2. irade', 7.5), ('v2. irian', 2.8)]
+75
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v4. idler']
+Current Board:
+PIPIT
+I_ADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 9, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h2. irade', 8), ('v2. irian', 4.2)]
+76
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v4. idler', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+77
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v4. idler', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+78
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+79
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h3. silla', 'h4. haler', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRA_E
+SILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+80
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+__L_A
+__L_R
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. silla', 8), ('v4. idler', 8), ('h4. haler', 6.0), ('v1. pishu', 4.0), ('v2. irian', 3.1)]
+81
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+__L_R
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+82
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'v4. idler']
+Current Board:
+PIPIT
+IRADE
+__LLA
+__LER
+UNARY
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+83
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler']
+Current Board:
+PIPIT
+IRADE
+__L_A
+HALER
+UNARY
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v4. idler', 8), ('h3. silla', 7.0), ('v1. pishu', 4.5), ('v2. irian', 1.9)]
+84
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v4. idler']
+Current Board:
+PIPIT
+IRADE
+__LLA
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v1. pishu', 4.0), ('v2. irian', 2.8000000000000003)]
+85
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v4. idler', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+86
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v4. idler', 'v1. pishu']
+Current Board:
+PIPIT
+IRADE
+S_LLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v2. irian', 2.8)]
+87
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v4. idler', 'v1. pishu', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+88
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v4. idler', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+89
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v4. idler', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+_ILLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+90
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+91
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu']
+Current Board:
+PIPIT
+IRADE
+S_L_A
+HALER
+UNARY
+
+{'r_letter': 0.92, 'r_word': 0.7, 'r_game': False}
+{'sure': 6, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('h3. silla', 8), ('v4. idler', 8), ('v2. irian', 3.4)]
+92
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+93
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v4. idler']
+Current Board:
+PIPIT
+IRADE
+S_LLA
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 8, 'maybe': 0, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v2. irian', 2.8)]
+94
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v4. idler', 'h3. silla']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+95
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v4. idler', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SILLA
+HALER
+UNARY
+
+{'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}
+{'sure': 8, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+96
+['h1. pipit', 'h5. unary', 'v5. teary', 'v3. palla', 'h2. irade', 'h4. haler', 'v1. pishu', 'v2. irian']
+Current Board:
+PIPIT
+IRADE
+SIL_A
+HALER
+UNARY
+
+{'r_letter': 0.96, 'r_word': 0.8, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+97
+['h1. pipit', 'h5. unary', 'v5. teary', 'v4. idler']
+Current Board:
+PIPIT
+___DE
+___LA
+___ER
+UNARY
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 1}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+98
+['h1. pipit', 'h5. unary', 'v5. teary', 'h2. irade']
+Current Board:
+PIPIT
+IRADE
+____A
+____R
+UNARY
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+call gpt
+[('v3. palla', 8), ('v4. idler', 8), ('h3. silla', 7.5), ('h4. haler', 6.0), ('v1. pishu', 4.5), ('v2. irian', 2.1999999999999997)]
+99
+['h1. pipit', 'h5. unary', 'v5. teary', 'h2. irade', 'v3. palla']
+Current Board:
+PIPIT
+IRADE
+__L_A
+__L_R
+UNARY
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 8, 'maybe': 1, 'impossible': 0}
+best {'total_step': 11, 'env_step': 8, 'actions': ['h1. pipit', 'h5. unary', 'v4. idler', 'v3. palla', 'h3. silla', 'h4. haler', 'v5. teary', 'h2. irade'], 'info': {'r_letter': 1.0, 'r_word': 1.0, 'r_game': True}, 'count': {'sure': 8, 'maybe': 0, 'impossible': 1}}
+--------------
+
+cache hit
+[('h3. silla', 8), ('v4. idler', 8), ('h4. haler', 6.0), ('v1. pishu', 4.0), ('v2. irian', 3.1)]

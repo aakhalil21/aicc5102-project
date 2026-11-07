@@ -1,0 +1,103 @@
+{
+  "experiment": "crossword-tot-upstream-dfs-reproduction-v1",
+  "paper": "https://arxiv.org/html/2305.10601v2",
+  "upstream_repository": "https://github.com/princeton-nlp/tree-of-thought-llm",
+  "commit": "8050e67d0e3a0fddc424d7fa5801538722a4c4cc",
+  "source_sha256": {
+    "LICENSE": "cd2d341de1d3781e993e9859b1a36e8bfe12c84507c0a52f21c0220743af475b",
+    "scripts/crosswords/search_crosswords-dfs.ipynb": "0cc5f528c840f42488d68829e6467a977fce68c34ecac0a7f26de0ab749cba20",
+    "src/tot/__init__.py": "3ebbb4065141012142168ecc70776886d2a452d80c3c3c1b19fc94665136fd5c",
+    "src/tot/models.py": "3398523f78b7a93f6d4970eceeacfe7110f711e1a79e15e551c03220ed0bd861",
+    "src/tot/tasks/__init__.py": "02ff34fcd23569168a8a62345d4a91ec3aa006a23cdcf2c038a06dbf6dcb5c30",
+    "src/tot/tasks/base.py": "bf78ad98b1a99d5d3be6711147384d630593b88ca4608152cd00648b582e2ba8",
+    "src/tot/tasks/crosswords.py": "7b70cdb908eac4a3489517d3ae2a29d1ee7b4b081108dd6d43926fb026f00b55",
+    "src/tot/prompts/crosswords.py": "899e26ea42dff19a3037c963611b6e8be16cfb449a6e975a2876a9dad2d776ba",
+    "src/tot/data/crosswords/mini0505.json": "50590d5886fac5e0971f483df93668a8f3c638d8312a490655b869a93d569154",
+    "src/tot/data/crosswords/mini0505_0_100_5.json": "ed0d5c5110b8864a2b8629a615762d0068150ea29a82f6c2e455c9676e01b0c6"
+  },
+  "notebook_cell_sha256": {
+    "4": "0516c4a3878600a60b39419cbba64d303494fb5bde5ee19789a374fd391c1d32",
+    "5": "e34b0101fca6204386ebe96ada25caa92672686faaf7b94378883c4187c35426",
+    "7": "b4aca07d36a91cbd0d233b9d8fa97f235987150013df5d775296b214e52443a3",
+    "8": "783cba1ed5c6ae804ee485977010f94731e4fc4575ece2b0a8a76b798dae9710"
+  },
+  "dataset_mapping": {
+    "local_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "upstream_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95
+    ]
+  },
+  "config": {
+    "AZURE_OPENAI_ENDPOINT": "https://aicc5102-project-lab-resource.cognitiveservices.azure.com/",
+    "AZURE_OPENAI_DEPLOYMENT": "gpt-6-luna-2",
+    "AZURE_OPENAI_API_VERSION": "2024-12-01-preview"
+  },
+  "executable_settings": {
+    "proposal_n": 8,
+    "value_n": 1,
+    "time_limit_visited_states": 100,
+    "max_per_state": 3,
+    "depth_condition": "env.steps < 10",
+    "prune": true,
+    "cross_puzzle_cache": true,
+    "max_api_requests_per_puzzle": null
+  },
+  "upstream_model_defaults": {
+    "model": "gpt-4",
+    "temperature": 0.7,
+    "max_tokens": 1000,
+    "stop": null
+  },
+  "azure_adaptations": {
+    "model": "gpt-6-luna-2",
+    "temperature": "omitted; unsupported by this deployment in saved Game24 v4 evidence",
+    "token_cap": "Explicit token cap omitted; provider/model defaults apply. This differs from upstream max_tokens=1000.",
+    "n": "native, unsplit",
+    "stop": "explicit null, matching upstream None",
+    "sdk_retries": 0,
+    "sdk_timeout_seconds": 120,
+    "failure_policy": "isolated operational/response failures end one puzzle; authentication and unsupported parameters stop batch"
+  },
+  "reporting": "Pinned DFS logs visited states but returns no board. Paper-described deepest visited state (first tie) is derived separately; oracle maximum r_word is separate.",
+  "reference_policy": "Upstream env.step computes reference rewards/done; DFS ignores done/reward for decisions but logs rewards. References never enter prompts, proposal parsing, pruning, or action ranking."
+}

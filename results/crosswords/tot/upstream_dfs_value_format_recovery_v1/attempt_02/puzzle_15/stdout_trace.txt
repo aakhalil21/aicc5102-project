@@ -1,0 +1,910 @@
+call gpt
+[('h4. navel', 8), ('v1. kiang', 8), ('v4. armed', 7.5), ('h5. glede', 4.5), ('h2. intro', 4.0), ('h3. shame', 4.0), ('v2. inner', 4.0), ('h1. willy', 1.4000000000000001), ('h3. stain', 1.2), ('h3. odium', 0.9), ('h2. proem', 0.8), ('v5. brine', 0.7999999999999999), ('v2. intra', 0.5), ('v3. fumes', 0.5), ('v3. smoke', 0.5), ('h1. kraut', 0.5), ('v5. souse', 0.5), ('h2. entry', 0.4), ('h5. gleed', 0.4), ('v3. cloud', 0.4), ('h2. hello', 0.30000000000000004), ('v3. motes', 0.2), ('v1. kyang', 0.2), ('v3. choke', 0.2), ('h5. glead', 0.2), ('h1. franz', 0.2), ('h1. konig', 0.1), ('v5. upset', 0.1), ('v5. rouse', 0.1), ('v2. renal', 0.1), ('v5. roils', 0.1), ('v5. spoil', 0.1), ('h1. ruler', 0.1), ('v2. ulnar', 0.1)]
+0
+['h4. navel']
+Current Board:
+_____
+_____
+_____
+NAVEL
+_____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+--------------
+
+call gpt
+[('v1. kiang', 7.5), ('v4. armed', 6.5), ('h5. glede', 6.0), ('h2. intro', 4.5), ('h3. shame', 2.6), ('v3. stive', 1.0999999999999999), ('h2. proem', 0.6000000000000001), ('h1. willy', 0.6000000000000001), ('h3. stain', 0.5), ('v2. ulnar', 0.5), ('v2. ental', 0.5), ('v2. intra', 0.5), ('v2. entad', 0.5), ('h1. kraut', 0.4), ('v2. renal', 0.4), ('h3. ablot', 0.2), ('h5. gleed', 0.2), ('v1. kyang', 0.2), ('v2. endad', 0.2), ('v5. brine', 0.2), ('h3. odium', 0.2), ('v2. endal', 0.2), ('h1. franz', 0.1), ('v3. choke', 0.1), ('v3. brood', 0.1), ('v5. upset', 0.1), ('h1. karli', 0.1), ('h1. kesar', 0.1), ('v5. roile', 0.1)]
+1
+['h4. navel', 'v1. kiang']
+Current Board:
+K____
+I____
+A____
+NAVEL
+G____
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 0, 'env_step': 1, 'actions': ['h4. navel'], 'info': {'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}, 'count': {'sure': 1, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('v4. armed', 6.5), ('h2. intro', 6.0), ('h5. glede', 4.2), ('v3. stive', 1.9000000000000001), ('v2. ental', 1.5), ('h1. kesar', 0.8), ('v2. endal', 0.7999999999999999), ('h5. gleed', 0.7), ('h1. kraut', 0.4), ('v2. entad', 0.4), ('h3. abash', 0.30000000000000004), ('h2. inset', 0.2), ('h3. odium', 0.2), ('v5. brine', 0.2), ('v5. roile', 0.2), ('v2. renal', 0.1), ('h1. konig', 0.1), ('v5. royle', 0.1)]
+2
+['h4. navel', 'v1. kiang', 'v4. armed']
+Current Board:
+K__A_
+I__R_
+A__M_
+NAVEL
+G__D_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 1, 'env_step': 2, 'actions': ['h4. navel', 'v1. kiang'], 'info': {'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}, 'count': {'sure': 2, 'maybe': 0, 'impossible': 0}}
+--------------
+
+call gpt
+[('h2. intro', 6.0), ('h5. glede', 4.0), ('v3. stive', 1.2), ('h3. odium', 0.8), ('h3. shame', 0.7000000000000001), ('v5. brine', 0.5), ('h5. gleed', 0.5), ('v2. ental', 0.5), ('h1. kraut', 0.4), ('v5. roile', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('v2. mesal', 0.2), ('h1. kesar', 0.2), ('v2. endad', 0.2), ('h1. kisar', 0.2), ('v2. innal', 0.2), ('v2. inner', 0.2), ('h1. konig', 0.1), ('v2. renal', 0.1), ('v3. hover', 0.1), ('v3. steam', 0.1), ('v5. upset', 0.1), ('h5. glead', 0.1), ('v3. smoke', 0.1), ('v5. chafe', 0.1)]
+3
+['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+G__D_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 2, 'env_step': 3, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed'], 'info': {'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}, 'count': {'sure': 5, 'maybe': 1, 'impossible': 0}}
+--------------
+
+call gpt
+[('h5. glede', 6.5), ('v2. ental', 3.5), ('v3. stive', 3.4000000000000004), ('h3. atimy', 2.0), ('h1. kesar', 1.5), ('v5. royle', 1.0), ('h3. odium', 0.6), ('v2. endal', 0.5), ('v5. roile', 0.30000000000000004), ('h3. shame', 0.30000000000000004), ('h5. gleed', 0.2), ('v2. entad', 0.2), ('h3. asham', 0.1), ('h3. abomb', 0.1)]
+4
+['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 3, 'env_step': 4, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro'], 'info': {'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}, 'count': {'sure': 7, 'maybe': 2, 'impossible': 0}}
+--------------
+
+call gpt
+[('v3. stive', 4.0), ('h3. shame', 2.4), ('v2. ental', 2.0), ('h1. kesar', 1.8), ('h3. odium', 1.4), ('v5. royle', 0.9), ('h3. atimy', 0.7), ('v2. entad', 0.5), ('h1. kraut', 0.4), ('v2. endal', 0.4), ('h3. stain', 0.4), ('v5. roile', 0.30000000000000004), ('v5. soule', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('h1. willy', 0.2), ('v2. inner', 0.2), ('v5. souse', 0.1)]
+5
+['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 4, 'env_step': 5, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede'], 'info': {'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}, 'count': {'sure': 7, 'maybe': 1, 'impossible': 0}}
+--------------
+
+6
+['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+7
+['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'h1. kesar']
+Current Board:
+KESAR
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+8
+['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GL_D_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+9
+['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+G_ED_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+10
+['h4. navel', 'v1. kiang', 'v4. armed', 'h5. glede']
+Current Board:
+K__A_
+I__R_
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+11
+['h4. navel', 'v1. kiang', 'v4. armed', 'v3. stive']
+Current Board:
+K_SA_
+I_TR_
+A_IM_
+NAVEL
+G_ED_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+12
+['h4. navel', 'v1. kiang', 'h2. intro']
+Current Board:
+K____
+INTRO
+A____
+NAVEL
+G____
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt
+[('v4. armed', 8), ('h5. glede', 3.9), ('v3. stive', 3.4), ('v2. ental', 2.7), ('h1. kesar', 1.7000000000000002), ('h3. atimy', 1.0), ('v5. royle', 0.6000000000000001), ('v2. endal', 0.5), ('h5. gleed', 0.5), ('h3. ablot', 0.5), ('v2. intra', 0.5), ('h3. shame', 0.2), ('v5. roile', 0.2), ('v2. entad', 0.2), ('h3. odium', 0.1), ('v5. roils', 0.1), ('h1. kisar', 0.1), ('v5. soule', 0.1), ('h1. kraut', 0.1)]
+13
+['h4. navel', 'v1. kiang', 'h2. intro', 'v4. armed']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+G__D_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('h5. glede', 6.5), ('v2. ental', 3.5), ('v3. stive', 3.4000000000000004), ('h3. atimy', 2.0), ('h1. kesar', 1.5), ('v5. royle', 1.0), ('h3. odium', 0.6), ('v2. endal', 0.5), ('v5. roile', 0.30000000000000004), ('h3. shame', 0.30000000000000004), ('h5. gleed', 0.2), ('v2. entad', 0.2), ('h3. asham', 0.1), ('h3. abomb', 0.1)]
+14
+['h4. navel', 'v1. kiang', 'h2. intro', 'v4. armed', 'h5. glede']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('v3. stive', 4.0), ('h3. shame', 2.4), ('v2. ental', 2.0), ('h1. kesar', 1.8), ('h3. odium', 1.4), ('v5. royle', 0.9), ('h3. atimy', 0.7), ('v2. entad', 0.5), ('h1. kraut', 0.4), ('v2. endal', 0.4), ('h3. stain', 0.4), ('v5. roile', 0.30000000000000004), ('v5. soule', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('h1. willy', 0.2), ('v2. inner', 0.2), ('v5. souse', 0.1)]
+15
+['h4. navel', 'v1. kiang', 'h2. intro', 'v4. armed', 'h5. glede', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+16
+['h4. navel', 'v1. kiang', 'h2. intro', 'v4. armed', 'h5. glede', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+17
+['h4. navel', 'v1. kiang', 'h2. intro', 'v4. armed', 'h5. glede', 'h1. kesar']
+Current Board:
+KESAR
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+18
+['h4. navel', 'v1. kiang', 'h2. intro', 'v4. armed', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GL_D_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+19
+['h4. navel', 'v1. kiang', 'h2. intro', 'v4. armed', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+G_ED_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+20
+['h4. navel', 'v1. kiang', 'h2. intro', 'h5. glede']
+Current Board:
+K____
+INTRO
+A____
+NAVEL
+GLEDE
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt
+[('v4. armed', 8), ('v2. ental', 5.0), ('v3. stive', 4.0), ('h1. kesar', 2.0), ('h3. atimy', 1.7), ('v5. royle', 0.8999999999999999), ('v5. roile', 0.30000000000000004), ('h3. ablot', 0.1)]
+21
+['h4. navel', 'v1. kiang', 'h2. intro', 'h5. glede', 'v4. armed']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('v3. stive', 4.0), ('h3. shame', 2.4), ('v2. ental', 2.0), ('h1. kesar', 1.8), ('h3. odium', 1.4), ('v5. royle', 0.9), ('h3. atimy', 0.7), ('v2. entad', 0.5), ('h1. kraut', 0.4), ('v2. endal', 0.4), ('h3. stain', 0.4), ('v5. roile', 0.30000000000000004), ('v5. soule', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('h1. willy', 0.2), ('v2. inner', 0.2), ('v5. souse', 0.1)]
+22
+['h4. navel', 'v1. kiang', 'h2. intro', 'h5. glede', 'v4. armed', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+23
+['h4. navel', 'v1. kiang', 'h2. intro', 'h5. glede', 'v4. armed', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+24
+['h4. navel', 'v1. kiang', 'h2. intro', 'h5. glede', 'v4. armed', 'h1. kesar']
+Current Board:
+KESAR
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+25
+['h4. navel', 'v1. kiang', 'h2. intro', 'h5. glede', 'v2. ental']
+Current Board:
+KE___
+INTRO
+AT___
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+26
+['h4. navel', 'v1. kiang', 'h2. intro', 'h5. glede', 'v3. stive']
+Current Board:
+K_S__
+INTRO
+A_I__
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+27
+['h4. navel', 'v1. kiang', 'h2. intro', 'v3. stive']
+Current Board:
+K_S__
+INTRO
+A_I__
+NAVEL
+G_E__
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+28
+['h4. navel', 'v1. kiang', 'h5. glede']
+Current Board:
+K____
+I____
+A____
+NAVEL
+GLEDE
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+29
+['h4. navel', 'v4. armed']
+Current Board:
+___A_
+___R_
+___M_
+NAVEL
+___D_
+
+{'r_letter': 0.36, 'r_word': 0.2, 'r_game': False}
+{'sure': 2, 'maybe': 0, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt
+[('v1. kiang', 7.0), ('h5. glede', 5.0), ('h2. intro', 4.5), ('h3. shame', 4.5), ('h1. kraut', 0.8999999999999999), ('v2. ulnar', 0.7), ('v2. entad', 0.6000000000000001), ('v3. stive', 0.5), ('h2. entry', 0.4), ('v2. inner', 0.30000000000000004), ('v5. brine', 0.30000000000000004), ('h3. odium', 0.2), ('v2. ental', 0.2), ('h2. blurb', 0.2), ('h1. kesar', 0.1), ('v5. roile', 0.1), ('v3. steam', 0.1), ('v3. motes', 0.1), ('v3. clogs', 0.1), ('v3. fumes', 0.1), ('v5. anger', 0.1), ('v5. galls', 0.1), ('h1. willy', 0.1), ('h1. franz', 0.1), ('v5. chafe', 0.1), ('v2. intra', 0.1), ('v3. stave', 0.1), ('v5. souse', 0.1), ('v5. rouse', 0.1)]
+30
+['h4. navel', 'v4. armed', 'v1. kiang']
+Current Board:
+K__A_
+I__R_
+A__M_
+NAVEL
+G__D_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 5, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('h2. intro', 6.0), ('h5. glede', 4.0), ('v3. stive', 1.2), ('h3. odium', 0.8), ('h3. shame', 0.7000000000000001), ('v5. brine', 0.5), ('h5. gleed', 0.5), ('v2. ental', 0.5), ('h1. kraut', 0.4), ('v5. roile', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('v2. mesal', 0.2), ('h1. kesar', 0.2), ('v2. endad', 0.2), ('h1. kisar', 0.2), ('v2. innal', 0.2), ('v2. inner', 0.2), ('h1. konig', 0.1), ('v2. renal', 0.1), ('v3. hover', 0.1), ('v3. steam', 0.1), ('v5. upset', 0.1), ('h5. glead', 0.1), ('v3. smoke', 0.1), ('v5. chafe', 0.1)]
+31
+['h4. navel', 'v4. armed', 'v1. kiang', 'h2. intro']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+G__D_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('h5. glede', 6.5), ('v2. ental', 3.5), ('v3. stive', 3.4000000000000004), ('h3. atimy', 2.0), ('h1. kesar', 1.5), ('v5. royle', 1.0), ('h3. odium', 0.6), ('v2. endal', 0.5), ('v5. roile', 0.30000000000000004), ('h3. shame', 0.30000000000000004), ('h5. gleed', 0.2), ('v2. entad', 0.2), ('h3. asham', 0.1), ('h3. abomb', 0.1)]
+32
+['h4. navel', 'v4. armed', 'v1. kiang', 'h2. intro', 'h5. glede']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('v3. stive', 4.0), ('h3. shame', 2.4), ('v2. ental', 2.0), ('h1. kesar', 1.8), ('h3. odium', 1.4), ('v5. royle', 0.9), ('h3. atimy', 0.7), ('v2. entad', 0.5), ('h1. kraut', 0.4), ('v2. endal', 0.4), ('h3. stain', 0.4), ('v5. roile', 0.30000000000000004), ('v5. soule', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('h1. willy', 0.2), ('v2. inner', 0.2), ('v5. souse', 0.1)]
+33
+['h4. navel', 'v4. armed', 'v1. kiang', 'h2. intro', 'h5. glede', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+34
+['h4. navel', 'v4. armed', 'v1. kiang', 'h2. intro', 'h5. glede', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+35
+['h4. navel', 'v4. armed', 'v1. kiang', 'h2. intro', 'h5. glede', 'h1. kesar']
+Current Board:
+KESAR
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+36
+['h4. navel', 'v4. armed', 'v1. kiang', 'h2. intro', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GL_D_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+37
+['h4. navel', 'v4. armed', 'v1. kiang', 'h2. intro', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+G_ED_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+38
+['h4. navel', 'v4. armed', 'v1. kiang', 'h5. glede']
+Current Board:
+K__A_
+I__R_
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+39
+['h4. navel', 'v4. armed', 'v1. kiang', 'v3. stive']
+Current Board:
+K_SA_
+I_TR_
+A_IM_
+NAVEL
+G_ED_
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+40
+['h4. navel', 'v4. armed', 'h5. glede']
+Current Board:
+___A_
+___R_
+___M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+41
+['h4. navel', 'v4. armed', 'h2. intro']
+Current Board:
+___A_
+INTRO
+___M_
+NAVEL
+___D_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt
+[('v1. kiang', 7), ('h5. glede', 4.5), ('h3. shame', 3.0), ('v3. stive', 2.6), ('v2. entad', 1.5), ('h1. kesar', 0.8), ('v2. endal', 0.5), ('h3. atimy', 0.5), ('v2. ental', 0.5), ('v5. royle', 0.4), ('h1. cesar', 0.2), ('h1. bread', 0.2), ('v5. roils', 0.2), ('h1. kraut', 0.2), ('h3. odium', 0.2), ('v2. inner', 0.2), ('v5. souse', 0.2), ('v5. soule', 0.1), ('h1. willy', 0.1), ('h1. ruler', 0.1)]
+42
+['h4. navel', 'v4. armed', 'h2. intro', 'v1. kiang']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+G__D_
+
+{'r_letter': 0.64, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('h5. glede', 6.5), ('v2. ental', 3.5), ('v3. stive', 3.4000000000000004), ('h3. atimy', 2.0), ('h1. kesar', 1.5), ('v5. royle', 1.0), ('h3. odium', 0.6), ('v2. endal', 0.5), ('v5. roile', 0.30000000000000004), ('h3. shame', 0.30000000000000004), ('h5. gleed', 0.2), ('v2. entad', 0.2), ('h3. asham', 0.1), ('h3. abomb', 0.1)]
+43
+['h4. navel', 'v4. armed', 'h2. intro', 'v1. kiang', 'h5. glede']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('v3. stive', 4.0), ('h3. shame', 2.4), ('v2. ental', 2.0), ('h1. kesar', 1.8), ('h3. odium', 1.4), ('v5. royle', 0.9), ('h3. atimy', 0.7), ('v2. entad', 0.5), ('h1. kraut', 0.4), ('v2. endal', 0.4), ('h3. stain', 0.4), ('v5. roile', 0.30000000000000004), ('v5. soule', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('h1. willy', 0.2), ('v2. inner', 0.2), ('v5. souse', 0.1)]
+44
+['h4. navel', 'v4. armed', 'h2. intro', 'v1. kiang', 'h5. glede', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+45
+['h4. navel', 'v4. armed', 'h2. intro', 'v1. kiang', 'h5. glede', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+46
+['h4. navel', 'v4. armed', 'h2. intro', 'v1. kiang', 'h5. glede', 'h1. kesar']
+Current Board:
+KESAR
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+47
+['h4. navel', 'v4. armed', 'h2. intro', 'v1. kiang', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GL_D_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+48
+['h4. navel', 'v4. armed', 'h2. intro', 'v1. kiang', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+G_ED_
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 6, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+49
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede']
+Current Board:
+___A_
+INTRO
+___M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt
+[('v1. kiang', 7.0), ('h3. shame', 3.5), ('v3. stive', 3.4000000000000004), ('v2. ental', 1.5), ('v5. roile', 1.2999999999999998), ('h1. kesar', 1.0), ('v2. endal', 0.7), ('v2. inner', 0.5), ('h3. odium', 0.4), ('v2. intra', 0.4), ('v5. royle', 0.30000000000000004), ('h1. cesar', 0.2), ('h1. willy', 0.2), ('h3. stain', 0.2), ('v5. soule', 0.2), ('h3. atimy', 0.2), ('h3. crime', 0.2), ('h1. kraut', 0.1), ('v5. souse', 0.1)]
+50
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v1. kiang']
+Current Board:
+K__A_
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 1, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+cache hit
+[('v3. stive', 4.0), ('h3. shame', 2.4), ('v2. ental', 2.0), ('h1. kesar', 1.8), ('h3. odium', 1.4), ('v5. royle', 0.9), ('h3. atimy', 0.7), ('v2. entad', 0.5), ('h1. kraut', 0.4), ('v2. endal', 0.4), ('h3. stain', 0.4), ('v5. roile', 0.30000000000000004), ('v5. soule', 0.30000000000000004), ('v2. intra', 0.30000000000000004), ('h1. willy', 0.2), ('v2. inner', 0.2), ('v5. souse', 0.1)]
+51
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v1. kiang', 'v3. stive']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+52
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v1. kiang', 'v2. ental']
+Current Board:
+KE_A_
+INTRO
+AT_M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+53
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v1. kiang', 'h1. kesar']
+Current Board:
+KESAR
+INTRO
+A__M_
+NAVEL
+GLEDE
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+54
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'h3. shame']
+Current Board:
+___A_
+INTRO
+SHAME
+NAVEL
+GLEDE
+
+{'r_letter': 0.68, 'r_word': 0.4, 'r_game': False}
+{'sure': 5, 'maybe': 0, 'impossible': 4}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+55
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive']
+Current Board:
+__SA_
+INTRO
+__IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.76, 'r_word': 0.5, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt
+[('v1. kiang', 8), ('v2. ental', 2.2), ('h1. kesar', 1.8), ('h3. crime', 1.0), ('h3. atimy', 1.0), ('h3. shame', 0.7), ('v5. roile', 0.6000000000000001), ('h3. odium', 0.4), ('v5. royle', 0.4), ('h3. stain', 0.2), ('v2. intra', 0.2), ('h1. willy', 0.2), ('h3. ablot', 0.2), ('v2. inner', 0.2), ('h1. kisar', 0.1), ('v2. innal', 0.1), ('v5. brine', 0.1)]
+56
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive', 'v1. kiang']
+Current Board:
+K_SA_
+INTRO
+A_IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+57
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive', 'v2. ental']
+Current Board:
+_ESA_
+INTRO
+_TIM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 0, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+58
+['h4. navel', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive', 'h1. kesar']
+Current Board:
+KESAR
+INTRO
+__IM_
+NAVEL
+GLEDE
+
+{'r_letter': 0.88, 'r_word': 0.6, 'r_game': False}
+{'sure': 7, 'maybe': 2, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+59
+['h4. navel', 'v4. armed', 'h2. intro', 'h3. shame']
+Current Board:
+___A_
+INTRO
+SHAME
+NAVEL
+___D_
+
+{'r_letter': 0.52, 'r_word': 0.3, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 2}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+60
+['h4. navel', 'h5. glede']
+Current Board:
+_____
+_____
+_____
+NAVEL
+GLEDE
+
+{'r_letter': 0.4, 'r_word': 0.2, 'r_game': False}
+{'sure': 4, 'maybe': 1, 'impossible': 1}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+61
+['v1. kiang']
+Current Board:
+K____
+I____
+A____
+N____
+G____
+
+{'r_letter': 0.2, 'r_word': 0.1, 'r_game': False}
+{'sure': 1, 'maybe': 0, 'impossible': 0}
+best {'total_step': 5, 'env_step': 6, 'actions': ['h4. navel', 'v1. kiang', 'v4. armed', 'h2. intro', 'h5. glede', 'v3. stive'], 'info': {'r_letter': 0.84, 'r_word': 0.6, 'r_game': False}, 'count': {'sure': 7, 'maybe': 0, 'impossible': 2}}
+--------------
+
+call gpt

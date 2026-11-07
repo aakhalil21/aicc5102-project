@@ -1,0 +1,315 @@
+{
+  "status": "complete",
+  "upstream_index": 922,
+  "project_id": 923,
+  "input": "5 5 8 10",
+  "ys": [
+    "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n\n",
+    "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n\n",
+    "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n\n",
+    "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \nPossible next steps:\n",
+    "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n8 / 2 = 4 (left: 4 6)\n"
+  ],
+  "search_info": {
+    "steps": [
+      {
+        "step": 0,
+        "x": "5 5 8 10",
+        "ys": [
+          ""
+        ],
+        "new_ys": [
+          "Possible next steps (using the same apparent filtering as the example):\n",
+          "\n",
+          "5 + 8 = 13 (left: 5 10 13)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n",
+          "5 + 10 = 15 (left: 5 8 15)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n",
+          "10 - 5 = 5 (left: 5 5 8)  \n",
+          "10 - 8 = 2 (left: 2 5 5)\n"
+        ],
+        "values": [
+          0.003,
+          20.0,
+          0.0,
+          0.0,
+          0.0,
+          20.0,
+          0.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n",
+          "Possible next steps (using the same apparent filtering as the example):\n",
+          "5 + 8 = 13 (left: 5 10 13)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n"
+        ]
+      },
+      {
+        "step": 1,
+        "x": "5 5 8 10",
+        "ys": [
+          "\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n",
+          "Possible next steps (using the same apparent filtering as the example):\n",
+          "5 + 8 = 13 (left: 5 10 13)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n"
+        ],
+        "new_ys": [
+          "\nPlease provide the numbers after the second “Input:” so I can list the possible next steps.\n",
+          "10 / 5 = 2 (left: 2 5 8)  \nInput: 2 5 8  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n2 + 5 = 7 (left: 7 8)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n2 + 8 = 10 (left: 5 10)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n8 / 2 = 4 (left: 4 5)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n2 * 8 = 16 (left: 5 16)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n8 - 2 = 6 (left: 5 6)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 + 8 = 13 (left: 2 13)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n8 - 5 = 3 (left: 2 3)\n",
+          "Possible next steps (using the same apparent filtering as the example):\nPlease provide the numbers for the second input, and I’ll list the possible next steps using the same filtering as the example.\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nInput: 5 10 13  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \n5 + 10 = 15 (left: 13 15)  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \n10 / 5 = 2 (left: 2 13)  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \n10 - 5 = 5 (left: 5 13)  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \n5 + 13 = 18 (left: 10 18)  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \n13 - 5 = 8 (left: 8 10)  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \n13 - 10 = 3 (left: 3 5)\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nInput: 3 5 10  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n3 + 5 = 8 (left: 8 10)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n3 * 5 = 15 (left: 10 15)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n5 - 3 = 2 (left: 2 10)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n10 + 3 = 13 (left: 5 13)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n10 - 3 = 7 (left: 5 7)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n10 + 5 = 15 (left: 3 15)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n10 / 5 = 2 (left: 2 3)  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \n10 - 5 = 5 (left: 3 5)\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          40.0,
+          0.0,
+          20.0,
+          0.001,
+          0.0,
+          0.0,
+          0,
+          0.002,
+          0.001,
+          0.003,
+          0.003,
+          40.0,
+          0.0,
+          0.002,
+          0.001,
+          0.0,
+          0,
+          0.0,
+          0.003,
+          40.0,
+          0,
+          0.001,
+          0.0,
+          0.001,
+          0.001,
+          0.001,
+          0.001,
+          0.0
+        ],
+        "select_new_ys": [
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \n",
+          "\nPlease provide the numbers after the second “Input:” so I can list the possible next steps.\n"
+        ]
+      },
+      {
+        "step": 2,
+        "x": "5 5 8 10",
+        "ys": [
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \n",
+          "\nPlease provide the numbers after the second “Input:” so I can list the possible next steps.\n"
+        ],
+        "new_ys": [
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \nA solution is:\n",
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n\n",
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n- \\(8 \\div 2 = 4\\) → left: \\(4, 8, 14\\)\n",
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n- \\(14 - 8 = 6\\) → left: \\(4, 6\\)\n",
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n- \\(4 \\times 6 = 24\\)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \nA winning continuation is:\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n8 ÷ 2 = 4 (left: 4, 6)  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n6 × 4 = 24\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \nA solution is:\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n14 − 8 = 6 → 8 ÷ 2 = 4 → 6 × 4 = **24**\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \nSo, **(14 − 8) × (8 ÷ 2) = 24**.\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nInput: 3 8  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \n3 + 8 = 11 (left: 11)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \n3 * 8 = 24 (left: 24)  \n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \n8 - 3 = 5 (left: 5)\n",
+          "\nPlease provide the numbers after the second “Input:” so I can list the possible next steps.\nThe second “Input:” doesn’t include any numbers. Please provide the numbers you want me to use.\n"
+        ],
+        "values": [
+          0.001,
+          40.0,
+          0,
+          0.0,
+          0.003,
+          0.003,
+          40.0,
+          20.0,
+          0,
+          0.003,
+          0.001,
+          40.0,
+          0.003,
+          0,
+          0.003,
+          0.003,
+          40.0,
+          0,
+          0.0,
+          0,
+          0.003
+        ],
+        "select_new_ys": [
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n"
+        ]
+      },
+      {
+        "step": 3,
+        "x": "5 5 8 10",
+        "ys": [
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n"
+        ],
+        "new_ys": [
+          "10 / 5 = 2 (left: 2 5 8)  \nPossible next steps:  \n\nWhat would you like me to do—find a solution, list all legal next steps, or help debug this output? As written, the list isn’t exhaustive: for example, \\(8+8=16\\) and \\(14\\times2=28\\) are also possible if those operations are allowed.\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\nIf this is the 24 game, a solution is:\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n**14 + 8 + 2 × (8 ÷ 8) = 24**\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\nThe listed next steps omit **8 ÷ 8 = 1**, which is the useful first move here.\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\nA solution is:\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n1. \\(14 - 8 = 6\\) → left: \\(2, 6, 8\\)\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n2. \\(8 \\div 2 = 4\\) → left: \\(4, 6\\)\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n3. \\(6 \\times 4 = 24\\)\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\nSo, \\((14 - 8) \\times (8 \\div 2) = 24\\).\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \nIf this is the 24 game, one solution is:\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n\\[\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n(14-8)\\times(8\\div2)=6\\times4=24.\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n\\]\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \nThe second `Input:` in your transcript is empty. Also, if the list is meant to include **all** legal first moves, it’s incomplete—for example, `8 + 8 = 16` and `14 × 8 = 112` are missing.\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \nPossible next steps:\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n2 + 6 = 8 (left: 8 8)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n6 / 2 = 3 (left: 3 8)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n6 - 2 = 4 (left: 4 8)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n2 * 6 = 12 (left: 8 12)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n2 + 8 = 10 (left: 6 10)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n8 / 2 = 4 (left: 4 6)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n8 - 2 = 6 (left: 6 6)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n2 * 8 = 16 (left: 6 16)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n6 + 8 = 14 (left: 2 14)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n8 - 6 = 2 (left: 2 2)\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \nIf results aren’t capped at 16, also: 6 * 8 = 48 (left: 2 48).\n"
+        ],
+        "values": [
+          0,
+          0,
+          40.0,
+          0,
+          0,
+          0,
+          0.001,
+          40.0,
+          20.0,
+          0.0,
+          0,
+          0,
+          0,
+          0,
+          40.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          40.0,
+          0.0,
+          20.0,
+          0.001,
+          0.0,
+          0.001,
+          40.0,
+          0.001,
+          0.001,
+          0.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "select_new_ys": [
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n\n\n",
+          "8 - 5 = 3 (left: 3 5 10)  \nPossible next steps:  \n\n\n",
+          "10 / 5 = 2 (left: 2 5 8)  \n5 - 2 = 3 (left: 3 8)  \nPossible next steps:  \n\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \nPossible next steps:\n",
+          "5 + 8 = 13 (left: 5 10 13)  \nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n8 / 2 = 4 (left: 4 6)\n"
+        ]
+      }
+    ]
+  },
+  "upstream_infos": [
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    }
+  ],
+  "upstream_avg": 0.0,
+  "upstream_any": false,
+  "secondary_exact_valid": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "secondary_avg": 0.0,
+  "secondary_any": false,
+  "request_count": 48,
+  "elapsed_seconds": 385.45366999995895
+}

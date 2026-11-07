@@ -1,0 +1,293 @@
+{
+  "status": "complete",
+  "upstream_index": 958,
+  "project_id": 959,
+  "input": "2 3 6 13",
+  "ys": [
+    "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n",
+    "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \nInput: 5 19  \n",
+    "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \nPossible next steps:  \n",
+    "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n\n",
+    "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \nInput: 6 18  \n"
+  ],
+  "search_info": {
+    "steps": [
+      {
+        "step": 0,
+        "x": "2 3 6 13",
+        "ys": [
+          ""
+        ],
+        "new_ys": [
+          "Possible next steps:\n",
+          "2 + 3 = 5 (left: 5 6 13)\n",
+          "3 - 2 = 1 (left: 1 6 13)\n",
+          "2 * 3 = 6 (left: 6 6 13)\n",
+          "2 + 6 = 8 (left: 3 8 13)\n",
+          "6 - 2 = 4 (left: 3 4 13)\n",
+          "2 * 6 = 12 (left: 3 12 13)\n",
+          "6 / 2 = 3 (left: 3 3 13)\n",
+          "2 + 13 = 15 (left: 3 6 15)\n",
+          "13 - 2 = 11 (left: 3 6 11)\n",
+          "3 + 6 = 9 (left: 2 9 13)\n",
+          "6 - 3 = 3 (left: 2 3 13)\n",
+          "3 * 6 = 18 (left: 2 13 18)\n",
+          "6 / 3 = 2 (left: 2 2 13)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n",
+          "13 - 3 = 10 (left: 2 6 10)\n",
+          "6 + 13 = 19 (left: 2 3 19)\n",
+          "13 - 6 = 7 (left: 2 3 7)\n"
+        ],
+        "values": [
+          0.003,
+          20.0,
+          0.0,
+          0.0,
+          20.0,
+          0.0,
+          0.0,
+          0.0,
+          20.0,
+          0.0,
+          0.0,
+          0.001,
+          0.0,
+          40.0,
+          40.0,
+          1.0,
+          60.0,
+          0.001
+        ],
+        "select_new_ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n",
+          "6 / 3 = 2 (left: 2 2 13)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n",
+          "2 + 6 = 8 (left: 3 8 13)\n"
+        ]
+      },
+      {
+        "step": 1,
+        "x": "2 3 6 13",
+        "ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n",
+          "6 / 3 = 2 (left: 2 2 13)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n",
+          "2 + 6 = 8 (left: 3 8 13)\n"
+        ],
+        "new_ys": [
+          "6 + 13 = 19 (left: 2 3 19)\nInput: 2 3 19  \n",
+          "6 + 13 = 19 (left: 2 3 19)\nPossible next steps:  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 19 = 21 (left: 3 21)  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n3 + 19 = 22 (left: 2 22)\n",
+          "6 / 3 = 2 (left: 2 2 13)\n13 + 2 = 15 (left: 2 15)\n",
+          "6 / 3 = 2 (left: 2 2 13)\n13 - 2 = 11 (left: 2 11)\n",
+          "3 + 13 = 16 (left: 2 6 16)\nPossible next steps:\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 6 = 8 (left: 8 16)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n6 + 16 = 22 (left: 2 22)\n",
+          "2 + 3 = 5 (left: 5 6 13)\nPossible next steps:\n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n6 - 5 = 1 (left: 1 13)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 - 5 = 8 (left: 6 8)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 6 = 19 (left: 5 19)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 - 6 = 7 (left: 5 7)\n",
+          "2 + 6 = 8 (left: 3 8 13)\nInput: 3 8 13  \n",
+          "2 + 6 = 8 (left: 3 8 13)\nPossible next steps:  \n",
+          "2 + 6 = 8 (left: 3 8 13)\n3 + 8 = 11 (left: 11 13)  \n",
+          "2 + 6 = 8 (left: 3 8 13)\n8 - 3 = 5 (left: 5 13)\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          40.0,
+          0.0,
+          20.0,
+          0.001,
+          0.0,
+          0.003,
+          20.0,
+          40.0,
+          20.0,
+          0.003,
+          40.0,
+          0.0,
+          40.0,
+          0,
+          40.0,
+          0.001,
+          0.003,
+          0.003,
+          40.0,
+          0.001
+        ],
+        "select_new_ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 6 = 19 (left: 5 19)\n"
+        ]
+      },
+      {
+        "step": 2,
+        "x": "2 3 6 13",
+        "ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 6 = 19 (left: 5 19)\n"
+        ],
+        "new_ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \n5 + 19 = 24 (left: 24)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\n6 + 18 = 24 (left: 24)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nInput: 11 13  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nPossible next steps:  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\n11 + 13 = 24 (left: 24)  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\n13 - 11 = 2 (left: 2)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\nInput: 6 18  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\nPossible next steps:  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\n6 + 18 = 24 (left: 24)  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\n18 / 6 = 3 (left: 3)  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\n18 - 6 = 12 (left: 12)  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 5 = 18 (left: 6 18)\n6 * 18 = 108 (left: 108)\n",
+          "2 + 3 = 5 (left: 5 6 13)\n13 + 6 = 19 (left: 5 19)\n19 − 5 = 14 (left: 14)\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          0.0,
+          0.003,
+          0.003,
+          0.0,
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nInput: 11 13  \n"
+        ]
+      },
+      {
+        "step": 3,
+        "x": "2 3 6 13",
+        "ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nInput: 11 13  \n"
+        ],
+        "new_ys": [
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \nInput: 5 19  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \nPossible next steps:  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \n5 + 19 = 24 (left: 24)  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \n19 - 5 = 14 (left: 14)\n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \nA solution is:\n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n\n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n1. \\(8 \\div 2 = 4\\) — left: \\(4, 8, 14\\)\n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n2. \\(14 - 8 = 6\\) — left: \\(4, 6\\)\n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n3. \\(4 \\times 6 = 24\\)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \nInput: 6 18  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \nPossible next steps:  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \n6 + 18 = 24 (left: 24)  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \n18 - 6 = 12 (left: 12)  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \n6 * 18 = 108 (left: 108)  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \n18 / 6 = 3 (left: 3)\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \nA solution is:\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n8 ÷ 2 = 4 (left: 4, 6)  \n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n4 × 6 = **24**\n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nInput: 11 13  \nInput: 11 13  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nInput: 11 13  \nPossible next steps:  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nInput: 11 13  \n11 + 13 = 24 (left: 24)  \n",
+          "2 + 3 = 5 (left: 5 6 13)\n5 + 6 = 11 (left: 11 13)\nInput: 11 13  \n13 - 11 = 2 (left: 2)\n"
+        ],
+        "values": [
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0,
+          0.003,
+          0,
+          0.0,
+          0,
+          0.003,
+          0.003,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0,
+          0.003,
+          20.0,
+          0,
+          0,
+          0.003,
+          0.003,
+          0.0,
+          0.0
+        ],
+        "select_new_ys": [
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nPossible next steps:  \n14 − 8 = 6 (left: 2, 6, 8)  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \nInput: 5 19  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nInput: 5 19  \nPossible next steps:  \n",
+          "6 + 13 = 19 (left: 2 3 19)\n2 + 3 = 5 (left: 5 19)  \nPossible next steps:  \n\n",
+          "3 + 13 = 16 (left: 2 6 16)\n2 + 16 = 18 (left: 6 18)\nInput: 6 18  \nInput: 6 18  \n"
+        ]
+      }
+    ]
+  },
+  "upstream_infos": [
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    },
+    {
+      "r": 0
+    }
+  ],
+  "upstream_avg": 0.0,
+  "upstream_any": false,
+  "secondary_exact_valid": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "secondary_avg": 0.0,
+  "secondary_any": false,
+  "request_count": 27,
+  "elapsed_seconds": 445.8118705000379
+}
