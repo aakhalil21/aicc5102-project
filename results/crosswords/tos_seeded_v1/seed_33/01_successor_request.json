@@ -1,0 +1,29 @@
+{
+  "experiment": "seeded-tos-v1",
+  "task": "crosswords",
+  "seed": 33,
+  "stage": "successor",
+  "manifest_sha256": "2335a3aa9d8861539ac18d6175a8922056fe28efc4cdc02055c9620b4dff7af3",
+  "azure_api_version": "2024-12-01-preview",
+  "azure_endpoint_sha256": "67e93970c0f33c0827e04b67d958a054e1ca58fd1ca2d5a1a5f7ec288715c0fd",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The task is a 5x5 mini crosswords. Given an input of possible answers to horizontal clues and vertical clues, come up with a successor state function written in python, where a state is a 2D array representing the current puzzle state (initially all None). The possible clues for each row and each column are given separately. Here is an example:\n\nhorizontal_answers = [\n        [\"tasks\", \"goals\", \"plans\", \"agend\", \"chores\", \"works\", \"deeds\", \"items\", \"lists\", \"brief\"],\n        [\"motor\", \"power\", \"drive\", \"diesel\", \"steam\", \"pumps\", \"crank\", \"gears\", \"turbn\", \"motor\"],\n        [\"grand\", \"artsy\", \"showy\", \"ornate\", \"fancy\", \"vain\", \"proud\", \"vogue\", \"swank\", \"luxus\"], \n        [\"venue\", \"salle\", \"forum\", \"atria\", \"lobby\", \"parls\", \"court\", \"malls\", \"mall\", \"lobby\"], \n        [\"jeer\", \"scoff\", \"sleer\", \"deris\", \"sneer\", \"scorn\", \"derid\", \"gibes\", \"gibed\", \"flout\"] \n]\n\nvertical_answers = [\n        [\"amass\", \"stack\", \"hoard\", \"pile\", \"store\", \"heaps\", \"massy\", \"gathe\", \"lumps\", \"mound\"],\n        [\"nilga\", \"goral\", \"eland\", \"lepus\", \"gazal\", \"kudu\", \"oryx\", \"gnu\", \"imps\", \"carb\"],\n        [\"scheme\", \"design\", \"ettle\", \"nettle\", \"sting\", \"wiles\", \"plans\", \"ideas\", \"plots\", \"cocks\"], \n        [\"spout\", \"nosle\", \"snout\", \"mouth\", \"nostr\", \"ports\", \"inlet\", \"vents\", \"outlt\", \"beaks\"], \n        [\"drier\", \"arid\", \"sere\", \"parch\", \"dryer\", \"wring\", \"drear\", \"sear\", \"pall\", \"lack\"]\n]"
+      }
+    ],
+    "seed": 33,
+    "n": 1
+  },
+  "sdk_max_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "omitted_parameters": [
+    "temperature",
+    "top_p",
+    "reasoning_effort",
+    "max_tokens",
+    "max_completion_tokens"
+  ]
+}

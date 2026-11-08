@@ -1,0 +1,26 @@
+{
+  "task": "game24",
+  "seed": 33,
+  "status": "PASS",
+  "selections": [
+    {
+      "stage": "successor",
+      "source_file": "01_successor_source.py",
+      "source_sha256": "f443c0e56f2ce442c06a9df2c23fe366e741b4bc02465a580d407b654ee13c49",
+      "entrypoint": "successors",
+      "parameter_roles": [
+        "state"
+      ]
+    },
+    {
+      "stage": "goal",
+      "source_file": "02_goal_source.py",
+      "source_sha256": "9517c09a4d0af555d1630cfdde77df7e35a59101a5f10d3138d792ee2b0cf2c6",
+      "entrypoint": "is_goal",
+      "parameter_roles": [
+        "state"
+      ]
+    }
+  ],
+  "reason": ""
+}

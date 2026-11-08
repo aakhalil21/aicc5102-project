@@ -1,0 +1,37 @@
+{
+  "experiment": "seeded-tos-v1",
+  "task": "crosswords",
+  "seed": 11,
+  "stage": "goal",
+  "manifest_sha256": "2335a3aa9d8861539ac18d6175a8922056fe28efc4cdc02055c9620b4dff7af3",
+  "azure_api_version": "2024-12-01-preview",
+  "azure_endpoint_sha256": "67e93970c0f33c0827e04b67d958a054e1ca58fd1ca2d5a1a5f7ec288715c0fd",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The task is a 5x5 mini crosswords. Given an input of possible answers to horizontal clues and vertical clues, come up with a successor state function written in python, where a state is a 2D array representing the current puzzle state (initially all None). The possible clues for each row and each column are given separately. Here is an example:\n\nhorizontal_answers = [\n        [\"tasks\", \"goals\", \"plans\", \"agend\", \"chores\", \"works\", \"deeds\", \"items\", \"lists\", \"brief\"],\n        [\"motor\", \"power\", \"drive\", \"diesel\", \"steam\", \"pumps\", \"crank\", \"gears\", \"turbn\", \"motor\"],\n        [\"grand\", \"artsy\", \"showy\", \"ornate\", \"fancy\", \"vain\", \"proud\", \"vogue\", \"swank\", \"luxus\"], \n        [\"venue\", \"salle\", \"forum\", \"atria\", \"lobby\", \"parls\", \"court\", \"malls\", \"mall\", \"lobby\"], \n        [\"jeer\", \"scoff\", \"sleer\", \"deris\", \"sneer\", \"scorn\", \"derid\", \"gibes\", \"gibed\", \"flout\"] \n]\n\nvertical_answers = [\n        [\"amass\", \"stack\", \"hoard\", \"pile\", \"store\", \"heaps\", \"massy\", \"gathe\", \"lumps\", \"mound\"],\n        [\"nilga\", \"goral\", \"eland\", \"lepus\", \"gazal\", \"kudu\", \"oryx\", \"gnu\", \"imps\", \"carb\"],\n        [\"scheme\", \"design\", \"ettle\", \"nettle\", \"sting\", \"wiles\", \"plans\", \"ideas\", \"plots\", \"cocks\"], \n        [\"spout\", \"nosle\", \"snout\", \"mouth\", \"nostr\", \"ports\", \"inlet\", \"vents\", \"outlt\", \"beaks\"], \n        [\"drier\", \"arid\", \"sere\", \"parch\", \"dryer\", \"wring\", \"drear\", \"sear\", \"pall\", \"lack\"]\n]"
+      },
+      {
+        "role": "assistant",
+        "content": "A successor can be formed by placing one candidate answer into any row or column, provided it matches the letters already in that line. The function below also checks that every row and column still has at least one compatible answer. It returns new states without modifying the input state; answers shorter or longer than five letters are ignored.\n\n```python\ndef successor(state, horizontal_answers, vertical_answers):\n    \"\"\"Return all valid states reachable by filling one row or column.\n\n    `state` is a 5x5 list of lists containing letters or None.\n    \"\"\"\n    size = 5\n\n    if len(state) != size or any(len(row) != size for row in state):\n        raise ValueError(\"state must be a 5x5 grid\")\n\n    def valid_words(words):\n        return [\n            word.lower()\n            for word in words\n            if isinstance(word, str) and len(word) == size\n        ]\n\n    rows = [valid_words(words) for words in horizontal_answers]\n    cols = [valid_words(words) for words in vertical_answers]\n\n    def matches(line, word):\n        return all(cell is None or cell == letter\n                   for cell, letter in zip(line, word))\n\n    def has_candidate(line, words):\n        return any(matches(line, word) for word in words)\n\n    def grid_is_viable(grid):\n        # Every row and column must still match at least one answer.\n        for r in range(size):\n            if not has_candidate(grid[r], rows[r]):\n                return False\n\n        for c in range(size):\n            column = [grid[r][c] for r in range(size)]\n            if not has_candidate(column, cols[c]):\n                return False\n\n        return True\n\n    if not grid_is_viable(state):\n        return []\n\n    successors = {}\n\n    def add_if_viable(child):\n        if child != state and grid_is_viable(child):\n            key = tuple(tuple(row) for row in child)\n            successors[key] = child\n\n    # Try placing an answer in each row.\n    for r in range(size):\n        for word in rows[r]:\n            if matches(state[r], word):\n                child = [row[:] for row in state]\n                child[r] = list(word)\n                add_if_viable(child)\n\n    # Try placing an answer in each column.\n    for c in range(size):\n        column = [state[r][c] for r in range(size)]\n        for word in cols[c]:\n            if matches(column, word):\n                child = [row[:] for row in state]\n                for r, letter in enumerate(word):\n                    child[r][c] = letter\n                add_if_viable(child)\n\n    return list(successors.values())\n```\n\nFor example, initialize the puzzle with:\n\n```python\nstate = [[None] * 5 for _ in range(5)]\nnext_states = successor(state, horizontal_answers, vertical_answers)\n```"
+      },
+      {
+        "role": "user",
+        "content": "Can you come up with a goal test function Come up with a goal test function ensuring that all cells are not None and that all words horizontally and vertically match at least one of the answers?"
+      }
+    ],
+    "seed": 11,
+    "n": 1
+  },
+  "sdk_max_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "omitted_parameters": [
+    "temperature",
+    "top_p",
+    "reasoning_effort",
+    "max_tokens",
+    "max_completion_tokens"
+  ]
+}

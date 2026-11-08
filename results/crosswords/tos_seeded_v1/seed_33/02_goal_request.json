@@ -1,0 +1,37 @@
+{
+  "experiment": "seeded-tos-v1",
+  "task": "crosswords",
+  "seed": 33,
+  "stage": "goal",
+  "manifest_sha256": "2335a3aa9d8861539ac18d6175a8922056fe28efc4cdc02055c9620b4dff7af3",
+  "azure_api_version": "2024-12-01-preview",
+  "azure_endpoint_sha256": "67e93970c0f33c0827e04b67d958a054e1ca58fd1ca2d5a1a5f7ec288715c0fd",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The task is a 5x5 mini crosswords. Given an input of possible answers to horizontal clues and vertical clues, come up with a successor state function written in python, where a state is a 2D array representing the current puzzle state (initially all None). The possible clues for each row and each column are given separately. Here is an example:\n\nhorizontal_answers = [\n        [\"tasks\", \"goals\", \"plans\", \"agend\", \"chores\", \"works\", \"deeds\", \"items\", \"lists\", \"brief\"],\n        [\"motor\", \"power\", \"drive\", \"diesel\", \"steam\", \"pumps\", \"crank\", \"gears\", \"turbn\", \"motor\"],\n        [\"grand\", \"artsy\", \"showy\", \"ornate\", \"fancy\", \"vain\", \"proud\", \"vogue\", \"swank\", \"luxus\"], \n        [\"venue\", \"salle\", \"forum\", \"atria\", \"lobby\", \"parls\", \"court\", \"malls\", \"mall\", \"lobby\"], \n        [\"jeer\", \"scoff\", \"sleer\", \"deris\", \"sneer\", \"scorn\", \"derid\", \"gibes\", \"gibed\", \"flout\"] \n]\n\nvertical_answers = [\n        [\"amass\", \"stack\", \"hoard\", \"pile\", \"store\", \"heaps\", \"massy\", \"gathe\", \"lumps\", \"mound\"],\n        [\"nilga\", \"goral\", \"eland\", \"lepus\", \"gazal\", \"kudu\", \"oryx\", \"gnu\", \"imps\", \"carb\"],\n        [\"scheme\", \"design\", \"ettle\", \"nettle\", \"sting\", \"wiles\", \"plans\", \"ideas\", \"plots\", \"cocks\"], \n        [\"spout\", \"nosle\", \"snout\", \"mouth\", \"nostr\", \"ports\", \"inlet\", \"vents\", \"outlt\", \"beaks\"], \n        [\"drier\", \"arid\", \"sere\", \"parch\", \"dryer\", \"wring\", \"drear\", \"sear\", \"pall\", \"lack\"]\n]"
+      },
+      {
+        "role": "assistant",
+        "content": "A successor function can choose the most constrained unfinished row or column, then create one next state for each answer that fits it. Since every row and column has five cells, answers of other lengths are ignored.\n\n```python\ndef successor_states(state, horizontal_answers, vertical_answers):\n    \"\"\"\n    Return all successor 5x5 states.\n\n    Each successor fills one unfinished row or column with a compatible\n    five-letter answer. Returns [] if the state is inconsistent or complete.\n    \"\"\"\n    n = 5\n\n    if len(state) != n or any(len(row) != n for row in state):\n        raise ValueError(\"state must be a 5x5 array\")\n    if len(horizontal_answers) != n or len(vertical_answers) != n:\n        raise ValueError(\"Provide five horizontal and five vertical answer lists\")\n\n    # Normalize to lowercase, discard answers that cannot fill a five-cell line,\n    # and remove duplicates while preserving order.\n    def clean(words):\n        return list(dict.fromkeys(\n            word.lower()\n            for word in words\n            if isinstance(word, str) and len(word) == n\n        ))\n\n    across = [clean(words) for words in horizontal_answers]\n    down = [clean(words) for words in vertical_answers]\n\n    def matching_answers(cells, words):\n        return [\n            word for word in words\n            if all(cell is None or str(cell).lower() == letter\n                   for cell, letter in zip(cells, word))\n        ]\n\n    # Gather viable candidates for each line.\n    lines = []\n    for r in range(n):\n        cells = state[r]\n        options = matching_answers(cells, across[r])\n        if not options:\n            return []\n        if any(cell is None for cell in cells):\n            lines.append((\"row\", r, options))\n\n    for c in range(n):\n        cells = [state[r][c] for r in range(n)]\n        options = matching_answers(cells, down[c])\n        if not options:\n            return []\n        if any(cell is None for cell in cells):\n            lines.append((\"column\", c, options))\n\n    if not lines:  # The grid is already complete.\n        return []\n\n    # Minimum-remaining-values heuristic: branch on the line with the fewest\n    # compatible answers.\n    kind, index, options = min(lines, key=lambda line: len(line[2]))\n\n    successors = []\n    seen = set()\n\n    for word in options:\n        child = [row[:] for row in state]\n\n        if kind == \"row\":\n            child[index] = list(word)\n        else:\n            for r, letter in enumerate(word):\n                child[r][index] = letter\n\n        # Forward-check: discard the child if any crossing line has no answer.\n        consistent = True\n        for r in range(n):\n            if not matching_answers(child[r], across[r]):\n                consistent = False\n                break\n\n        if consistent:\n            for c in range(n):\n                column = [child[r][c] for r in range(n)]\n                if not matching_answers(column, down[c]):\n                    consistent = False\n                    break\n\n        key = tuple(tuple(row) for row in child)\n        if consistent and key not in seen:\n            seen.add(key)\n            successors.append(child)\n\n    return successors\n```\n\nFor example, initialize the puzzle with:\n\n```python\nstate = [[None] * 5 for _ in range(5)]\nnext_states = successor_states(state, horizontal_answers, vertical_answers)\n```\n\nEach returned state fills one row or column; call the function again on a chosen state to continue the search."
+      },
+      {
+        "role": "user",
+        "content": "Can you come up with a goal test function Come up with a goal test function ensuring that all cells are not None and that all words horizontally and vertically match at least one of the answers?"
+      }
+    ],
+    "seed": 33,
+    "n": 1
+  },
+  "sdk_max_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "omitted_parameters": [
+    "temperature",
+    "top_p",
+    "reasoning_effort",
+    "max_tokens",
+    "max_completion_tokens"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "experiment": "seeded-tos-v1",
+  "task": "game24",
+  "seed": 11,
+  "stage": "successor",
+  "manifest_sha256": "869312d85aceeb0911aa6af5704598715caa2f542e32083d94028f40bb48da46",
+  "azure_api_version": "2024-12-01-preview",
+  "azure_endpoint_sha256": "67e93970c0f33c0827e04b67d958a054e1ca58fd1ca2d5a1a5f7ec288715c0fd",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The 24 Game is a mathematical card game in which the objective is to find a way to manipulate four integers so that the end result is 24. The game is played with a list of four numbers, and the player must use all four numbers exactly once, using any combination of addition, subtraction, multiplication, or division, to arrive at the number 24.\nIf a state is defined by a list of numbers (4 or less), how are successor states defined? Provide only the python code that returns a list of successor states for a state."
+      }
+    ],
+    "seed": 11,
+    "n": 1,
+    "max_completion_tokens": 4096
+  },
+  "sdk_max_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "omitted_parameters": [
+    "temperature",
+    "top_p",
+    "reasoning_effort",
+    "max_tokens"
+  ]
+}

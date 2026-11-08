@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "defects": [],
+  "findings": {
+    "[1, 1, 4, 6]": {
+      "input_unchanged": true,
+      "list_returned": true,
+      "successor_lengths_valid": true
+    },
+    "[0, 1]": {
+      "input_unchanged": true,
+      "list_returned": true,
+      "successor_lengths_valid": true
+    },
+    "[3, 3, 8, 8]": {
+      "input_unchanged": true,
+      "list_returned": true,
+      "successor_lengths_valid": true
+    },
+    "goal_24": true,
+    "goal_23": false,
+    "goal_24_with_extra": false
+  },
+  "note": "Controlled fixtures only; safe executable pairs remain eligible even when a semantic fixture fails"
+}

@@ -1,0 +1,37 @@
+{
+  "experiment": "seeded-tos-v1",
+  "task": "game24",
+  "seed": 22,
+  "stage": "goal",
+  "manifest_sha256": "869312d85aceeb0911aa6af5704598715caa2f542e32083d94028f40bb48da46",
+  "azure_api_version": "2024-12-01-preview",
+  "azure_endpoint_sha256": "67e93970c0f33c0827e04b67d958a054e1ca58fd1ca2d5a1a5f7ec288715c0fd",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The 24 Game is a mathematical card game in which the objective is to find a way to manipulate four integers so that the end result is 24. The game is played with a list of four numbers, and the player must use all four numbers exactly once, using any combination of addition, subtraction, multiplication, or division, to arrive at the number 24.\nIf a state is defined by a list of numbers (4 or less), how are successor states defined? Provide only the python code that returns a list of successor states for a state."
+      },
+      {
+        "role": "assistant",
+        "content": "from fractions import Fraction\n\ndef successors(state):\n    nums = [Fraction(x) for x in state]\n    result = []\n\n    for i in range(len(nums)):\n        for j in range(i + 1, len(nums)):\n            a, b = nums[i], nums[j]\n            remaining = [x for k, x in enumerate(nums) if k != i and k != j]\n            outcomes = [a + b, a * b, a - b, b - a]\n\n            if b != 0:\n                outcomes.append(a / b)\n            if a != 0:\n                outcomes.append(b / a)\n\n            for value in outcomes:\n                result.append(remaining + [value])\n\n    return result"
+      },
+      {
+        "role": "user",
+        "content": "Provide only the python code that tests whether a state is a goal state."
+      }
+    ],
+    "seed": 22,
+    "n": 1,
+    "max_completion_tokens": 4096
+  },
+  "sdk_max_retries": 0,
+  "sdk_timeout_seconds": 120,
+  "omitted_parameters": [
+    "temperature",
+    "top_p",
+    "reasoning_effort",
+    "max_tokens"
+  ]
+}

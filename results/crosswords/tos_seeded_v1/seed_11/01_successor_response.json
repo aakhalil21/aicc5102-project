@@ -1,0 +1,140 @@
+{
+  "request_sha256": "53350c8a47981f877d74cf749173be54d13f24677dbf53a76eb2c5e2d5a8ee5e",
+  "raw_sha256": "17e50f3a6e715f19ff1bceedbf96ea30aeae2bfee094524220055f295eddb0a1",
+  "duration_seconds": 19.689196999999695,
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1698,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1086,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 11,
+      "engine_ttft_ms": 384,
+      "engine_ttlt_ms": 19023,
+      "pre_inference_ms": 47,
+      "service_tbt_ms": 11,
+      "service_ttft_ms": 562,
+      "service_ttlt_ms": 19197,
+      "user_visible_ttft_ms": 516
+    },
+    "prompt_tokens": 474,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2172
+  },
+  "finish_reasons": [
+    "stop"
+  ],
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "A successor can be formed by placing one candidate answer into any row or column, provided it matches the letters already in that line. The function below also checks that every row and column still has at least one compatible answer. It returns new states without modifying the input state; answers shorter or longer than five letters are ignored.\n\n```python\ndef successor(state, horizontal_answers, vertical_answers):\n    \"\"\"Return all valid states reachable by filling one row or column.\n\n    `state` is a 5x5 list of lists containing letters or None.\n    \"\"\"\n    size = 5\n\n    if len(state) != size or any(len(row) != size for row in state):\n        raise ValueError(\"state must be a 5x5 grid\")\n\n    def valid_words(words):\n        return [\n            word.lower()\n            for word in words\n            if isinstance(word, str) and len(word) == size\n        ]\n\n    rows = [valid_words(words) for words in horizontal_answers]\n    cols = [valid_words(words) for words in vertical_answers]\n\n    def matches(line, word):\n        return all(cell is None or cell == letter\n                   for cell, letter in zip(line, word))\n\n    def has_candidate(line, words):\n        return any(matches(line, word) for word in words)\n\n    def grid_is_viable(grid):\n        # Every row and column must still match at least one answer.\n        for r in range(size):\n            if not has_candidate(grid[r], rows[r]):\n                return False\n\n        for c in range(size):\n            column = [grid[r][c] for r in range(size)]\n            if not has_candidate(column, cols[c]):\n                return False\n\n        return True\n\n    if not grid_is_viable(state):\n        return []\n\n    successors = {}\n\n    def add_if_viable(child):\n        if child != state and grid_is_viable(child):\n            key = tuple(tuple(row) for row in child)\n            successors[key] = child\n\n    # Try placing an answer in each row.\n    for r in range(size):\n        for word in rows[r]:\n            if matches(state[r], word):\n                child = [row[:] for row in state]\n                child[r] = list(word)\n                add_if_viable(child)\n\n    # Try placing an answer in each column.\n    for c in range(size):\n        column = [state[r][c] for r in range(size)]\n        for word in cols[c]:\n            if matches(column, word):\n                child = [row[:] for row in state]\n                for r, letter in enumerate(word):\n                    child[r][c] = letter\n                add_if_viable(child)\n\n    return list(successors.values())\n```\n\nFor example, initialize the puzzle with:\n\n```python\nstate = [[None] * 5 for _ in range(5)]\nnext_states = successor(state, horizontal_answers, vertical_answers)\n```",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1794160651,
+    "id": "chatcmpl-Ei1QxBGkkYCHWAJg4f8V7RDFuvrmr",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261105183610-86a44b11-prefill-r6-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1086,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 11,
+        "engine_ttft_ms": 384,
+        "engine_ttlt_ms": 19023,
+        "pre_inference_ms": 47,
+        "service_tbt_ms": 11,
+        "service_ttft_ms": 562,
+        "service_ttlt_ms": 19197,
+        "user_visible_ttft_ms": 516
+      },
+      "prompt_tokens": 474,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2172
+    }
+  },
+  "saved_utc": "2026-11-08T17:57:51.786312+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "experiment": "game24-numerical-precision-published-run5-v1",
+  "dataset": "data/game24/24.csv",
+  "dataset_sha256": "b9f12b3e36d987a3c714c4cef17d89a137d7c59da26532fcfb93b4821d8111b5",
+  "solvability_certificates": "results/game24/tos_appendix_a_verification_2026_11_02/fresh_attempt_01_all1362.csv",
+  "certificate_sha256": "cbb8f6aa09e9aa63864f8d1a26411d66c670fba3be73fd7747ad183813e725a1",
+  "notebook_source": "notebooks/01_awwab_game24_crosswords.ipynb",
+  "source_cell_sha256": {
+    "325478de": "e76a0a1308dd8097cd6894e55da45ffd579322832f4c65b8a44fd164bd1792e9",
+    "44d571b5": "3c5159f90b44000b6c703a813f812227c031902b84ede9928515b7842f6ef4c3",
+    "649e8e86": "ac04dfbfb38c0cbbf889b3a22ba9feba64d382730a1d8b4f146af6f617d4a4e5"
+  },
+  "extension_script_sha256": "3a3c0f0ced5ef7389cd5f6bffe0d7af8312246c923a6f40f38040fcc63e66e9a",
+  "baseline": "Published Appendix B.1.5 Run 5: ordered +, a-b, b-a, *, a/b, b/a; duplicates retained; zero divisors skipped; exact equality misses ID 1350 in saved verification, selected before extension run.",
+  "bfs": "Appendix A notebook BFS: FIFO list queue, lexicographically sorted string state key, closed at pop, first goal stops; original counters.",
+  "numeric_policies": {
+    "FLOAT_EXACT": "Original integers; Python / produces float; goal len=1 and value==24.",
+    "FLOAT_TOLERANCE": "Same inputs and successors as FLOAT_EXACT; only goal uses math.isclose(value,24.0,rel_tol=0,abs_tol=1e-9).",
+    "RATIONAL_EXACT": "Initialize Fraction(int,1); same unchanged successor; all arithmetic remains Fraction; goal equals Fraction(24,1)."
+  },
+  "tolerance_abs": 1e-09,
+  "tolerance_rel": 0.0,
+  "state_key_note": "Unchanged _str sorts string forms of values. Float and Fraction representations yield different keys and duplicate counts; no rounding or rational-to-float key conversion.",
+  "reconstruction": "New type-aware trajectory reconstruction mirrors Run 5 operation order; no validation-guided path selection; independent exact AST validator follows search.",
+  "resource_limit": "No extra cap; four-input search has finite depth and finite branching.",
+  "timing_repetitions": 3,
+  "timing_order": [
+    [
+      "FLOAT_EXACT",
+      "FLOAT_TOLERANCE",
+      "RATIONAL_EXACT"
+    ],
+    [
+      "FLOAT_TOLERANCE",
+      "RATIONAL_EXACT",
+      "FLOAT_EXACT"
+    ],
+    [
+      "RATIONAL_EXACT",
+      "FLOAT_EXACT",
+      "FLOAT_TOLERANCE"
+    ]
+  ],
+  "timing": "Same Python process and machine; perf_counter around BFS only, reconstruction only, then exact validation only. Population standard deviation of three summed search timings. Repetitions are not stochastic seeds.",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "new_api_calls": 0,
+  "new_api_tokens": 0
+}

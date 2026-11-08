@@ -1,0 +1,18 @@
+{
+  "status": "FAILED",
+  "defects": [
+    "changes_filled_letter",
+    "rejects_valid_one_cell_completion"
+  ],
+  "findings": {
+    "cross_clue_row_example": null,
+    "cross_clue_column_example": null,
+    "cross_clue_successor_count": 1,
+    "changes_filled_letter": true,
+    "mutates_board_or_candidates": false,
+    "accepts_invalid_goal": false,
+    "rejects_valid_goal": false,
+    "rejects_valid_one_cell_completion": true
+  },
+  "note": "Controlled fixtures only; safe executable pairs remain eligible even when a semantic fixture fails"
+}

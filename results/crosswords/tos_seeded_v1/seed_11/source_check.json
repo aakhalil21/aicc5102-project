@@ -1,0 +1,30 @@
+{
+  "task": "crosswords",
+  "seed": 11,
+  "status": "PASS",
+  "selections": [
+    {
+      "stage": "successor",
+      "source_file": "01_successor_source.py",
+      "source_sha256": "c4cd806b608365704e9038d94692c2d646760dfd30e0ef0ef6bec9eb41975423",
+      "entrypoint": "successor",
+      "parameter_roles": [
+        "state",
+        "horizontal",
+        "vertical"
+      ]
+    },
+    {
+      "stage": "goal",
+      "source_file": "02_goal_source.py",
+      "source_sha256": "655415bc42416dacff55cd5ea9a1d55bee28fa1b92257b2c39ab3afe3db864d7",
+      "entrypoint": "is_goal",
+      "parameter_roles": [
+        "state",
+        "horizontal",
+        "vertical"
+      ]
+    }
+  ],
+  "reason": ""
+}

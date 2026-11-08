@@ -1,0 +1,23 @@
+{
+  "seed": 22,
+  "source_sha256": "88560eebe0298a22e013b964cdc38f9f422742fc863a9dfbc72f42847211c3d1",
+  "cases": {
+    "[1, 1, 4, 6]": {
+      "input_unchanged": true,
+      "all_successors_one_legal_operation": true,
+      "successor_count": 36
+    },
+    "[0, 1]": {
+      "input_unchanged": true,
+      "all_successors_one_legal_operation": true,
+      "successor_count": 5
+    },
+    "[3, 3, 8, 8]": {
+      "input_unchanged": true,
+      "all_successors_one_legal_operation": true,
+      "successor_count": 36
+    },
+    "duplicate_pair_usable": true
+  },
+  "note": "Controlled one-step arithmetic/duplicate/zero-divisor checks; not a universal proof"
+}

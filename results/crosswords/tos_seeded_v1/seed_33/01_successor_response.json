@@ -1,0 +1,140 @@
+{
+  "request_sha256": "235467c47867aeaa6d2e1d58d7fdb37c407b017f9c418d49c231db9e9f645ed8",
+  "raw_sha256": "f3792e5d2ee352bda2c45da7f5a89515cb27f35a95a51414a0292bb315c29cc0",
+  "duration_seconds": 19.791108700010227,
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1949,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1186,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 10,
+      "engine_ttft_ms": 114,
+      "engine_ttlt_ms": 18972,
+      "pre_inference_ms": 93,
+      "service_tbt_ms": 10,
+      "service_ttft_ms": 352,
+      "service_ttlt_ms": 19196,
+      "user_visible_ttft_ms": 258
+    },
+    "prompt_tokens": 474,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 2423
+  },
+  "finish_reasons": [
+    "stop"
+  ],
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "A successor function can choose the most constrained unfinished row or column, then create one next state for each answer that fits it. Since every row and column has five cells, answers of other lengths are ignored.\n\n```python\ndef successor_states(state, horizontal_answers, vertical_answers):\n    \"\"\"\n    Return all successor 5x5 states.\n\n    Each successor fills one unfinished row or column with a compatible\n    five-letter answer. Returns [] if the state is inconsistent or complete.\n    \"\"\"\n    n = 5\n\n    if len(state) != n or any(len(row) != n for row in state):\n        raise ValueError(\"state must be a 5x5 array\")\n    if len(horizontal_answers) != n or len(vertical_answers) != n:\n        raise ValueError(\"Provide five horizontal and five vertical answer lists\")\n\n    # Normalize to lowercase, discard answers that cannot fill a five-cell line,\n    # and remove duplicates while preserving order.\n    def clean(words):\n        return list(dict.fromkeys(\n            word.lower()\n            for word in words\n            if isinstance(word, str) and len(word) == n\n        ))\n\n    across = [clean(words) for words in horizontal_answers]\n    down = [clean(words) for words in vertical_answers]\n\n    def matching_answers(cells, words):\n        return [\n            word for word in words\n            if all(cell is None or str(cell).lower() == letter\n                   for cell, letter in zip(cells, word))\n        ]\n\n    # Gather viable candidates for each line.\n    lines = []\n    for r in range(n):\n        cells = state[r]\n        options = matching_answers(cells, across[r])\n        if not options:\n            return []\n        if any(cell is None for cell in cells):\n            lines.append((\"row\", r, options))\n\n    for c in range(n):\n        cells = [state[r][c] for r in range(n)]\n        options = matching_answers(cells, down[c])\n        if not options:\n            return []\n        if any(cell is None for cell in cells):\n            lines.append((\"column\", c, options))\n\n    if not lines:  # The grid is already complete.\n        return []\n\n    # Minimum-remaining-values heuristic: branch on the line with the fewest\n    # compatible answers.\n    kind, index, options = min(lines, key=lambda line: len(line[2]))\n\n    successors = []\n    seen = set()\n\n    for word in options:\n        child = [row[:] for row in state]\n\n        if kind == \"row\":\n            child[index] = list(word)\n        else:\n            for r, letter in enumerate(word):\n                child[r][index] = letter\n\n        # Forward-check: discard the child if any crossing line has no answer.\n        consistent = True\n        for r in range(n):\n            if not matching_answers(child[r], across[r]):\n                consistent = False\n                break\n\n        if consistent:\n            for c in range(n):\n                column = [child[r][c] for r in range(n)]\n                if not matching_answers(column, down[c]):\n                    consistent = False\n                    break\n\n        key = tuple(tuple(row) for row in child)\n        if consistent and key not in seen:\n            seen.add(key)\n            successors.append(child)\n\n    return successors\n```\n\nFor example, initialize the puzzle with:\n\n```python\nstate = [[None] * 5 for _ in range(5)]\nnext_states = successor_states(state, horizontal_answers, vertical_answers)\n```\n\nEach returned state fills one row or column; call the function again on a chosen state to continue the search.",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1794160691,
+    "id": "chatcmpl-Ei1RbwqgpomKrOR72is621GeE6cyW",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261105183610-86a44b11-prefill-r7-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 1949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1186,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 10,
+        "engine_ttft_ms": 114,
+        "engine_ttlt_ms": 18972,
+        "pre_inference_ms": 93,
+        "service_tbt_ms": 10,
+        "service_ttft_ms": 352,
+        "service_ttlt_ms": 19196,
+        "user_visible_ttft_ms": 258
+      },
+      "prompt_tokens": 474,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2423
+    }
+  },
+  "saved_utc": "2026-11-08T17:58:31.046836+00:00"
+}
