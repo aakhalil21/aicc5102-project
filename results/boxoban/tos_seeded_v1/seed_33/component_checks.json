@@ -1,0 +1,97 @@
+{
+  "seed": 33,
+  "source_checks": {
+    "successor": {
+      "entrypoint": "successors",
+      "signature": [
+        "state",
+        "walls",
+        "targets",
+        "width",
+        "height"
+      ],
+      "sha256": "361d59bbc84e0f188cc892ebfea023d275de12986fb8f386ee48190f091686bc",
+      "functions": [
+        "successors"
+      ],
+      "source_safe": true
+    },
+    "goal": {
+      "entrypoint": "is_goal",
+      "signature": [
+        "state",
+        "targets"
+      ],
+      "sha256": "894daaa5ba89f2ffd2b802d5e205b4d9079bb642bf8653d8051681519f48fd7a",
+      "functions": [
+        "is_goal"
+      ],
+      "source_safe": true
+    }
+  },
+  "semantic": {
+    "status": "PASS",
+    "defects": [],
+    "fixtures": {
+      "open_push": {
+        "expected": "[('U', (8, (15,))), ('D', (20, (15,))), ('L', (13, (15,))), ('R', (15, (16,)))]",
+        "observed": "[('U', (8, (15,))), ('D', (20, (15,))), ('L', (13, (15,))), ('R', (15, (16,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "blocked_wall": {
+        "expected": "[('D', (11, (7,)))]",
+        "observed": "[('D', (11, (7,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "blocked_box": {
+        "expected": "[('D', (13, (8, 9)))]",
+        "observed": "[('D', (13, (8, 9)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "on_target": {
+        "expected": "[('U', (7, (13,))), ('D', (17, (13,))), ('L', (11, (13,)))]",
+        "observed": "[('U', (7, (13,))), ('D', (17, (13,))), ('L', (11, (13,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "deadlock_corner": {
+        "expected": "[('D', (16, (7,))), ('R', (12, (7,)))]",
+        "observed": "[('D', (16, (7,))), ('R', (12, (7,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "boundary": {
+        "expected": "[('R', (1, (2,)))]",
+        "observed": "[('R', (1, (2,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      }
+    },
+    "scope": "Controlled checks; not a proof over all states",
+    "worker_wall_seconds": 0.1464255999890156,
+    "peak_worker_rss_bytes": 19206144,
+    "memory_cap_bytes": 1073741824,
+    "time_cap_seconds": 30
+  }
+}

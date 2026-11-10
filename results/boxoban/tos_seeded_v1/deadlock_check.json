@@ -1,0 +1,75 @@
+{
+  "reference_semantic": {
+    "status": "PASS",
+    "defects": [],
+    "fixtures": {
+      "open_push": {
+        "expected": "[('U', (8, (15,))), ('D', (20, (15,))), ('L', (13, (15,))), ('R', (15, (16,)))]",
+        "observed": "[('U', (8, (15,))), ('D', (20, (15,))), ('L', (13, (15,))), ('R', (15, (16,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "blocked_wall": {
+        "expected": "[('D', (11, (7,)))]",
+        "observed": "[('D', (11, (7,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "blocked_box": {
+        "expected": "[('D', (13, (8, 9)))]",
+        "observed": "[('D', (13, (8, 9)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "on_target": {
+        "expected": "[('U', (7, (13,))), ('D', (17, (13,))), ('L', (11, (13,)))]",
+        "observed": "[('U', (7, (13,))), ('D', (17, (13,))), ('L', (11, (13,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "deadlock_corner": {
+        "expected": "[('D', (16, (7,))), ('R', (12, (7,)))]",
+        "observed": "[('D', (16, (7,))), ('R', (12, (7,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "boundary": {
+        "expected": "[('R', (1, (2,)))]",
+        "observed": "[('R', (1, (2,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      }
+    },
+    "scope": "Controlled checks; not a proof over all states"
+  },
+  "reference_deadlock_outcome": {
+    "status": "SEARCH_EXHAUSTED",
+    "expanded": 7,
+    "generated": 16,
+    "discovered": 7,
+    "search_seconds": 0.0001317000132985413,
+    "validation_seconds": 5.00003807246685e-07,
+    "worker_wall_seconds": 0.1407939000055194,
+    "peak_worker_rss_bytes": 19021824,
+    "memory_cap_bytes": 1073741824,
+    "time_cap_seconds": 5
+  }
+}

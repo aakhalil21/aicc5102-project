@@ -1,0 +1,28 @@
+{
+  "experiment": "boxoban-tos-seeded-v1",
+  "seed": 11,
+  "stage": "successor",
+  "manifest_sha256": "e031dc723b179514678229dc246682b6db7960baad0563befc77870e1e1de2ea",
+  "api_version": "2024-12-01-preview",
+  "endpoint_sha256": "67e93970c0f33c0827e04b67d958a054e1ca58fd1ca2d5a1a5f7ec288715c0fd",
+  "payload": {
+    "model": "gpt-6-luna-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Boxoban is a Sokoban box-pushing planning task. Generate a reusable successor-state function in Python, not a solver for a particular puzzle. A board has fixed width and height, fixed walls and targets represented as sets of integer cell indices r*width+c, and a dynamic state (player, boxes), where player is one integer cell index and boxes is a sorted tuple of integer cell indices. An action is exactly one player step in U, D, L, R order; it may push one adjacent box into the next free cell. No pulling. Walls and targets never change. Write def successors(state, walls, targets, width, height): returning a list of (action, new_state) pairs. Include every legal one-step action exactly once in U, D, L, R order. Do not add heuristic deadlock pruning, macro pushes, an external solver, or a complete search routine. Handle board boundaries, walls, boxes, and blocked pushes. Preserve the inputs. Provide only Python code."
+      }
+    ],
+    "seed": 11,
+    "n": 1,
+    "max_completion_tokens": 4096
+  },
+  "sdk_timeout_seconds": 120,
+  "sdk_max_retries": 0,
+  "omitted_parameters": [
+    "temperature",
+    "top_p",
+    "reasoning_effort",
+    "max_tokens"
+  ]
+}

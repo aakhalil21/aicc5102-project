@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "reference_semantic": {
+    "status": "PASS",
+    "defects": [],
+    "fixtures": {
+      "open_push": {
+        "expected": "[('U', (8, (15,))), ('D', (20, (15,))), ('L', (13, (15,))), ('R', (15, (16,)))]",
+        "observed": "[('U', (8, (15,))), ('D', (20, (15,))), ('L', (13, (15,))), ('R', (15, (16,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "blocked_wall": {
+        "expected": "[('D', (11, (7,)))]",
+        "observed": "[('D', (11, (7,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "blocked_box": {
+        "expected": "[('D', (13, (8, 9)))]",
+        "observed": "[('D', (13, (8, 9)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "on_target": {
+        "expected": "[('U', (7, (13,))), ('D', (17, (13,))), ('L', (11, (13,)))]",
+        "observed": "[('U', (7, (13,))), ('D', (17, (13,))), ('L', (11, (13,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      },
+      "boundary": {
+        "expected": "[('R', (1, (2,)))]",
+        "observed": "[('R', (1, (2,)))]",
+        "successor_multiset_matches": true,
+        "ordering_matches": true,
+        "duplicate_successors": false,
+        "goal_matches": true,
+        "input_unchanged": true
+      }
+    },
+    "scope": "Controlled checks; not a proof over all states"
+  },
+  "limit_fixtures": {
+    "state": {
+      "status": "STATE_LIMIT",
+      "expanded": 1,
+      "generated": 4,
+      "discovered": 1,
+      "search_seconds": 5.15999854542315e-05,
+      "validation_seconds": 5.00003807246685e-07,
+      "worker_wall_seconds": 0.14085179998073727,
+      "peak_worker_rss_bytes": 18993152,
+      "memory_cap_bytes": 1073741824,
+      "time_cap_seconds": 5
+    },
+    "wall": {
+      "status": "TIME_LIMIT",
+      "worker_wall_seconds": 0.21220190002350137,
+      "peak_worker_rss_bytes": 18878464,
+      "memory_cap_bytes": 1073741824,
+      "time_cap_seconds": 0.2
+    },
+    "memory": {
+      "status": "MEMORY_LIMIT",
+      "error_type": "MemoryError",
+      "worker_wall_seconds": 0.13773090002359822,
+      "peak_worker_rss_bytes": 19009536,
+      "memory_cap_bytes": 67108864,
+      "time_cap_seconds": 5
+    }
+  },
+  "three_unfiltered_training_levels": [
+    {
+      "id": "unfiltered/train/183.txt:211",
+      "board_sha256": "bd12cf3a0646a4e4c564ca257c659c686d6521974b1dc0362253f5f860f9dff9",
+      "result": {
+        "status": "VALID_SOLUTION",
+        "actions": [
+          "R",
+          "R",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "L",
+          "D",
+          "L",
+          "L",
+          "U",
+          "U",
+          "R"
+        ],
+        "expanded": 471,
+        "generated": 1256,
+        "discovered": 746,
+        "search_seconds": 0.006577799969818443,
+        "final_player": 22,
+        "final_boxes": [
+          11,
+          23,
+          24,
+          32
+        ],
+        "validation_seconds": 2.6600027922540903e-05,
+        "worker_wall_seconds": 0.14850810001371428,
+        "peak_worker_rss_bytes": 19075072,
+        "memory_cap_bytes": 1073741824,
+        "time_cap_seconds": 30
+      }
+    },
+    {
+      "id": "unfiltered/train/560.txt:620",
+      "board_sha256": "c2e9d229c9af1ea7d3ea290a0a13b4e976fa85b0175f16bef32fbaaf0290b3f0",
+      "result": {
+        "status": "VALID_SOLUTION",
+        "actions": [
+          "U",
+          "U",
+          "L",
+          "U",
+          "U",
+          "L",
+          "U",
+          "R",
+          "D",
+          "D",
+          "D",
+          "R",
+          "D",
+          "D",
+          "L",
+          "U",
+          "U",
+          "U",
+          "U",
+          "R",
+          "U"
+        ],
+        "expanded": 6135,
+        "generated": 15812,
+        "discovered": 7013,
+        "search_seconds": 0.0812100000330247,
+        "final_player": 38,
+        "final_boxes": [
+          26,
+          28,
+          37,
+          58
+        ],
+        "validation_seconds": 3.960001049563289e-05,
+        "worker_wall_seconds": 0.2191418000147678,
+        "peak_worker_rss_bytes": 20926464,
+        "memory_cap_bytes": 1073741824,
+        "time_cap_seconds": 30
+      }
+    },
+    {
+      "id": "unfiltered/train/418.txt:622",
+      "board_sha256": "170b51fd6c95bf84958e2767adf1e22c65191083bd98a5c193bf5268c0a311f5",
+      "result": {
+        "status": "STATE_LIMIT",
+        "expanded": 71436,
+        "generated": 215935,
+        "discovered": 100000,
+        "search_seconds": 1.086196899996139,
+        "validation_seconds": 1.3999524526298046e-06,
+        "worker_wall_seconds": 1.2273779000388458,
+        "peak_worker_rss_bytes": 44969984,
+        "memory_cap_bytes": 1073741824,
+        "time_cap_seconds": 30
+      }
+    }
+  ],
+  "limits_frozen_for_evaluation": {
+    "wall_seconds": 30,
+    "discovered_states": 100000,
+    "worker_process_memory_bytes": 1073741824
+  },
+  "note": "Windows Job Object hard memory cap plus process wall timer and in-BFS state cap; reference checks only, held-out boards not searched"
+}

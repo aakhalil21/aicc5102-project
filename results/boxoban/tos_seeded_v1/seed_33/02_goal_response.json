@@ -1,0 +1,140 @@
+{
+  "request_sha256": "30891aa1d757c63f0c87a146ebc7f910806bae1972105768c3d9f97f630da329",
+  "raw_sha256": "ff0cec43b37d43d18701e90998ce0af1cddf756a8f7ba2b9effe21fb67e3eaeb",
+  "duration_seconds": 2.8304186000023037,
+  "returned_model": "gpt-6-luna-2026-09-22",
+  "system_fingerprint": null,
+  "finish_reasons": [
+    "stop"
+  ],
+  "usage": {
+    "completion_tokens": 61,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 28,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "engine_tbt_ms": 7,
+      "engine_ttft_ms": 761,
+      "engine_ttlt_ms": 1203,
+      "pre_inference_ms": 95,
+      "service_tbt_ms": 8,
+      "service_ttft_ms": 1776,
+      "service_ttlt_ms": 2239,
+      "user_visible_ttft_ms": 1681
+    },
+    "prompt_tokens": 543,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 604
+  },
+  "body": {
+    "choices": [
+      {
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        },
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "annotations": [],
+          "content": "def is_goal(state, targets):\n    _, boxes = state\n    return all(box in targets for box in boxes)",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1794251446,
+    "id": "chatcmpl-EiP3ORVkywqtz1x2zN5mLfclCx9WA",
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261025045739-b42e0116-prefill-r8-dp0-prefill"
+    },
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 61,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 28,
+        "rejected_prediction_tokens": 0
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 7,
+        "engine_ttft_ms": 761,
+        "engine_ttlt_ms": 1203,
+        "pre_inference_ms": 95,
+        "service_tbt_ms": 8,
+        "service_ttft_ms": 1776,
+        "service_ttlt_ms": 2239,
+        "user_visible_ttft_ms": 1681
+      },
+      "prompt_tokens": 543,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 604
+    }
+  },
+  "saved_utc": "2026-11-09T19:10:48.809467+00:00"
+}
