@@ -1,0 +1,50 @@
+def generate_successors(state, rules):
+    def clause_is_satisfied(clause, assignment):
+        return any(literal in assignment for literal in clause)
+
+    def clause_is_false(clause, assignment):
+        return all(-literal in assignment for literal in clause)
+
+    if any(clause_is_false(clause, state) for clause in rules):
+        return []
+
+    unresolved = [
+        clause
+        for clause in rules
+        if not clause_is_satisfied(clause, state)
+    ]
+
+    if not unresolved:
+        return []
+
+    unit_variable = None
+    fallback_variable = None
+
+    for clause in unresolved:
+        unassigned = [
+            abs(literal)
+            for literal in clause
+            if literal not in state and -literal not in state
+        ]
+
+        if len(unassigned) == 1 and unit_variable is None:
+            unit_variable = unassigned[0]
+        if unassigned and fallback_variable is None:
+            fallback_variable = unassigned[0]
+
+    variable = unit_variable if unit_variable is not None else fallback_variable
+    if variable is None:
+        return []
+
+    children = []
+    seen = set()
+
+    for literal in (variable, -variable):
+        child = frozenset((*state, literal))
+        if child not in seen and not any(
+            clause_is_false(clause, child) for clause in rules
+        ):
+            children.append(child)
+            seen.add(child)
+
+    return children

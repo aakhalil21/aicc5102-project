@@ -1,0 +1,114 @@
+{
+  "request_seconds": 8.046705799999472,
+  "response": {
+    "id": "chatcmpl-EiRbPbZoJlFBwI3pKMW51fLEOvF2n",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "def generate_successors(state, rules):\n    def clause_is_satisfied(clause, assignment):\n        return any(literal in assignment for literal in clause)\n\n    def clause_is_false(clause, assignment):\n        return all(-literal in assignment for literal in clause)\n\n    if any(clause_is_false(clause, state) for clause in rules):\n        return []\n\n    unresolved = [\n        clause\n        for clause in rules\n        if not clause_is_satisfied(clause, state)\n    ]\n\n    if not unresolved:\n        return []\n\n    unit_variable = None\n    fallback_variable = None\n\n    for clause in unresolved:\n        unassigned = [\n            abs(literal)\n            for literal in clause\n            if literal not in state and -literal not in state\n        ]\n\n        if len(unassigned) == 1 and unit_variable is None:\n            unit_variable = unassigned[0]\n        if unassigned and fallback_variable is None:\n            fallback_variable = unassigned[0]\n\n    variable = unit_variable if unit_variable is not None else fallback_variable\n    if variable is None:\n        return []\n\n    children = []\n    seen = set()\n\n    for literal in (variable, -variable):\n        child = frozenset((*state, literal))\n        if child not in seen and not any(\n            clause_is_false(clause, child) for clause in rules\n        ):\n            children.append(child)\n            seen.add(child)\n\n    return children",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        },
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "protected_material_code": {
+            "detected": false,
+            "filtered": false
+          },
+          "protected_material_text": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "created": 1794261243,
+    "model": "gpt-6-luna-2026-09-22",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 814,
+      "prompt_tokens": 293,
+      "total_tokens": 1107,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "latency_checkpoint": {
+        "engine_tbt_ms": 8,
+        "engine_ttft_ms": 92,
+        "engine_ttlt_ms": 6353,
+        "pre_inference_ms": 63,
+        "service_tbt_ms": 8,
+        "service_ttft_ms": 542,
+        "service_ttlt_ms": 6793,
+        "user_visible_ttft_ms": 479
+      }
+    },
+    "prompt_filter_results": [
+      {
+        "prompt_index": 0,
+        "content_filter_results": {
+          "hate": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "jailbreak": {
+            "detected": false,
+            "filtered": false
+          },
+          "self_harm": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "sexual": {
+            "filtered": false,
+            "severity": "safe"
+          },
+          "violence": {
+            "filtered": false,
+            "severity": "safe"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "serving_pipereplica": "d20261028220628-dc9be15e-prefill-r8-dp0-prefill"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+def generate_successors(state, rules):
+    def clause_is_satisfied(clause, assignment):
+        return any(literal in assignment for literal in clause)
+
+    def clause_is_false(clause, assignment):
+        return all(-literal in assignment for literal in clause)
+
+    if any(clause_is_false(clause, state) for clause in rules):
+        return []
+
+    unresolved = [
+        clause for clause in rules
+        if not clause_is_satisfied(clause, state)
+    ]
+    if not unresolved:
+        return []
+
+    unit_variables = set()
+    candidate_variables = set()
+
+    for clause in unresolved:
+        unassigned = {
+            abs(literal)
+            for literal in clause
+            if literal not in state and -literal not in state
+        }
+        candidate_variables.update(unassigned)
+        if len(unassigned) == 1:
+            unit_variables.update(unassigned)
+
+    choices = unit_variables or candidate_variables
+    variable = min(choices)
+
+    successors = []
+    for literal in (variable, -variable):
+        child = state | {literal}
+        if not any(clause_is_false(clause, child) for clause in rules):
+            successors.append(child)
+
+    return successors

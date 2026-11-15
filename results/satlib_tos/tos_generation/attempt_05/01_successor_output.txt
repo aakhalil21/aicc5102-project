@@ -1,0 +1,34 @@
+def generate_successors(state, rules):
+    if any(all(-literal in state for literal in clause) for clause in rules):
+        return []
+
+    unresolved = [
+        clause for clause in rules
+        if not any(literal in state for literal in clause)
+    ]
+    if not unresolved:
+        return []
+
+    candidates = set()
+    unit_candidates = set()
+
+    for clause in unresolved:
+        unassigned = {
+            abs(literal)
+            for literal in clause
+            if literal not in state and -literal not in state
+        }
+        candidates.update(unassigned)
+        if len(unassigned) == 1:
+            unit_candidates.update(unassigned)
+
+    variable = min(unit_candidates or candidates)
+    children = []
+
+    for literal in (variable, -variable):
+        child = state | frozenset((literal,))
+        if not any(all(-item in child for item in clause) for clause in rules):
+            if child not in children:
+                children.append(child)
+
+    return children

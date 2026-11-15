@@ -1,0 +1,5 @@
+def is_goal(state, target):
+    if any(-literal in state for literal in state):
+        return False
+
+    return all(any(literal in state for literal in clause) for clause in target)

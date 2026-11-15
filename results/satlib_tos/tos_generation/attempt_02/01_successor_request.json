@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "\nWrite one reusable Python function for a SAT search problem.\n\nFunction signature:\n    generate_successors(state, rules)\n\nRepresentation:\n- state is a frozenset of signed nonzero integers.\n  A positive integer v means variable v is True.\n  A negative integer -v means variable v is False.\n  An absent variable is unassigned.\n- rules is a tuple of clauses. Each clause is a tuple of signed\n  literals and is satisfied when any of its literals is in state.\n- The initial state is an empty frozenset.\n\nSemantics:\n- If any clause is already false, return an empty list.\n  A clause is false only when every literal in it has its\n  opposite in state. An unassigned literal is not false.\n- If every clause is already satisfied, return an empty list.\n- Otherwise choose one unassigned variable from the unresolved\n  clauses. Use a deterministic choice, preferring a variable\n  in a clause with only one unassigned literal when available.\n- Try both truth values for that same variable.\n- Keep each child unless it makes a clause false.\n- Each child must retain all existing assignments and add\n  exactly one literal. Return a list of distinct frozensets.\n- Do not change inputs or discard any branch for any other reason.\n\nReturn only Python code defining generate_successors.\nDo not include imports, search code, API calls, or example execution.\n"
+    }
+  ],
+  "max_completion_tokens": 16384
+}
