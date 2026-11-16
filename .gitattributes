@@ -13,6 +13,11 @@ data/** -text
 
 # Saved evidence. Do NOT run "git add --renormalize" on results/.
 results/**/*.json -text
+# Saved generated source files; their SHA-256 (of LF bytes) is checked on replay.
+results/**/*.py -text
+# Note: results/**/*.txt, *.jsonl and *.csv are left alone on purpose. Some of
+# them were hashed as CRLF on Windows and Git stored them as LF, so no single
+# rule makes all of them match. See REPAIR_REPORT_2026-11-16.md (item 5).
 
 # Vendored upstream code and licences. Their SHA-256 values are pinned in
 # data/SOURCES.json and in result manifests (e.g. the ToT v5 manifest).
