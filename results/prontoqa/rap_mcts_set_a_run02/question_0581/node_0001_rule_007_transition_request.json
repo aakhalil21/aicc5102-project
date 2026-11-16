@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Initial facts:\nSally: cat\n\nNumbered rules:\n0: Carnivores are mammals\n   Formal: carnivore -> mammal\n1: Every animal is multicellular\n   Formal: animal -> multicellular\n2: Every sheep is not carnivorous\n   Formal: sheep -> not carnivorous\n3: Each carnivore is carnivorous\n   Formal: carnivore -> carnivorous\n4: Mammals are vertebrates\n   Formal: mammal -> vertebrate\n5: Cats are felines\n   Formal: cat -> feline\n6: Mammals are furry\n   Formal: mammal -> furry\n7: Every feline is a carnivore\n   Formal: feline -> carnivore\n8: Every vertebrate is an animal\n   Formal: vertebrate -> animal\n\nQuery:\nTrue or false: Sally is not carnivorous.\n\nThe formal predicates are the authoritative representation.\nPreserve their exact spelling, including singular/plural forms.\nTreat \"prime\" and \"prime number\" as distinct predicates.\nTreat \"real\" and \"real number\" as distinct predicates.\nUse only the supplied facts and rules.\n\n\nCurrent fact:\nSally: feline\n\nSelected rule ID: 7\nOriginal rule: Every feline is a carnivore\n\nFormal premise: feline\nFormal conclusion: carnivore\n\nApply this selected rule exactly once.\n\nInstructions:\n- The current predicate must exactly match the formal premise.\n- If it matches, set applicable=true.\n- Preserve the entity exactly.\n- Copy the formal conclusion verbatim into next_fact.property.\n- Do not pluralize, shorten, paraphrase, or add words.\n- If it does not match, set applicable=false and next_fact=null.\n\nReturn JSON only, with this structure:\n{\n  \"applicable\": true,\n  \"next_fact\": {\n    \"entity\": \"unchanged entity\",\n    \"property\": \"verbatim formal conclusion\"\n  }\n}\n"
+    }
+  ],
+  "max_completion_tokens": 2048
+}

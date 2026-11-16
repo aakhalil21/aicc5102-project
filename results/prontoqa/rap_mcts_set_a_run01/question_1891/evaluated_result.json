@@ -1,0 +1,180 @@
+{
+  "question_id": 1891,
+  "answer": "FALSE",
+  "proof": [
+    1,
+    5,
+    2,
+    3,
+    0
+  ],
+  "mean_reward": 1.0,
+  "proof_check": {
+    "valid": true,
+    "message": "Proof establishes ('7', 'not imaginary').",
+    "steps": [
+      {
+        "rule_id": 1,
+        "premise": "mersenne prime",
+        "conclusion": "prime number",
+        "source": "Mersenne primes are prime numbers"
+      },
+      {
+        "rule_id": 5,
+        "premise": "prime number",
+        "conclusion": "natural number",
+        "source": "Prime numbers are natural numbers"
+      },
+      {
+        "rule_id": 2,
+        "premise": "natural number",
+        "conclusion": "integer",
+        "source": "Natural numbers are integers"
+      },
+      {
+        "rule_id": 3,
+        "premise": "integer",
+        "conclusion": "real number",
+        "source": "Every integer is a real number"
+      },
+      {
+        "rule_id": 0,
+        "premise": "real number",
+        "conclusion": "not imaginary",
+        "source": "Each real number is not imaginary"
+      }
+    ]
+  },
+  "iterations": 20,
+  "node_count": 10,
+  "recorded_api_requests": 27,
+  "new_api_requests": 27,
+  "saved_responses_reused": 0,
+  "total_tokens": 10262,
+  "recorded_request_seconds": 34.99931479999577,
+  "tree": [
+    {
+      "node_id": 0,
+      "parent_id": null,
+      "fact": {
+        "entity": "7",
+        "property": "mersenne prime"
+      },
+      "rule_id": null,
+      "reward": 0.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 1,
+      "parent_id": 0,
+      "fact": {
+        "entity": "7",
+        "property": "prime number"
+      },
+      "rule_id": 1,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 2,
+      "parent_id": 0,
+      "fact": {
+        "entity": "7",
+        "property": "prime"
+      },
+      "rule_id": 4,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 3,
+      "parent_id": 1,
+      "fact": {
+        "entity": "7",
+        "property": "natural number"
+      },
+      "rule_id": 5,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 4,
+      "parent_id": 1,
+      "fact": {
+        "entity": "7",
+        "property": "not composite"
+      },
+      "rule_id": 6,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 5,
+      "parent_id": 3,
+      "fact": {
+        "entity": "7",
+        "property": "integer"
+      },
+      "rule_id": 2,
+      "reward": 1.0,
+      "visits": 3,
+      "value": 1.0
+    },
+    {
+      "node_id": 6,
+      "parent_id": 3,
+      "fact": {
+        "entity": "7",
+        "property": "positive"
+      },
+      "rule_id": 7,
+      "reward": 1.0,
+      "visits": 2,
+      "value": 1.0
+    },
+    {
+      "node_id": 7,
+      "parent_id": 5,
+      "fact": {
+        "entity": "7",
+        "property": "real number"
+      },
+      "rule_id": 3,
+      "reward": 1.0,
+      "visits": 3,
+      "value": 1.0
+    },
+    {
+      "node_id": 8,
+      "parent_id": 7,
+      "fact": {
+        "entity": "7",
+        "property": "not imaginary"
+      },
+      "rule_id": 0,
+      "reward": 1.0,
+      "visits": 2,
+      "value": 1.0
+    },
+    {
+      "node_id": 9,
+      "parent_id": 7,
+      "fact": {
+        "entity": "7",
+        "property": "number"
+      },
+      "rule_id": 8,
+      "reward": 1.0,
+      "visits": 1,
+      "value": 1.0
+    }
+  ],
+  "reference_answer": "FALSE",
+  "answer_correct": true,
+  "prompt_revision": "v2_formal_predicates"
+}

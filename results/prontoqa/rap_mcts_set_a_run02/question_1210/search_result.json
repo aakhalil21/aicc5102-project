@@ -1,0 +1,76 @@
+{
+  "question_id": 1210,
+  "answer": "INCOMPLETE",
+  "proof": [],
+  "mean_reward": null,
+  "proof_check": null,
+  "iterations": 20,
+  "node_count": 5,
+  "recorded_api_requests": 13,
+  "new_api_requests": 13,
+  "saved_responses_reused": 0,
+  "total_tokens": 4973,
+  "recorded_request_seconds": 20.414183200005937,
+  "tree": [
+    {
+      "node_id": 0,
+      "parent_id": null,
+      "fact": {
+        "entity": "8191",
+        "property": "natural number"
+      },
+      "rule_id": null,
+      "reward": 0.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 1,
+      "parent_id": 0,
+      "fact": {
+        "entity": "8191",
+        "property": "positive"
+      },
+      "rule_id": 3,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 2,
+      "parent_id": 0,
+      "fact": {
+        "entity": "8191",
+        "property": "integer"
+      },
+      "rule_id": 9,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 3,
+      "parent_id": 2,
+      "fact": {
+        "entity": "8191",
+        "property": "real number"
+      },
+      "rule_id": 4,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 4,
+      "parent_id": 3,
+      "fact": {
+        "entity": "8191",
+        "property": "number"
+      },
+      "rule_id": 8,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    }
+  ]
+}

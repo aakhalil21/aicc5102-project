@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Initial facts:\nSally: painted lady\n\nNumbered rules:\n0: Each lepidopteran is an insect\n1: Each arthropod is a protostome\n2: Every animal is multicellular\n3: Protostomes are invertebrates\n4: Each whale is bony\n5: Each painted lady is a butterfly\n6: Invertebrates are animals\n7: Butterflies are lepidopterans\n8: Every insect is six-legged\n9: Every insect is an arthropod\n10: Arthropods are not bony\n\nQuery:\nTrue or false: Sally is not bony.\n\nTreat predicate names as distinct.\nFor example, \"prime\" differs from \"prime number\",\nand \"real\" differs from \"real number\".\nUse only the supplied facts and rules.\n\n\nCurrent fact:\nSally: animal\n\nSelected rule 2:\nEvery animal is multicellular\n\nApply this rule exactly once to the current fact.\nKeep the entity unchanged.\nUse the rule's exact conclusion predicate.\nIf its premise does not match the current fact,\nreturn applicable=false and next_fact=null.\n\nReturn JSON only:\n{\n  \"applicable\": true,\n  \"next_fact\": {\n    \"entity\": \"Sally\",\n    \"property\": \"exact conclusion predicate\"\n  }\n}\n"
+    }
+  ],
+  "max_completion_tokens": 2048
+}

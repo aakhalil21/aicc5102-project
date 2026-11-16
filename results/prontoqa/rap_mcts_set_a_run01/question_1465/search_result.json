@@ -1,0 +1,201 @@
+{
+  "question_id": 1465,
+  "answer": "FALSE",
+  "proof": [
+    0,
+    7,
+    10,
+    9,
+    11
+  ],
+  "mean_reward": 1.0,
+  "proof_check": {
+    "valid": true,
+    "message": "Proof establishes ('Fae', 'warm-blooded').",
+    "steps": [
+      {
+        "rule_id": 0,
+        "premise": "tabby",
+        "conclusion": "cat",
+        "source": "Tabbies are cats"
+      },
+      {
+        "rule_id": 7,
+        "premise": "cat",
+        "conclusion": "feline",
+        "source": "Every cat is a feline"
+      },
+      {
+        "rule_id": 10,
+        "premise": "feline",
+        "conclusion": "carnivore",
+        "source": "Felines are carnivores"
+      },
+      {
+        "rule_id": 9,
+        "premise": "carnivore",
+        "conclusion": "mammal",
+        "source": "Every carnivore is a mammal"
+      },
+      {
+        "rule_id": 11,
+        "premise": "mammal",
+        "conclusion": "warm-blooded",
+        "source": "Mammals are warm-blooded"
+      }
+    ]
+  },
+  "iterations": 20,
+  "node_count": 12,
+  "recorded_api_requests": 33,
+  "new_api_requests": 33,
+  "saved_responses_reused": 0,
+  "total_tokens": 13834,
+  "recorded_request_seconds": 41.47266489999856,
+  "tree": [
+    {
+      "node_id": 0,
+      "parent_id": null,
+      "fact": {
+        "entity": "Fae",
+        "property": "tabby"
+      },
+      "rule_id": null,
+      "reward": 0.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 1,
+      "parent_id": 0,
+      "fact": {
+        "entity": "Fae",
+        "property": "cat"
+      },
+      "rule_id": 0,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 2,
+      "parent_id": 1,
+      "fact": {
+        "entity": "Fae",
+        "property": "feline"
+      },
+      "rule_id": 7,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 3,
+      "parent_id": 2,
+      "fact": {
+        "entity": "Fae",
+        "property": "carnivore"
+      },
+      "rule_id": 10,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 4,
+      "parent_id": 3,
+      "fact": {
+        "entity": "Fae",
+        "property": "not herbivorous"
+      },
+      "rule_id": 1,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 5,
+      "parent_id": 3,
+      "fact": {
+        "entity": "Fae",
+        "property": "mammal"
+      },
+      "rule_id": 9,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 6,
+      "parent_id": 5,
+      "fact": {
+        "entity": "Fae",
+        "property": "vertebrate"
+      },
+      "rule_id": 8,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 7,
+      "parent_id": 5,
+      "fact": {
+        "entity": "Fae",
+        "property": "warm-blooded"
+      },
+      "rule_id": 11,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 8,
+      "parent_id": 6,
+      "fact": {
+        "entity": "Fae",
+        "property": "chordate"
+      },
+      "rule_id": 6,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 9,
+      "parent_id": 8,
+      "fact": {
+        "entity": "Fae",
+        "property": "bilaterian"
+      },
+      "rule_id": 4,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 10,
+      "parent_id": 9,
+      "fact": {
+        "entity": "Fae",
+        "property": "animal"
+      },
+      "rule_id": 3,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 11,
+      "parent_id": 10,
+      "fact": {
+        "entity": "Fae",
+        "property": "multicellular"
+      },
+      "rule_id": 5,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    }
+  ]
+}

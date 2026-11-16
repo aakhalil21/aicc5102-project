@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Initial facts:\n127: mersenne prime\n\nNumbered rules:\n0: Every natural number is an integer\n   Formal: natural number -> integer\n1: Real numbers are numbers\n   Formal: real number -> number\n2: Every Mersenne prime is prime\n   Formal: mersenne prime -> prime\n3: Complex numbers are imaginary\n   Formal: complex number -> imaginary\n4: Integers are real numbers\n   Formal: integer -> real number\n5: Mersenne primes are prime numbers\n   Formal: mersenne prime -> prime number\n6: Each real number is not imaginary\n   Formal: real number -> not imaginary\n7: Prime numbers are prime\n   Formal: prime number -> prime\n8: Every prime number is a natural number\n   Formal: prime number -> natural number\n9: Each natural number is not negative\n   Formal: natural number -> not negative\n\nQuery:\nTrue or false: 127 is imaginary.\n\nThe formal predicates are the authoritative representation.\nPreserve their exact spelling, including singular/plural forms.\nTreat \"prime\" and \"prime number\" as distinct predicates.\nTreat \"real\" and \"real number\" as distinct predicates.\nUse only the supplied facts and rules.\n\n\nCurrent fact:\n127: mersenne prime\n\nSelect up to 3 different rules\nwhose formal premise exactly matches the current predicate:\nmersenne prime\n\nUse exact string matching of predicates.\nDo not treat singular and plural forms as interchangeable.\nDo not apply the rules yet.\nReturn an empty list if no formal premise matches.\n\nReturn JSON only:\n{\"rule_ids\": [0, 1]}\nThe numbers above illustrate the output format only.\n"
+    }
+  ],
+  "max_completion_tokens": 2048
+}

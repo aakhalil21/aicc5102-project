@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Initial facts:\nSally: butterfly\n\nNumbered rules:\n0: Lepidopterans are insects\n   Formal: lepidopteran -> insect\n1: Arthropods are segmented\n   Formal: arthropod -> segmented\n2: Every animal is multicellular\n   Formal: animal -> multicellular\n3: Each butterfly is a lepidopteran\n   Formal: butterfly -> lepidopteran\n4: Every arthropod is an invertebrate\n   Formal: arthropod -> invertebrate\n5: Insects are not eight-legged\n   Formal: insect -> not eight-legged\n6: Invertebrates are animals\n   Formal: invertebrate -> animal\n7: Every insect is an arthropod\n   Formal: insect -> arthropod\n8: Spiders are eight-legged\n   Formal: spider -> eight-legged\n\nQuery:\nTrue or false: Sally is eight-legged.\n\nThe formal predicates are the authoritative representation.\nPreserve their exact spelling, including singular/plural forms.\nTreat \"prime\" and \"prime number\" as distinct predicates.\nTreat \"real\" and \"real number\" as distinct predicates.\nUse only the supplied facts and rules.\n\n\nCurrent fact:\nSally: segmented\n\nSelect up to 3 different rules\nwhose formal premise exactly matches the current predicate:\nsegmented\n\nUse exact string matching of predicates.\nDo not treat singular and plural forms as interchangeable.\nDo not apply the rules yet.\nReturn an empty list if no formal premise matches.\n\nReturn JSON only:\n{\"rule_ids\": [0, 1]}\nThe numbers above illustrate the output format only.\n"
+    }
+  ],
+  "max_completion_tokens": 2048
+}

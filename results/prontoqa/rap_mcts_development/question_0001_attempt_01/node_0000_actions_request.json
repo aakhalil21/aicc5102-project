@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna-2",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Initial facts:\n127: mersenne prime\n\nNumbered rules:\n0: Prime numbers are natural numbers\n1: Every Mersenne prime is not composite\n2: Imaginary numbers are not real\n3: Every real number is a number\n4: Natural numbers are integers\n5: Every real number is real\n6: Every Mersenne prime is a prime number\n7: Natural numbers are positive\n8: Prime numbers are not composite\n9: Integers are real numbers\n\nQuery:\nTrue or false: 127 is not real.\n\nTreat predicate names as distinct.\nFor example, \"prime\" differs from \"prime number\",\nand \"real\" differs from \"real number\".\nUse only the supplied facts and rules.\n\n\nCurrent fact:\n127: mersenne prime\n\nSelect up to 3 different rules\nthat can be applied directly to the current fact.\nDo not apply the rules yet.\nDo not invent rules or use outside knowledge.\nReturn an empty list if no rule applies.\n\nReturn JSON only:\n{\"rule_ids\": [0, 1]}\nThe numbers above illustrate the output format only.\n"
+    }
+  ],
+  "max_completion_tokens": 2048
+}

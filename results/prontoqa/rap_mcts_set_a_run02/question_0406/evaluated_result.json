@@ -1,0 +1,137 @@
+{
+  "question_id": 406,
+  "answer": "TRUE",
+  "proof": [
+    8,
+    2,
+    0,
+    7
+  ],
+  "mean_reward": 1.0,
+  "proof_check": {
+    "valid": true,
+    "message": "Proof establishes ('Wren', 'segmented').",
+    "steps": [
+      {
+        "rule_id": 8,
+        "premise": "butterfly",
+        "conclusion": "lepidopteran",
+        "source": "Each butterfly is a lepidopteran"
+      },
+      {
+        "rule_id": 2,
+        "premise": "lepidopteran",
+        "conclusion": "insect",
+        "source": "Every lepidopteran is an insect"
+      },
+      {
+        "rule_id": 0,
+        "premise": "insect",
+        "conclusion": "arthropod",
+        "source": "Every insect is an arthropod"
+      },
+      {
+        "rule_id": 7,
+        "premise": "arthropod",
+        "conclusion": "segmented",
+        "source": "Each arthropod is segmented"
+      }
+    ]
+  },
+  "iterations": 20,
+  "node_count": 7,
+  "recorded_api_requests": 18,
+  "new_api_requests": 18,
+  "saved_responses_reused": 0,
+  "total_tokens": 6882,
+  "recorded_request_seconds": 27.048016800003097,
+  "tree": [
+    {
+      "node_id": 0,
+      "parent_id": null,
+      "fact": {
+        "entity": "Wren",
+        "property": "butterfly"
+      },
+      "rule_id": null,
+      "reward": 0.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 1,
+      "parent_id": 0,
+      "fact": {
+        "entity": "Wren",
+        "property": "lepidopteran"
+      },
+      "rule_id": 8,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 2,
+      "parent_id": 1,
+      "fact": {
+        "entity": "Wren",
+        "property": "insect"
+      },
+      "rule_id": 2,
+      "reward": 1.0,
+      "visits": 20,
+      "value": 1.0
+    },
+    {
+      "node_id": 3,
+      "parent_id": 2,
+      "fact": {
+        "entity": "Wren",
+        "property": "arthropod"
+      },
+      "rule_id": 0,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 4,
+      "parent_id": 2,
+      "fact": {
+        "entity": "Wren",
+        "property": "six-legged"
+      },
+      "rule_id": 3,
+      "reward": 1.0,
+      "visits": 10,
+      "value": 1.0
+    },
+    {
+      "node_id": 5,
+      "parent_id": 3,
+      "fact": {
+        "entity": "Wren",
+        "property": "invertebrate"
+      },
+      "rule_id": 4,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    },
+    {
+      "node_id": 6,
+      "parent_id": 3,
+      "fact": {
+        "entity": "Wren",
+        "property": "segmented"
+      },
+      "rule_id": 7,
+      "reward": 1.0,
+      "visits": 5,
+      "value": 1.0
+    }
+  ],
+  "reference_answer": "TRUE",
+  "answer_correct": true,
+  "prompt_revision": "v2_formal_predicates"
+}
