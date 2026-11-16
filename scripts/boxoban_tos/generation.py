@@ -66,7 +66,22 @@ def frozen_manifest(values):
 
 
 def freeze():
-    values=azure.azure_config();expected=frozen_manifest(values)
+    try:
+        values=azure.azure_config()
+    except (ValueError,ImportError):
+        # Offline replay without the private .env: check every manifest field that can be
+        # recomputed from the repo. The three Azure fields cannot be recomputed without .env,
+        # so they are taken from the saved manifest (said clearly below). Paid generation
+        # still needs the full .env (generate() fails on the missing values).
+        if not MANIFEST.exists():raise
+        saved=read(MANIFEST)
+        expected=frozen_manifest({"AZURE_OPENAI_DEPLOYMENT":saved["azure_deployment"],
+                                  "AZURE_OPENAI_API_VERSION":saved["azure_api_version"],"AZURE_OPENAI_ENDPOINT":""})
+        expected["azure_endpoint_sha256"]=saved["azure_endpoint_sha256"]
+        if saved!=expected:raise RuntimeError("Boxoban manifest drift; preserve records and use a new version")
+        print("Offline: manifest checked without .env (all fields except the 3 Azure settings, which come from the saved manifest).")
+        return None
+    expected=frozen_manifest(values)
     if MANIFEST.exists():
         if read(MANIFEST)!=expected:raise RuntimeError("Boxoban manifest drift; preserve records and use a new version")
     else:

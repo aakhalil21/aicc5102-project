@@ -9,6 +9,21 @@ from unittest.mock import MagicMock, patch
 import recovery
 
 
+
+def offline_test_config(upstream_module):
+    """These tests use mocked clients and never call Azure. Use the real .env settings when
+    present; otherwise use the saved non-secret settings and a dummy key, so the offline tests
+    also run on a computer without an API key (e.g. a marker's clone)."""
+    try:
+        return upstream_module.config_from_env()
+    except RuntimeError:
+        import json
+        root = Path(__file__).resolve().parents[2]
+        req = json.loads((root / "results/crosswords/tos_paper_reproduction_v1/attempt_01/"
+                          "01_successor_request.json").read_text(encoding="utf-8"))
+        return {"AZURE_OPENAI_API_KEY": "offline-test-key-not-used", "AZURE_OPENAI_ENDPOINT": req["endpoint"],
+                "AZURE_OPENAI_DEPLOYMENT": req["payload"]["model"], "AZURE_OPENAI_API_VERSION": req["api_version"]}
+
 class FakeEnv:
     def __init__(self):
         self.cache = {}
@@ -54,7 +69,7 @@ class RecoveryOffline(unittest.TestCase):
                             and r["missing_usage"] == 1 and not r["failed_call_has_raw_response"]
                             for r in rows if r["eligible_for_recovery"]))
         for puzzle_id in recovery.ELIGIBLE_IDS:
-            checked = recovery.audit_initial_prefix(puzzle_id)
+            checked = recovery.audit_initial_prefix(puzzle_id, offline_test_config(recovery.upstream))
             self.assertTrue(checked["cache_verified"])
             self.assertEqual(checked["visited_states_verified"],
                              len(recovery._initial_result(puzzle_id)["infos"]))
@@ -62,7 +77,7 @@ class RecoveryOffline(unittest.TestCase):
     def _fixture(self, base, puzzle_ids=(3,)):
         initial = base / "initial"
         output = base / "recovery"
-        config = recovery.upstream.config_from_env()
+        config = offline_test_config(recovery.upstream)
         recovery.upstream.save_new(initial / "manifest.json", {"config": recovery.upstream.public_config(config)})
         for puzzle_id in puzzle_ids:
             recovery.upstream.save_new(initial / f"puzzle_{puzzle_id-1:02d}/cache_after.json",

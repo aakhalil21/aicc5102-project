@@ -9,6 +9,21 @@ from unittest.mock import MagicMock, patch
 import format_adaptation as adapted
 
 
+
+def offline_test_config(upstream_module):
+    """These tests use mocked clients and never call Azure. Use the real .env settings when
+    present; otherwise use the saved non-secret settings and a dummy key, so the offline tests
+    also run on a computer without an API key (e.g. a marker's clone)."""
+    try:
+        return upstream_module.config_from_env()
+    except RuntimeError:
+        import json
+        root = Path(__file__).resolve().parents[2]
+        req = json.loads((root / "results/crosswords/tos_paper_reproduction_v1/attempt_01/"
+                          "01_successor_request.json").read_text(encoding="utf-8"))
+        return {"AZURE_OPENAI_API_KEY": "offline-test-key-not-used", "AZURE_OPENAI_ENDPOINT": req["endpoint"],
+                "AZURE_OPENAI_DEPLOYMENT": req["payload"]["model"], "AZURE_OPENAI_API_VERSION": req["api_version"]}
+
 class FormatAdaptationOffline(unittest.TestCase):
     def test_saved_prompt_rejection_continuation_reuses_progress_without_api(self):
         original = adapted.upstream.read_json(adapted.RESULTS / "puzzle_02/result.json")
@@ -21,7 +36,7 @@ class FormatAdaptationOffline(unittest.TestCase):
         self.assertEqual((summary["completed_search"], summary["prompt_rejections"],
                           summary["systematic_stops"], summary["not_run"]), (10, 1, 0, 0))
         self.assertEqual(summary["rows"][2]["historical_status"], "SYSTEMATIC_STOP")
-        config = adapted.upstream.config_from_env()
+        config = offline_test_config(adapted.upstream)
         client = MagicMock()
         seen = []
         original_run_one = adapted._ORIGINAL_RUN_ONE
@@ -107,7 +122,7 @@ class FormatAdaptationOffline(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             with patch.object(adapted, "RESULTS", Path(temporary)), \
                  patch.object(adapted.upstream, "_install_sources", side_effect=fake_source):
-                config = adapted.upstream.config_from_env()
+                config = offline_test_config(adapted.upstream)
                 with adapted._isolated():
                     first = adapted.upstream.run_one(0, config, client)
                     rejected = adapted.upstream.run_one(1, config, client)
@@ -156,7 +171,7 @@ class FormatAdaptationOffline(unittest.TestCase):
             with self.subTest(status=status, code=code), tempfile.TemporaryDirectory() as temporary:
                 with patch.object(adapted, "RESULTS", Path(temporary)), \
                      patch.object(adapted.upstream, "_install_sources", side_effect=fake_source):
-                    config = adapted.upstream.config_from_env()
+                    config = offline_test_config(adapted.upstream)
                     client = MagicMock()
                     client.chat.completions.with_raw_response.create.side_effect = ProviderError(status, code)
                     with adapted._isolated():
@@ -176,7 +191,9 @@ class FormatAdaptationOffline(unittest.TestCase):
                     self.assertEqual(client.chat.completions.with_raw_response.create.call_count, 1)
 
     def test_saved_pilot_replay_and_value_labels(self):
-        result = adapted.offline_audit()
+        with patch.object(adapted.upstream, "config_from_env",
+                          return_value=offline_test_config(adapted.upstream)):
+            result = adapted.offline_audit()
         self.assertEqual(result["original_pilot_gate"], "BLOCK_SYSTEMATIC_FORMAT")
         self.assertEqual(result["value_responses"], 27)
         self.assertEqual(result["upstream_recognized"], 0)
@@ -211,7 +228,7 @@ class FormatAdaptationOffline(unittest.TestCase):
     def test_exact_original_calls_reused_and_timeout_never_resent(self):
         with tempfile.TemporaryDirectory() as temporary:
             with patch.object(adapted, "RESULTS", Path(temporary)):
-                config = adapted.upstream.config_from_env()
+                config = offline_test_config(adapted.upstream)
                 client = MagicMock()
                 with adapted._isolated():
                     transport = adapted.FormattingTransport(config, 0, client)
@@ -249,7 +266,7 @@ class FormatAdaptationOffline(unittest.TestCase):
     def test_reused_response_provenance_is_checked_on_resume(self):
         with tempfile.TemporaryDirectory() as temporary:
             with patch.object(adapted, "RESULTS", Path(temporary)):
-                config = adapted.upstream.config_from_env()
+                config = offline_test_config(adapted.upstream)
                 client = MagicMock()
                 original = adapted.upstream.read_json(
                     adapted.ORIGINAL / "puzzle_00/calls/call_000000/request.json")
@@ -267,7 +284,7 @@ class FormatAdaptationOffline(unittest.TestCase):
     def test_adapted_batch_refuses_its_own_systematic_gate(self):
         with tempfile.TemporaryDirectory() as temporary:
             with patch.object(adapted, "RESULTS", Path(temporary)):
-                config = adapted.upstream.config_from_env()
+                config = offline_test_config(adapted.upstream)
                 with adapted._isolated():
                     adapted.upstream.ensure_manifest(config)
                     pilot_path = adapted.upstream.puzzle_folder(0) / "result.json"
@@ -330,7 +347,7 @@ class FormatAdaptationOffline(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             with patch.object(adapted, "RESULTS", Path(temporary)), \
                  patch.object(adapted.upstream, "_install_sources", side_effect=fake_source):
-                config = adapted.upstream.config_from_env()
+                config = offline_test_config(adapted.upstream)
                 outcome = adapted.pilot(config, client)
                 self.assertEqual(outcome["status"], "SEARCH_COMPLETED")
                 self.assertEqual(outcome["diagnostics"]["batch_gate"], "PASS_FUNCTIONING_PIPELINE")
