@@ -17,7 +17,7 @@ results/** -text
 results/**/*.json -text
 results/**/*.py -text
 
-# Exceptions: these 29 results files were hashed on Windows as CRLF, but Git
+# Exceptions: these results files were hashed on Windows as CRLF, but Git
 # stored them as LF. "eol=crlf" makes every checkout (Windows, macOS, Linux)
 # write CRLF again, which gives back the exact bytes that were hashed. The
 # committed files themselves are not changed. See REPAIR_REPORT_2026-11-16.md.
@@ -50,6 +50,14 @@ results/game24/tos_seeded_v1/seed_22/02_goal_raw_response.txt text eol=crlf
 results/game24/tos_seeded_v1/seed_33/01_successor_raw_response.txt text eol=crlf
 results/game24/tos_seeded_v1/seed_33/02_goal_raw_response.txt text eol=crlf
 results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/pilot/result.json text eol=crlf
+# Also hashed as CRLF: the Boxoban seed source files (hashed together as source_sha256
+# in runs/*.jsonl, checked by scripts/boxoban_tos/evaluate.py).
+results/boxoban/tos_seeded_v1/seed_11/01_successor_source.py text eol=crlf
+results/boxoban/tos_seeded_v1/seed_11/02_goal_source.py text eol=crlf
+results/boxoban/tos_seeded_v1/seed_22/01_successor_source.py text eol=crlf
+results/boxoban/tos_seeded_v1/seed_22/02_goal_source.py text eol=crlf
+results/boxoban/tos_seeded_v1/seed_33/01_successor_source.py text eol=crlf
+results/boxoban/tos_seeded_v1/seed_33/02_goal_source.py text eol=crlf
 
 # Vendored upstream code and licences. Their SHA-256 values are pinned in
 # data/SOURCES.json and in result manifests (e.g. the ToT v5 manifest).
