@@ -1,0 +1,83 @@
+# Results index
+
+One row per experiment. Every number comes from the saved files in `results/` (or the report linked in the folder). Nothing here was re-run with the API.
+
+**Labels**
+
+- **exact reproduction**: the paper's own published code or functions, run unchanged (only our runner/validator around them).
+- **adapted**: our own run of a method from a paper (our model GPT-6 Luna, our prompts or our implementation). Not the paper's exact setup.
+- **extension**: a new experiment that is not in the ToS paper.
+
+We never put exact and adapted numbers in the same row. "Notebook" means the cell section in that notebook replays the saved result with `RUN_PAID = False`.
+
+## Game of 24
+
+| Domain | Run | Label | Result folder | Headline number | Replay |
+| --- | --- | --- | --- | --- | --- |
+| Game24 | Published ToS functions, runs 1–5 | exact reproduction | `game24/tos_run{1..5}_all1362.csv`, `game24/tos_published_variants_summary.csv` | 1362/1362, 1362/1362, 1361/1362, 1361/1362, 1361/1362 valid (ID 1350 missed by runs 3–5, float rounding) | `01_awwab_game24_crosswords.ipynb` |
+| Game24 | Fresh ToS (GPT-6 Luna), attempts 1–5 | adapted | `game24/fresh_tos/` | 1362/1362 valid for each attempt; 100/100 each on comparison IDs 901–1000 | `01_awwab_game24_crosswords.ipynb` |
+| Game24 | Seeded ToS, seeds 11/22/33 | adapted | `game24/tos_seeded_v1/` | 1362/1362 valid for each seed | `01_awwab_game24_crosswords.ipynb`, `scripts/seeded_tos_runner.py show game24` |
+| Game24 | CoT, single sample, audited | adapted | `game24/cot/comparison_tot100_v1/`, `game24/comparison_901_1000/method_comparison.csv` | 96/100 valid top answer (IDs 901–1000) | `01_awwab_game24_crosswords.ipynb` (raw responses need the local archive) |
+| Game24 | ToT, pinned original code (v5 Azure boundary) | adapted (original code; temperature and token cap removed because Azure rejected them) | `game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/` | 0/100 valid (94 completed, 6 operational failures); see `reports/game24_tot_v5_offline_diagnosis.md` | `01_awwab_game24_crosswords.ipynb` |
+| Game24 | ToT, adapted runner, initial | adapted | `game24/tot/comparison_tot100_v2/` | 84/100 valid top answer | `01_awwab_game24_crosswords.ipynb` (raw responses need the local archive) |
+| Game24 | ToT, adapted runner, after one recovery pass | adapted | `game24/tot/comparison_tot100_recovery_v1/` | 94/100 valid top answer | `01_awwab_game24_crosswords.ipynb` |
+| Game24 | Numerical precision (published run 5 functions) | extension | `game24/extension/numerical_precision_run5_v1/` | float exact 1361/1362; float tolerance 1362/1362; rational exact 1362/1362 | `01_awwab_game24_crosswords.ipynb`, `scripts/game24_precision_extension.py` |
+
+## Mini Crosswords (20 puzzles, IDs 0–19)
+
+| Domain | Run | Label | Result folder | Headline number | Replay |
+| --- | --- | --- | --- | --- | --- |
+| Crosswords | Fresh ToS (GPT-6 Luna, candidate-list prompt), attempts 1–5 | adapted | `crosswords/fresh_tos/` | 20/20 exact boards for each attempt | `01_awwab_game24_crosswords.ipynb` |
+| Crosswords | Paper-prompt ToS (Appendix B.2 prompts, GPT-6 Luna), attempts 1–5 | adapted (paper prompts, different model) | `crosswords/tos_paper_reproduction_v1/attempt_0{1..5}/` | 20/20 exact boards for each attempt | `01_awwab_game24_crosswords.ipynb`, `scripts/crossword_tos_paper/` |
+| Crosswords | Attempt 5 feedback revision (one extra request) | adapted | `crosswords/tos_paper_reproduction_v1/attempt_05_feedback_revision_01/` (original attempt 5 is kept separately in `attempt_05/`) | corrected successor: 20/20 exact boards; original attempt 5 also 20/20 (its defect was in intermediate successor legality) | `01_awwab_game24_crosswords.ipynb` |
+| Crosswords | Seeded ToS, seeds 11/22/33 | adapted | `crosswords/tos_seeded_v1/` | 20/20 valid for each seed (seed 22 failed the semantic check but still solved 20/20) | `01_awwab_game24_crosswords.ipynb` |
+| Crosswords | CoT, shared candidates | adapted | `crosswords/cot/shared_candidates_v1/` | 20/20 exact boards | `01_awwab_game24_crosswords.ipynb` |
+| Crosswords | ToT, adapted beam search | adapted | `crosswords/tot/shared_beam_v1/` | 19/20 exact boards | `01_awwab_game24_crosswords.ipynb` |
+| Crosswords | ToT, pinned original-code DFS | adapted (original code, Azure boundary) | `crosswords/tot/upstream_dfs_reproduction_v1/` | batch not run: the ID 0 pilot was blocked by the systematic-format gate | `01_awwab_game24_crosswords.ipynb` |
+| Crosswords | ToT, original-code DFS with value-format adaptation | adapted | `crosswords/tot/upstream_dfs_value_format_v1/`, `..._recovery_v1/` | initial 6/20 exact boards (10 completed); after recovery 7/20 (12 completed) | `01_awwab_game24_crosswords.ipynb` (needs the local archive) |
+| Crosswords | Candidate removal: original / control / missing answer | extension | `crosswords/extension/candidate_removal_v1/` | ToS (each of 5): 20/20, 20/20, 0/20 (all `SEARCH_EXHAUSTED`); CoT: 20/20, 20/20, 0/20 (partial boards + no-solution claims); adapted ToT: 19/20, 20/20, 0/20 | `01_awwab_game24_crosswords.ipynb` |
+
+## PrOntoQA
+
+| Domain | Run | Label | Result folder | Headline number | Replay |
+| --- | --- | --- | --- | --- | --- |
+| PrOntoQA | Published GPT-4 ToS functions, runs 1–5 | exact reproduction | `prontoqa/tos_published_gpt4/run0{1..5}/` | 4000/4000 correct for each run | `02_maryam_prontoqa_tos.ipynb` |
+| PrOntoQA | Fresh ToS (GPT-6 Luna), attempts 1–5 | adapted | `prontoqa/tos_attempt0{1..5}_all4000.csv`, `prontoqa/tos_gpt6_same_bfs/` | 4000/4000 correct for each attempt (own BFS and the shared BFS) | `02_maryam_prontoqa_tos.ipynb` |
+| PrOntoQA | Structured CoT, set A, runs 1–3 | adapted | `prontoqa/cot_comparison_seed42*/` | answers 100/100 each run; valid proofs 88, 88, 88 /100 | `02_maryam_prontoqa_cot.ipynb` |
+| PrOntoQA | Structured CoT, set B, runs 1–3 | adapted | `prontoqa/cot_additional_set_b*/` | answers 100/100 each run; valid proofs 89, 89, 90 /100 | `02_maryam_prontoqa_cot.ipynb` |
+| PrOntoQA | Structured CoT, set C, runs 1–3 | adapted | `prontoqa/cot_additional_set_c*/` | answers 100/100 each run; valid proofs 94, 93, 93 /100 | `02_maryam_prontoqa_cot.ipynb` |
+| PrOntoQA | RAP-MCTS v2, set A, run 1 | adapted | `prontoqa/rap_mcts_set_a_run01/` | 93/100 correct (93 valid proofs) | `02_maryam_prontoqa.ipynb` |
+| PrOntoQA | RAP-MCTS v2, set A, run 2 | adapted | `prontoqa/rap_mcts_set_a_run02/` | 97/100 correct (97 valid proofs) | `02_maryam_prontoqa.ipynb` |
+
+## BlocksWorld (502 problems)
+
+| Domain | Run | Label | Result folder | Headline number | Replay |
+| --- | --- | --- | --- | --- | --- |
+| BlocksWorld | Published ToS functions, runs 1–5 | exact reproduction | `blocksworld/tos_run{1..5}_all502.csv` | 502/502 valid for each run | `03_haleema_blocksworld_completed_v5.ipynb` |
+| BlocksWorld | Reachable-state soundness check of the published successors | exact reproduction (check) | saved notebook output (cross-check cell) | 0 unsound, 0 missing transitions for runs 1–5 over 991 (objects, state) pairs; 125 / 866 reachable states for 4 / 5 blocks (as in the paper) | `03_haleema_blocksworld_completed_v5.ipynb` |
+| BlocksWorld | Fresh ToS (GPT-6 Luna), attempts 1–3 | adapted | `blocksworld/tos_fresh0{1,2,3}_all502.csv`, `blocksworld/fresh_tos/` | 502/502, 0/502, 502/502 (attempt 2 goal test `state == goal_state` is wrong; see `_derived/blocksworld/fresh_goal_check.csv`) | `03_haleema_blocksworld_completed_v5.ipynb`, `scripts/check_blocksworld_fresh_goal.py` |
+| BlocksWorld | CoT zero-shot, repeats 1–3 | adapted | `blocksworld/cot0_s{0,1,2}_results.csv` | 485, 482, 486 /502 (mean 484.33, sample SD 2.08) | `03_haleema_blocksworld_completed_v5.ipynb`, `scripts/rebuild_blocksworld_summary.py` |
+| BlocksWorld | CoT 4-shot, repeats 1–3 | adapted | `blocksworld/cot4_s{0,1,2}_results.csv` | 490, 486, 486 /502 (mean 487.33, sample SD 2.31) | same |
+| BlocksWorld | RAP, run 1 (complete) | adapted | `blocksworld/rap_s0_results.csv` | 435/502 | same |
+| BlocksWorld | RAP, run 2 (partial, stopped by keyboard interrupt) | adapted | `blocksworld/rap_s1/` (cache only), `_derived/blocksworld/rap_run2_*` | 283/325 on the 325 problems it finished (found by `scripts/replay_blocksworld_rap.py`); on the same 325 IDs: published ToS 325, RAP run 1 284, CoT0 318/317/317, CoT4 315/313/316 | `scripts/replay_blocksworld_rap.py`, `scripts/rebuild_blocksworld_summary.py` |
+
+API use note: the RAP run 1 CSV counts 20,464 calls and 10.03M tokens, but these include repeated prompts served from the cache. There are 10,205 unique saved responses with 5.75M tokens (`_derived/blocksworld_usage_audit.csv`).
+
+## Boxoban (extension, 60 held-out boards)
+
+| Domain | Run | Label | Result folder | Headline number | Replay |
+| --- | --- | --- | --- | --- | --- |
+| Boxoban | ToS, reference + seeds 11/22/33, 100,000-state limit | extension | `boxoban/tos_seeded_v1/` | 13/60 valid for each implementation (47 stopped by the state limit) | `04_boxoban_tos_extension.ipynb` |
+| Boxoban | Same boards, 500,000-state limit | extension | `boxoban/tos_state_budget_500k_v1/` | 38/60 valid for each implementation (13 solved at both, 25 newly solved, 22 still limited) | `04_boxoban_tos_extension.ipynb` |
+
+## SATLIB (extension, 100 instances)
+
+| Domain | Run | Label | Result folder | Headline number | Replay |
+| --- | --- | --- | --- | --- | --- |
+| SATLIB | ToS BFS, attempts 1–5 (10,000 expansions) | extension | `satlib_tos/tos_attempt0{1..5}_evaluation100.json` | correct 47, 47, 47, 59, 47 /100 (no wrong answers; the rest unknown) | `02_maryam_satlib_tos.ipynb` |
+| SATLIB | DFS with attempt 4 functions (10,000 expansions) | extension | `satlib_tos/tos_attempt04_dfs_evaluation100.json` | 61/100 correct, 39 unknown | `02_maryam_satlib_tos.ipynb` |
+| SATLIB | DFS, 25,000 expansions / 40 s | extension | `satlib_tos/tos_attempt04_dfs_evaluation100_25000_40s.json` | 62/100 correct, 38 unknown | `02_maryam_satlib_tos.ipynb` |
+| SATLIB | DPLL, 25,000 / 40 s | extension | `satlib_tos/tos_attempt04_dpll_evaluation100_25000_40s.json` | 87/100 correct, 13 unknown | `02_maryam_satlib_tos.ipynb` |
+| SATLIB | CDCL, 25,000 / 40 s | extension | `satlib_tos/tos_attempt04_cdcl_evaluation100_25000_40s.json` | 98/100 correct, 2 unknown (time limit) | `02_maryam_satlib_tos.ipynb` |
+
+"Needs the local archive" means some raw API logs for that run are kept out of Git (see `.gitignore`); the summary files are in Git, but the cells that re-read every raw reply are skipped on a fresh clone.

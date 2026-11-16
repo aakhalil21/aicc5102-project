@@ -1,128 +1,116 @@
-# Thought of Search: Reproduction and Comparison with ToT and CoT
+# Thought of Search: reproduction and comparison with CoT, ToT and RAP
 
-This is our group project for **AICC5102 Principles of AI, Section 3, Fall 2026**. We are studying *Thought of Search* and plan to compare it with *Tree of Thoughts* and *Chain of Thought* on four problems.
+Group project for **AICC5102 Principles of AI**. We reproduce *Thought of Search* (ToS, Katz et al., NeurIPS 2024) and compare it with Chain of Thought (CoT), Tree of Thoughts (ToT) and RAP. Our model is Azure **GPT-6 Luna**.
 
-The project is at an early stage. We have run an initial Game of 24 test and a batch of 20 dataset puzzles. The full experiments and method comparisons are still to be done.
+- ToS: the LLM writes a successor function and a goal test once; a normal search (BFS/DFS) then solves every problem with no more LLM calls.
+- CoT, ToT and RAP call the LLM for every problem (CoT once, ToT and RAP many times).
 
-## Research question
+We ran the four domains of the paper (Game of 24, Mini Crosswords, PrOntoQA, BlocksWorld) and two extensions (Boxoban and SATLIB). **All results are listed in [results/INDEX.md](results/INDEX.md)**, with the folder and the notebook that replays each one.
 
-How do Thought of Search (ToS), Tree of Thoughts (ToT), and Chain of Thought (CoT) compare in producing correct solutions and using computing resources across four search problems?
+Paper: [Thought of Search](https://arxiv.org/abs/2404.11833) · [AutoToS code](https://github.com/IBM/AutoToS) · [Tree of Thoughts](https://arxiv.org/abs/2305.10601) ([code](https://github.com/princeton-nlp/tree-of-thought-llm)) · [RAP](https://arxiv.org/abs/2305.14992)
 
-## Main paper
+## Who did what
 
-Michael Katz, Harsha Kokel, Kavitha Srinivas, and Shirin Sohrabi. **Thought of Search: Planning with Language Models Through the Lens of Efficiency.** NeurIPS 2024.
-
-- [Main paper](https://arxiv.org/abs/2404.11833)
-- [Related AutoToS repository](https://github.com/IBM/AutoToS)
-- [Tree of Thoughts paper](https://arxiv.org/abs/2305.10601)
-- [Tree of Thoughts code and data](https://github.com/princeton-nlp/tree-of-thought-llm)
-
-AutoToS extends the original method. We will identify any components we reuse from that repository separately from the original ToS setup.
-
-## Methods and problems
-
-We plan to compare:
-
-- **ToS:** An LLM writes successor and goal-checking functions, which a search algorithm then uses to solve instances.
-- **ToT:** An LLM proposes and evaluates alternative reasoning paths during search.
-- **CoT:** An LLM is prompted to produce a step-by-step solution.
-
-The four planned problems are Game of 24, Mini Crosswords, BlocksWorld, and PrOntoQA. We will compare methods on the same selected cases and document our own ToT adaptations where needed.
-
-## What we have completed
-
-Our current tests use the paper's published Game of 24 functions with a project BFS runner. **No LLM model or API was called during these runs.** They test the search stage using existing functions; they do not reproduce the LLM code-generation stage.
-
-| Test | Result | Recorded search time |
-| --- | --- | --- |
-| Single input `[1, 2, 3, 4]` | PASS; verified expression `((1 + 2) + 3) * 4 = 24` | 0.000963 seconds |
-| First 20 dataset rows | 20/20 numerical goals found | 0.011084 seconds total |
-
-The batch result does not yet mean 100% independently validated accuracy. We still need to reconstruct and validate an expression for each answer, including checking that each input number is used exactly once. These results are initial execution evidence, not a full reproduction of the paper. Runtime will vary between computers and runs.
-
-- Single-test evidence: commit [`71a8703`](https://github.com/aakhalil21/aicc5102-project/tree/71a8703).
-- Dataset-test update: commit [`2a059ed`](https://github.com/aakhalil21/aicc5102-project/tree/2a059ed).
-
-## Current files
-
-| File | Purpose |
+| Member | Work |
 | --- | --- |
-| `smoke_test_24.py` | Runs the initial Game of 24 test. |
-| `smoke_test_24_output.txt` | Saved output from the initial test. |
-| `test_24_dataset.py` | Runs the first 20 puzzles from the dataset. |
-| `data/24.csv` | Game of 24 dataset with 1,362 puzzles. |
-| `results/24_first20.csv` | Saved results from the 20-puzzle test. |
+| Awwab Khalil | Game of 24 and Mini Crosswords (ToS, CoT, ToT), the crossword candidate-removal and Game24 precision extensions, and the Boxoban extension |
+| Maryam Alsendi | PrOntoQA (ToS, CoT, RAP), the SATLIB extension, and the shared setup (Azure connection, `.env` handling) |
+| Haleema Sadia | BlocksWorld (ToS, CoT, RAP) and the combined results |
 
-Dataset source: [Game of 24 CSV in the ToT repository](https://github.com/princeton-nlp/tree-of-thought-llm/blob/master/src/tot/data/24/24.csv). The dataset comes from the linked repository; we did not create it.
+## Exact reproduction vs adapted runs (labelling rule)
 
-## Running the current tests
+- **Exact reproduction** = the paper's own published code or functions run unchanged.
+- **Adapted** = our own run of a method (our model, prompts or implementation).
+- **Extension** = a new experiment that is not in the paper.
 
-We ran the tests using **Windows, VS Code, PowerShell, and Python 3.12.10**. The commands below use the virtual environment directly, so activation is not needed.
+We never mix exact and adapted numbers in one table row without a label. `results/INDEX.md` gives the label of every run.
 
-### 1. Clone the project
+## Folder layout
 
-Repository access is needed because the project is private.
+| Folder | What is in it |
+| --- | --- |
+| `notebooks/` | One notebook per person/domain (see the order below). |
+| `scripts/` | Runners, validators, audits and offline checks used by the notebooks. |
+| `data/` | Datasets (with SHA-256 values in `data/SOURCES.json`). |
+| `results/` | Saved evidence: every model reply, result CSV and manifest. **Treat as read-only.** |
+| `results/_derived/` | Tables we rebuilt later from the saved files (for example the BlocksWorld summary). |
+| `results/INDEX.md` | One table with every experiment and its headline number. |
+| `reports/` | Markdown reports with the details of each part. |
+| `docs & reports/` | PDF reports and the task plan; `drafts/` has an old Word draft. |
+| `third_party/` | Pinned copies of the upstream code we used (ToT, AutoToS, RAP licences). |
+| `archive/` | Old notebooks and stale derived files (kept for the record, not used). |
+
+## Setup
+
+Tested on Windows with Python 3.12.10.
 
 ```powershell
 git clone https://github.com/aakhalil21/aicc5102-project.git
 cd aicc5102-project
-```
-
-If you already cloned the project, open its folder in VS Code.
-
-### 2. Create the virtual environment
-
-Skip this command if `.venv` already exists.
-
-```powershell
 python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+python scripts/verify_datasets.py        # checks the dataset SHA-256 values
 ```
 
-### 3. Run the single-case test
+On macOS/Linux use `source .venv/bin/activate` and `python -m pip install -r requirements.txt`.
 
-```powershell
-.\.venv\Scripts\python.exe smoke_test_24.py
+You **do not need an API key** to replay our results. Only for new paid calls: copy `.env.example` to `.env` and fill in the four values. `.env` is ignored by Git; never commit it.
+
+Line endings: `.gitattributes` keeps the exact bytes of data and evidence files, so the SHA-256 checks pass on Windows, macOS and Linux.
+
+## Offline mode: `RUN_PAID = False`
+
+The first code cell of every notebook sets:
+
+```python
+RUN_PAID = False      # set True only to make new API calls
+RERUN_LOCAL = False   # set True only to re-run local searches whose results are already saved
 ```
 
-The saved run returned `PASS` for `[1, 2, 3, 4]`.
+With both `False` (the default), **Restart & Run All replays the saved results only**:
 
-### 4. Run the first 20 dataset puzzles
+- Cells starting with `%%paid` can call the Azure API (or need the key). They are skipped.
+- Cells starting with `%%rerun` would re-run a local search and rewrite saved files. They are skipped.
+- Cells starting with `%%needs_local_archive` need raw API logs that we keep out of Git (they are large). On a fresh clone they are skipped with a message; the summary files they produced are in Git.
+- `results/` is read-only for the notebook while offline (only `results/_derived/` can be written), so a replay can never overwrite evidence.
 
-```powershell
-.\.venv\Scripts\python.exe test_24_dataset.py
-```
+| Notebook | `%%paid` cells | `%%rerun` cells | `%%needs_local_archive` cells |
+| --- | ---: | ---: | ---: |
+| `00_test_azure_api.ipynb` | 3 | 0 | 0 |
+| `01_awwab_game24_crosswords.ipynb` | 48 | 31 | 7 |
+| `02_maryam_prontoqa.ipynb` | 25 | 7 | 0 |
+| `02_maryam_prontoqa_cot.ipynb` | 12 | 0 | 0 |
+| `02_maryam_prontoqa_tos.ipynb` | 7 | 16 | 0 |
+| `02_maryam_satlib_tos.ipynb` | 6 | 15 | 0 |
+| `03_haleema_blocksworld_completed_v5.ipynb` | 9 | 3 | 0 |
+| `04_boxoban_tos_extension.ipynb` | 1 | 0 | 0 |
 
-Run this from the project root. The dataset should be at `data/24.csv`, and the batch output is saved to `results/24_first20.csv`. Rerunning the script may replace that result file. The single-case output may also appear because the batch script imports the smoke-test module.
+The code for this is in `scripts/offline_mode.py`. We checked that all eight notebooks run from a fresh kernel with no `.env` and no errors (see `REPAIR_REPORT_2026-11-16.md`).
 
-API access will be needed later if we use a hosted model for code generation, ToT, or CoT. We have not selected or tested the model for those experiments yet.
+## Notebook order and the data each one needs
 
-## Next steps
+| # | Notebook | Data | How to get the data |
+| --- | --- | --- | --- |
+| 0 | `00_test_azure_api.ipynb` | none | Only tests the Azure connection (all cells are paid). |
+| 1 | `01_awwab_game24_crosswords.ipynb` | `data/game24/24.csv`, `data/crosswords/` | In Git. Optional: the ToS paper source for two crossword tests (`third_party/tos_paper/SOURCES.md`). |
+| 2a | `02_maryam_prontoqa_tos.ipynb` | `data/prontoqa/example_pool.json` | In Git. |
+| 2b | `02_maryam_prontoqa_cot.ipynb` | same | In Git. |
+| 2c | `02_maryam_prontoqa.ipynb` | same | In Git. This is the full PrOntoQA notebook (ToS + CoT + RAP); 2a and 2b are its ToS and CoT parts. |
+| 2d | `02_maryam_satlib_tos.ipynb` | `data/satlib/*.tar.gz` | In Git. If an archive is missing, run `python scripts/fetch_satlib.py` (downloads from the official SATLIB page and checks the SHA-256 against our manifest). |
+| 3 | `03_haleema_blocksworld_completed_v5.ipynb` | `data/blocksworld/` | In Git. |
+| 4 | `04_boxoban_tos_extension.ipynb` | `data/boxoban/raw/`, `data/boxoban/audit.sqlite` | Not in Git (about 365 MB). The section A cell downloads the pinned DeepMind archive and checks every file hash (free, no API). |
 
-1. Add independent answer validation for Game of 24.
-2. Run the larger Game of 24 evaluation and keep the results and code versions together.
-3. Set up Mini Crosswords, BlocksWorld, and PrOntoQA using available data and the paper's descriptions.
-4. Test LLM-generated ToS functions separately from the published functions.
-5. Implement the ToT and CoT comparisons using shared cases, recorded models, and clear budgets.
-6. Compare solution accuracy, invalid answers, timeouts, LLM calls, tokens, and runtime.
+## Useful scripts
 
-We will report ToS code-generation and debugging costs separately from search time. For random methods, we plan to use at least three seeds and report the mean and standard deviation. We aim for five ToS code-generation runs. Larger LLM experiments will depend on the available time and API budget.
-
-## Proposed extension
-
-The crossword setup provides ten candidate answers per clue, including the correct one. We propose testing what happens when selected correct answers are removed, and when fixed LLM-generated candidate lists are used without inserting the correct answers ourselves.
-
-All methods will receive identical lists and select only from them. We will measure solution success and failure detection, since missing candidates can make the intended solution impossible. This is our proposed limitation study, not an experiment already completed or a new search algorithm. An additional problem is optional if time allows.
-
-## Team roles
-
-| Member | Student ID | Planned responsibility |
-| --- | --- | --- |
-| Awwab Khalil | 60105648 | ToS reproduction, data preparation, and validation code |
-| Maryam Alsendi | 60322591 | ToT implementation and experiments |
-| Haleema Sadia | 60328150 | CoT experiments, cost comparisons, and graphs |
-
-We will all review the results and contribute to the report.
+| Script | What it does (all offline, no API) |
+| --- | --- |
+| `scripts/verify_datasets.py` | Checks every dataset file against `data/SOURCES.json`. |
+| `scripts/fetch_satlib.py` | Downloads missing SATLIB archives and checks their SHA-256. |
+| `scripts/rebuild_blocksworld_summary.py` | Rebuilds the BlocksWorld summary tables in `results/_derived/blocksworld/`. |
+| `scripts/replay_blocksworld_rap.py` | Replays RAP from the saved cache to find which problems RAP run 2 finished. |
+| `scripts/audit_blocksworld_usage.py` | Compares BlocksWorld call/token counts with the saved responses. |
+| `scripts/check_blocksworld_fresh_goal.py` | Tests the three saved fresh BlocksWorld goal functions. |
 
 ## AI use
 
-We used ChatGPT Astra to help plan the comparison, revise the proposal and this README, and prepare the test scripts. We ran the tests and saved their outputs. We will check AI-assisted work and report further use as the project develops.
+We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `REPAIR_REPORT_2026-11-16.md`. We ran the experiments ourselves and kept every saved output.
