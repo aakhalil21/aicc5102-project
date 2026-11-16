@@ -1,0 +1,4 @@
+attempt,goal_source,partial_goal_in_larger_state,goal_not_satisfied,state_equals_goal,passes_goal_check,note
+1,"def is_goal_state(state, goal_state): |     return goal_state.issubset(state)",True,True,True,True,Accepts a partial goal inside a larger state.
+2,"def is_goal_state(state, goal_state): |     return state == goal_state",False,True,True,False,"Uses state == goal_state. A real state also has clear/on-table/arm-empty facts, and 502/502 goals list only 'on' facts, so the goal can never be reached: explains the 0/502 result."
+3,"def is_goal_state(state, goal_state): |     return goal_state.issubset(state)",True,True,True,True,Accepts a partial goal inside a larger state.
