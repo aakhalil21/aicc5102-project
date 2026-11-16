@@ -1,0 +1,6 @@
+method,runs,valid_counts,denominator,mean_valid,sample_sd_valid,mean_rate,sample_sd_rate,note
+ToS published functions,5,502 / 502 / 502 / 502 / 502,502,502,0.0,1.0,0.0,SD is the sample SD (ddof=1)
+ToS fresh (GPT-6 Luna),3,502 / 0 / 502,502,334.67,289.83,0.6667,0.5774,SD is the sample SD (ddof=1)
+CoT zero-shot,3,485 / 482 / 486,502,484.33,2.08,0.9648,0.0041,SD is the sample SD (ddof=1)
+CoT 4-shot,3,490 / 486 / 486,502,487.33,2.31,0.9708,0.0046,SD is the sample SD (ddof=1)
+RAP,2,435 / 283,502 / 325,,,,,"Not averaged: run 1 is complete (502), run 2 is partial (different denominator)"

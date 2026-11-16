@@ -1,0 +1,17 @@
+method,run,label,source,valid,denominator,valid_rate
+ToS published functions,run 1,exact reproduction,tos_run1_all502.csv,502,502,1.0
+ToS published functions,run 2,exact reproduction,tos_run2_all502.csv,502,502,1.0
+ToS published functions,run 3,exact reproduction,tos_run3_all502.csv,502,502,1.0
+ToS published functions,run 4,exact reproduction,tos_run4_all502.csv,502,502,1.0
+ToS published functions,run 5,exact reproduction,tos_run5_all502.csv,502,502,1.0
+ToS fresh (GPT-6 Luna),attempt 1,adapted,tos_fresh01_all502.csv,502,502,1.0
+ToS fresh (GPT-6 Luna),attempt 2,adapted,tos_fresh02_all502.csv,0,502,0.0
+ToS fresh (GPT-6 Luna),attempt 3,adapted,tos_fresh03_all502.csv,502,502,1.0
+CoT zero-shot,repeat 1,adapted,cot0_s0_results.csv,485,502,0.9661
+CoT zero-shot,repeat 2,adapted,cot0_s1_results.csv,482,502,0.9602
+CoT zero-shot,repeat 3,adapted,cot0_s2_results.csv,486,502,0.9681
+CoT 4-shot,repeat 1,adapted,cot4_s0_results.csv,490,502,0.9761
+CoT 4-shot,repeat 2,adapted,cot4_s1_results.csv,486,502,0.9681
+CoT 4-shot,repeat 3,adapted,cot4_s2_results.csv,486,502,0.9681
+RAP,run 1 (complete),adapted,rap_s0_results.csv,435,502,0.8665
+RAP,run 2 (partial),adapted,rap_s1/ via rap_run2_replay.csv,283,325,0.8708
