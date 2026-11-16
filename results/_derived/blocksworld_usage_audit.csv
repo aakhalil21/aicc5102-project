@@ -1,0 +1,9 @@
+run,csv_calls,csv_tokens,unique_response_files,tokens_from_response_files,difference,note
+cot0_s0,502,241343,502,241343,0,502 problems. Every counted call has its own saved response; CSV and files agree.
+cot0_s1,502,245616,502,245616,0,502 problems. Every counted call has its own saved response; CSV and files agree.
+cot0_s2,502,245528,502,245528,0,502 problems. Every counted call has its own saved response; CSV and files agree.
+cot4_s0,502,735181,502,735181,0,502 problems. Every counted call has its own saved response; CSV and files agree.
+cot4_s1,502,731936,502,731936,0,502 problems. Every counted call has its own saved response; CSV and files agree.
+cot4_s2,502,730529,502,730529,0,502 problems. Every counted call has its own saved response; CSV and files agree.
+rap_s0,20464,10026268,10205,5745189,4281079,"502 problems. CSV counts 10259 more calls than unique saved responses: repeated identical prompts were served from the cache but LLMMeter still counted them as calls and added their tokens again. Paid requests = unique files (plus any failed retries, which are not saved)."
+rap_s1,unknown,unknown,6238,3718184,unknown,"No per-problem CSV (run stopped by KeyboardInterrupt). Files = successful paid requests saved before the stop, including problems that never finished."
