@@ -11,6 +11,7 @@ import appendix_a_dfs_key_aligned as aligned
 import appendix_a_dfs_published as published
 import runner
 from build_transcription import extract
+from paper_source import paper_source_or_skip
 
 
 SUCCESSOR = "def successor_states(horizontal_answers, state, vertical_answers):\n    return []"
@@ -42,13 +43,15 @@ class OfflinePaperToS(unittest.TestCase):
         client.with_options.return_value.chat.completions.with_raw_response.create.side_effect = list(responses)
         return client
 
+    def test_transcription_matches_paper_source(self):
+        # Needs the arXiv source file; skipped (not crashed) if it is not there.
+        archive = paper_source_or_skip(self)
+        dfs, corrected, prompts = extract(archive)
+        self.assertEqual(runner.PUBLISHED_SOURCE.read_text(encoding="utf-8"), dfs)
+        self.assertEqual(runner.SEARCH_SOURCE.read_text(encoding="utf-8"), corrected)
+        self.assertEqual(runner.PROMPTS, prompts)
+
     def test_transcription_and_published_dfs_inconsistency(self):
-        archive = Path.home() / "AppData/Local/Temp/tos_2404_11833v3_source.bin"
-        if archive.exists():
-            dfs, corrected, prompts = extract(archive)
-            self.assertEqual(runner.PUBLISHED_SOURCE.read_text(encoding="utf-8"), dfs)
-            self.assertEqual(runner.SEARCH_SOURCE.read_text(encoding="utf-8"), corrected)
-            self.assertEqual(runner.PROMPTS, prompts)
         state = [[None] * 5 for _ in range(5)]
         with self.assertRaises(KeyError):
             published.dfs(state, lambda _: [], lambda _: True)

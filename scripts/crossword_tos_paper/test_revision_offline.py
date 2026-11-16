@@ -12,15 +12,20 @@ import attempt5_revision as revision
 import runner
 import semantic_audit
 from build_transcription import extract
+from paper_source import paper_source_or_skip
 
 
 class SavedFidelity(unittest.TestCase):
-    def test_saved_requests_sources_and_search_match_paper_transcription(self):
-        archive = Path.home() / "AppData/Local/Temp/tos_2404_11833v3_source.bin"
+    def test_paper_transcription_matches_paper_source(self):
+        # Needs the arXiv source file; skipped (not crashed) if it is not there.
+        archive = paper_source_or_skip(self)
         published, corrected, prompts = extract(archive)
         self.assertEqual(prompts, runner.PROMPTS)
         self.assertEqual(published, runner.PUBLISHED_SOURCE.read_text(encoding="utf-8"))
         self.assertEqual(corrected, runner.SEARCH_SOURCE.read_text(encoding="utf-8"))
+
+    def test_saved_requests_sources_and_search_match_paper_transcription(self):
+        # These checks only use saved files, so they always run.
         for attempt in range(1, 6):
             with self.subTest(attempt=attempt):
                 folder = runner.attempt_folder(attempt)
