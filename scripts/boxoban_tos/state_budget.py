@@ -35,7 +35,9 @@ def baseline_checks():
                               "worker_process_memory_bytes": 1 << 30}:
         raise RuntimeError("Baseline limits differ from the preregistered 30 s / 100k / 1 GiB configuration")
     if sha_file(SELECTION) != baseline["selection_sha256"]:
-        raise RuntimeError("Baseline selection hash differs")
+        # Raw check unchanged; the extra labels only explain the failure.
+        from scripts.hash_compare import compare_file, describe
+        raise RuntimeError("Baseline selection hash differs (" + describe(compare_file(SELECTION, baseline["selection_sha256"])) + ")")
     for name, digest in baseline["source_hashes"].items():
         if sha_file(ROOT / "scripts/boxoban_tos" / name) != digest:
             raise RuntimeError(f"Baseline code changed: {name}")

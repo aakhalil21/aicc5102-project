@@ -7,12 +7,19 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 
 def main():
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from hash_compare import compare_file, describe
+
     manifest = json.loads((ROOT / "data/SOURCES.json").read_text())
     errors = []
     for entry in manifest:
         path = ROOT / entry["path"]
+        # The raw-byte check decides pass/fail (unchanged).
         if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != entry["sha256"]:
             errors.append(entry["path"])
+            # Extra, separately labelled info: is it only a line-ending difference?
+            print(f"FAIL {entry['path']}: {describe(compare_file(path, entry['sha256']))}")
     if errors:
         raise SystemExit("Missing or changed source files: " + ", ".join(errors))
     with (ROOT / "data/game24/24.csv").open(newline="", encoding="utf-8-sig") as f:

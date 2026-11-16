@@ -1,0 +1,23 @@
+# Keep the exact bytes of datasets, evidence and pinned third-party code.
+# Many of our checks compare SHA-256 hashes of these files. Without these rules,
+# Git on Windows (core.autocrlf=true) turns LF into CRLF on checkout, and Git on
+# macOS/Linux does not, so the same commit gave different bytes and broke hashes.
+# "-text" means: never change line endings for these files.
+
+# Datasets (all files under data/, including *.txt, *.csv, *.json, *.pddl).
+data/** -text
+*.cnf -text
+*.pddl -text
+*.tar.gz binary
+*.zip binary
+
+# Saved evidence. Do NOT run "git add --renormalize" on results/.
+results/**/*.json -text
+
+# Vendored upstream code and licences. Their SHA-256 values are pinned in
+# data/SOURCES.json and in result manifests (e.g. the ToT v5 manifest).
+third_party/** -text
+
+# Our scripts: several have their SHA-256 pinned in result manifests
+# (Boxoban, crossword runners, game24_precision_extension.py).
+scripts/** -text

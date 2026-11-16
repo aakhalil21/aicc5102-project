@@ -229,7 +229,9 @@ def saved_call(task, seed, stage, expected):
         if record["request_sha256"] != sha_json(expected) or not raw.exists():
             raise RuntimeError("Saved response provenance incomplete")
         if record["raw_sha256"] != sha_file(raw) or record["body"] != json.loads(raw.read_text(encoding="utf-8")):
-            raise RuntimeError("Saved raw response differs")
+            # Raw check unchanged; the extra labels only explain the failure.
+            from scripts.hash_compare import compare_file, describe
+            raise RuntimeError(f"Saved raw response differs ({raw.name}: {describe(compare_file(raw, record['raw_sha256']))})")
         return "response", record
     if err.exists():
         record = read(err)

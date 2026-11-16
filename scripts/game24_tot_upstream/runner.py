@@ -111,7 +111,12 @@ def manifest(config):
     declared = read_json(VENDOR / "PROVENANCE.json")
     hashes = {rel: sha((VENDOR / rel).read_bytes()) for rel in UPSTREAM_FILES}
     if hashes != declared["sha256"] or declared["commit"] != COMMIT:
-        raise ProtocolError("Pinned upstream file hash mismatch.")
+        # Raw check unchanged; the extra labels only explain the failure.
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from hash_compare import compare_file, describe
+        details = "; ".join(f"{rel}: {describe(compare_file(VENDOR / rel, declared['sha256'].get(rel, '')))}"
+                            for rel in UPSTREAM_FILES if hashes.get(rel) != declared["sha256"].get(rel))
+        raise ProtocolError("Pinned upstream file hash mismatch. " + details)
     with (VENDOR / "src/tot/data/24/24.csv").open(encoding="utf-8-sig", newline="") as f:
         upstream = list(csv.DictReader(f))
     with (ROOT / "data/game24/24.csv").open(encoding="utf-8-sig", newline="") as f:
@@ -388,7 +393,13 @@ def require_pilot_review():
     review = RESULTS / "pilot_review.json"
     result = puzzle_folder(0) / "result.json"
     if not review.exists() or not result.exists() or read_json(review).get("pilot_result_sha256") != sha(result.read_bytes()):
-        raise ProtocolError("Review the completed pilot and record approval before the batch.")
+        # Raw check unchanged; the extra labels only explain the failure.
+        details = ""
+        if review.exists() and result.exists():
+            sys.path.insert(0, str(ROOT / "scripts"))
+            from hash_compare import compare_file, describe
+            details = " pilot result.json: " + describe(compare_file(result, read_json(review).get("pilot_result_sha256", "")))
+        raise ProtocolError("Review the completed pilot and record approval before the batch." + details)
 
 
 def run_pilot(config):

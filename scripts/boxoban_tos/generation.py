@@ -110,7 +110,9 @@ def saved(seed,stage,expected):
     if resp.exists():
         record=read(resp)
         if record["request_sha256"]!=digest(canonical(expected)) or not raw.exists() or record["raw_sha256"]!=digest(raw.read_bytes()):
-            raise RuntimeError("Saved response provenance invalid")
+            # Raw check unchanged; the extra labels only explain the failure.
+            from scripts.hash_compare import compare_file, describe
+            raise RuntimeError(f"Saved response provenance invalid ({raw.name}: {describe(compare_file(raw, record['raw_sha256']))})")
         return "response",record
     if err.exists():
         record=read(err)
