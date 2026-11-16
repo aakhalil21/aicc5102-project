@@ -27,18 +27,19 @@ NOTEBOOK = ROOT / "notebooks" / "03_haleema_blocksworld_completed_v5.ipynb"
 BW = ROOT / "results" / "blocksworld"
 OUT = ROOT / "results" / "_derived" / "blocksworld"
 
-# Cells that only define data/helpers (checked by their first line so a moved cell fails loudly).
-DEFINITION_CELLS = {
-    3: "from pathlib import Path",
-    6: "blocksworld_domain = ",
-    11: "from pathlib import Path",
-    13: "def bw_parse_problem(path):",
-    17: "def bw_apply(state, action):",
-    21: "import random, hashlib",
-    26: "# ---- Switches, multi-turn cached call helper and usage meter",
-    31: "# ---- Prompt parts and small helpers shared by CoT, RAP and the offline mock",
-    53: "# =====",
-}
+# Cells that only define data/helpers, found in this order by their first line
+# (so inserted note cells do not matter, and a changed cell fails loudly).
+DEFINITION_CELLS = [
+    "from pathlib import Path",                                      # setup: ROOT, DATA
+    "blocksworld_domain = ",                                         # load domain/problems
+    "from pathlib import Path",                                      # paths, BW_RESULTS
+    "def bw_parse_problem(path):",
+    "def bw_apply(state, action):",
+    "import random, hashlib",                                        # BW_SUBSET, BW_BY_ID
+    "# ---- Switches, multi-turn cached call helper and usage meter",
+    "# ---- Prompt parts and small helpers shared by CoT, RAP and the offline mock",
+    "~# RAP (Hao et al., EMNLP 2023)",                               # "~" = phrase near the top
+]
 # Settings used for the real runs (results/blocksworld/run_settings.jsonl).
 DEPLOYMENT = "gpt-6-luna-2"
 MAX_COMPLETION_TOKENS = 16384
@@ -55,13 +56,35 @@ def load_namespace():
     ns["config"] = {"AZURE_OPENAI_DEPLOYMENT": DEPLOYMENT}
     ns["LLM_SETTINGS"] = {"max_completion_tokens": MAX_COMPLETION_TOKENS, "timeout": 240, "retries": 0}
     import os
+    # Safety net: results/ is read-only while we run notebook code (results/_derived/ stays writable).
+    sys.path.append(str(ROOT / "scripts"))
+    import offline_mode
+    offline_mode._STATE.update(ns={"RUN_PAID": False, "RERUN_LOCAL": False},
+                               results=(ROOT / "results").resolve(),
+                               derived=(ROOT / "results" / "_derived").resolve())
+    offline_mode._install()
     cwd = os.getcwd()
     os.chdir(ROOT / "notebooks")  # the setup cell finds the repo from notebooks/
     try:
-        for idx, start in DEFINITION_CELLS.items():
-            src = "".join(nb["cells"][idx]["source"])
-            if not src.lstrip().startswith(start):
-                raise RuntimeError(f"Notebook cell {idx} changed; expected it to start with {start!r}")
+        sources = []
+        for c in nb["cells"]:
+            s = "".join(c["source"]) if c["cell_type"] == "code" else ""
+            if s.startswith("%%"):              # skip a %%paid / %%rerun first line if present
+                s = s.split("\n", 1)[1]
+            sources.append(s)
+        pos = 0
+        for start in DEFINITION_CELLS:
+            idx = next((i for i in range(pos, len(sources))
+                        if (start[1:] in sources[i][:400] if start.startswith("~")
+                            else sources[i].lstrip().startswith(start))), None)
+            if idx is None:
+                raise RuntimeError(f"Could not find the notebook cell starting with {start!r}")
+            pos = idx + 1
+            src = sources[idx]
+            # Cell 21 also rewrites results/blocksworld/shared_subset.json; we only need its variables.
+            src = src.replace('(BW_RESULTS / "shared_subset.json").write_text(json.dumps(\n'
+                              '    {"seed": SUBSET_SEED, "size": SUBSET_SIZE, "note": "whole dataset", '
+                              '"ids": BW_SUBSET, "pilot_ids": BW_PILOT}, indent=2))\n', "")
             lines = [l for l in src.splitlines() if not l.lstrip().startswith(("%", "!"))]
             exec(compile("\n".join(lines), f"<notebook cell {idx}>", "exec"), ns)
     finally:
