@@ -11,13 +11,45 @@ data/** -text
 *.tar.gz binary
 *.zip binary
 
-# Saved evidence. Do NOT run "git add --renormalize" on results/.
+# Saved evidence: checkout gives exactly the committed bytes on every OS.
+# Do NOT run "git add --renormalize" on results/.
+results/** -text
 results/**/*.json -text
-# Saved generated source files; their SHA-256 (of LF bytes) is checked on replay.
 results/**/*.py -text
-# Note: results/**/*.txt, *.jsonl and *.csv are left alone on purpose. Some of
-# them were hashed as CRLF on Windows and Git stored them as LF, so no single
-# rule makes all of them match. See REPAIR_REPORT_2026-11-16.md (item 5).
+
+# Exceptions: these 29 results files were hashed on Windows as CRLF, but Git
+# stored them as LF. "eol=crlf" makes every checkout (Windows, macOS, Linux)
+# write CRLF again, which gives back the exact bytes that were hashed. The
+# committed files themselves are not changed. See REPAIR_REPORT_2026-11-16.md.
+results/boxoban/tos_seeded_v1/deadlock_check.json text eol=crlf
+results/boxoban/tos_seeded_v1/development_checks.json text eol=crlf
+results/boxoban/tos_seeded_v1/environment.json text eol=crlf
+results/boxoban/tos_seeded_v1/manifest.json text eol=crlf
+results/boxoban/tos_seeded_v1/runs/reference.jsonl text eol=crlf
+results/boxoban/tos_seeded_v1/runs/seed_11.jsonl text eol=crlf
+results/boxoban/tos_seeded_v1/runs/seed_22.jsonl text eol=crlf
+results/boxoban/tos_seeded_v1/runs/seed_33.jsonl text eol=crlf
+results/boxoban/tos_seeded_v1/seed_11/01_successor_raw_response.txt text eol=crlf
+results/boxoban/tos_seeded_v1/seed_11/02_goal_raw_response.txt text eol=crlf
+results/boxoban/tos_seeded_v1/seed_22/01_successor_raw_response.txt text eol=crlf
+results/boxoban/tos_seeded_v1/seed_22/02_goal_raw_response.txt text eol=crlf
+results/boxoban/tos_seeded_v1/seed_33/01_successor_raw_response.txt text eol=crlf
+results/boxoban/tos_seeded_v1/seed_33/02_goal_raw_response.txt text eol=crlf
+results/boxoban/tos_seeded_v1/selection.json text eol=crlf
+results/crosswords/tos_seeded_v1/seed_11/01_successor_raw_response.txt text eol=crlf
+results/crosswords/tos_seeded_v1/seed_11/02_goal_raw_response.txt text eol=crlf
+results/crosswords/tos_seeded_v1/seed_22/01_successor_raw_response.txt text eol=crlf
+results/crosswords/tos_seeded_v1/seed_22/02_goal_raw_response.txt text eol=crlf
+results/crosswords/tos_seeded_v1/seed_33/01_successor_raw_response.txt text eol=crlf
+results/crosswords/tos_seeded_v1/seed_33/02_goal_raw_response.txt text eol=crlf
+results/game24/tos_appendix_a_verification_2026_11_02/fresh_attempt_01_all1362.csv text eol=crlf
+results/game24/tos_seeded_v1/seed_11/01_successor_raw_response.txt text eol=crlf
+results/game24/tos_seeded_v1/seed_11/02_goal_raw_response.txt text eol=crlf
+results/game24/tos_seeded_v1/seed_22/01_successor_raw_response.txt text eol=crlf
+results/game24/tos_seeded_v1/seed_22/02_goal_raw_response.txt text eol=crlf
+results/game24/tos_seeded_v1/seed_33/01_successor_raw_response.txt text eol=crlf
+results/game24/tos_seeded_v1/seed_33/02_goal_raw_response.txt text eol=crlf
+results/game24/tot/upstream_reproduction_v5_omit_temperature_300_requests/pilot/result.json text eol=crlf
 
 # Vendored upstream code and licences. Their SHA-256 values are pinned in
 # data/SOURCES.json and in result manifests (e.g. the ToT v5 manifest).
