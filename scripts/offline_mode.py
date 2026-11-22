@@ -12,6 +12,7 @@ What it does:
       %%paid  -> the cell runs only when RUN_PAID is True (it can call the Azure API or needs the key).
       %%rerun -> the cell runs only when RERUN_LOCAL is True (it re-runs a local search whose results
                  are already saved; its own guard then refuses to overwrite them).
+      %%needs_local_archive <glob> / %%needs_saved <glob> -> the cell runs only if those files exist.
     A skipped cell prints one line and does nothing else.
   * While RUN_PAID and RERUN_LOCAL are both False, results/ is read-only for this notebook
     (results/_derived/ is still writable). Any attempt to write, replace or delete a file under
@@ -154,6 +155,17 @@ def setup_offline_mode(ns):
         else:
             print(f"Skipped: this cell needs raw API logs that are not in Git ({pattern}). "
                   "Copy them from the local evidence archive to replay it.")
+
+    @register_cell_magic
+    def needs_saved(line, cell):
+        """%%needs_saved <path or glob under the repo>: the cell reads saved result files that are not
+        in this checkout yet (for example results a team member has not pushed). It runs only if
+        those files are present. Added 2026-11-21 for the BlocksWorld hard-set notebook."""
+        pattern = line.strip()
+        if any(root.glob(pattern)):
+            get_ipython().run_cell(cell).raise_error()
+        else:
+            print(f"Skipped: this cell needs saved results that are not in this checkout yet ({pattern}).")
 
     if _offline():
         print("Offline mode ON: saved results only, no API calls. results/ is read-only "

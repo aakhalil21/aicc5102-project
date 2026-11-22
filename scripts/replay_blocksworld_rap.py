@@ -14,7 +14,11 @@ The notebook code is executed from the notebook file itself (definition cells on
 cell that builds the Azure client is NOT executed). Nothing under results/blocksworld/ is
 changed. Output goes to results/_derived/blocksworld/.
 
-Usage: python scripts/replay_blocksworld_rap.py
+Usage: python scripts/replay_blocksworld_rap.py [--suffix _2026-11-21]
+
+2026-11-21: with --suffix every output gets that suffix. Without it, the script refuses to change
+an existing output file, so the 325-problem files quoted in the paper are never overwritten (for
+example after copying in the newer rap_s1/ cache files from Haleema's laptop).
 """
 import csv
 import hashlib
@@ -23,7 +27,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "notebooks" / "03_haleema_blocksworld_completed_v5.ipynb"
+# 2026-11-21: the repaired v5 moved to archive/. It holds the code that produced rap_s0 and the first
+# part of rap_s1 (the v6 RAP prompts are the same; v6 only changed the runner/checkpointing).
+NOTEBOOK = ROOT / "archive" / "blocksworld_v5_repaired" / "03_haleema_blocksworld_completed_v5.ipynb"
 BW = ROOT / "results" / "blocksworld"
 OUT = ROOT / "results" / "_derived" / "blocksworld"
 
@@ -153,7 +159,24 @@ def replay(ns, tag, sample):
     return rows
 
 
+def _write_new(path, text):
+    """Write a derived file, but never change an existing one (use --suffix for a new version)."""
+    if path.exists():
+        old = path.read_bytes().decode("utf-8").replace("\r\n", "\n")
+        if old != text.replace("\r\n", "\n"):
+            raise SystemExit(f"{path.relative_to(ROOT)} exists with different content. Re-run with "
+                             "--suffix _YYYY-MM-DD to write a new version next to it.")
+        print(f"{path.name}: unchanged (same content), not rewritten")
+        return
+    path.write_bytes(text.encode("utf-8"))
+
+
 def main():
+    import argparse
+    import io
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--suffix", default="", help="added to every output file name, e.g. _2026-11-21")
+    sfx = ap.parse_args().suffix
     ns = load_namespace()
     OUT.mkdir(parents=True, exist_ok=True)
 
@@ -186,18 +209,19 @@ def main():
     uncertain = [r for r in run2 if r["status"] == "failed_call_then_continued"]
     from collections import Counter
     print("Run 2 status counts:", dict(Counter(r["status"] for r in run2)))
-    (OUT / "rap_run2_uncertain_ids.txt").write_text(
-        "# Run 2 problems with some replies missing but later replies cached. Not counted as completed.\n"
-        "# problem_id, missing replies\n"
-        + "".join(f"{r['problem_id']},{r['cache_misses']}\n" for r in uncertain), encoding="utf-8")
-    with (OUT / "rap_run2_replay.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(run2[0]))
-        w.writeheader(); w.writerows(run2)
-    (OUT / "rap_run2_completed_ids.txt").write_text("".join(r["problem_id"] + "\n" for r in done), encoding="utf-8")
+    _write_new(OUT / f"rap_run2_uncertain_ids{sfx}.txt",
+               "# Run 2 problems with some replies missing but later replies cached. Not counted as completed.\n"
+               "# problem_id, missing replies\n"
+               + "".join(f"{r['problem_id']},{r['cache_misses']}\n" for r in uncertain))
+    buf = io.StringIO(newline="")
+    w = csv.DictWriter(buf, fieldnames=list(run2[0]))
+    w.writeheader(); w.writerows(run2)
+    _write_new(OUT / f"rap_run2_replay{sfx}.csv", buf.getvalue())
+    _write_new(OUT / f"rap_run2_completed_ids{sfx}.txt", "".join(r["problem_id"] + "\n" for r in done))
     print(f"Run 2 replay: {len(done)} of {len(run2)} problems finished in the original run; "
           f"{sum(r['valid'] for r in done)} valid among them.")
     used = sum(r["llm_calls"] for r in done)
-    print(f"Saved: {OUT.relative_to(ROOT)}/rap_run2_completed_ids.txt and rap_run2_replay.csv "
+    print(f"Saved: {OUT.relative_to(ROOT)}/rap_run2_completed_ids{sfx}.txt and rap_run2_replay{sfx}.csv "
           f"(meter calls in completed problems: {used})")
     return 0
 

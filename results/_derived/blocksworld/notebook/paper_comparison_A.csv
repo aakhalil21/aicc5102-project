@@ -1,0 +1,6 @@
+row,dataset,model,runs,accuracy,LLM calls per run,"total search time, all problems"
+ToS paper (reported),502 (4-5 blocks),GPT-4,5,100% (all 5 runs),3.8,0.56 - 9.7 s
+ToS (paper code) (ours),502 (4-5 blocks),paper's GPT-4 code,5,"100.0% (runs: 100, 100, 100, 100, 100)",0 (paper's code reused),0.7 - 0.9 s
+"ToS (our model's code), attempt 1 (ours)",502 (4-5 blocks),ours (Azure),1,100.0% (runs: 100),2 (incl. unit-test feedback),1.0 - 1.0 s
+"ToS (our model's code), attempt 2 (ours)",502 (4-5 blocks),ours (Azure),1,0.0% (runs: 0),2 (incl. unit-test feedback),1.6 - 1.6 s
+"ToS (our model's code), attempt 3 (ours)",502 (4-5 blocks),ours (Azure),1,100.0% (runs: 100),2 (incl. unit-test feedback),1.1 - 1.1 s

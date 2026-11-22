@@ -14,6 +14,9 @@ Writes to results/_derived/blocksworld/:
   by_plan_length.csv        valid count per shortest-plan length, per run
   rap_run2_same_ids.csv     RAP run 2 (partial) next to every other run on the same IDs
   report_tables.md          the same tables in markdown
+
+2026-11-21: "--suffix _YYYY-MM-DD" reads rap_run2_replay<suffix>.csv and rap_run2_completed_ids<suffix>.txt
+and writes every output with the same suffix, so the 325-problem tables stay as they are.
 """
 import statistics
 from pathlib import Path
@@ -48,6 +51,9 @@ def as_bool(series):
     return series.astype(str).str.strip().str.lower().eq("true")
 
 
+SFX = ""
+
+
 def load_runs():
     frames = {}
     for group, label, name, kind in RUNS:
@@ -56,18 +62,23 @@ def load_runs():
         d["valid_bool"] = as_bool(d["valid"])
         frames[(group, label)] = (d.set_index("problem_id"), name, kind)
     # RAP run 2: partial, from the offline cache replay (only fully cached problems).
-    replay = OUT / "rap_run2_replay.csv"
-    ids_file = OUT / "rap_run2_completed_ids.txt"
+    replay = OUT / f"rap_run2_replay{SFX}.csv"
+    ids_file = OUT / f"rap_run2_completed_ids{SFX}.txt"
     if not replay.is_file() or not ids_file.is_file():
         raise SystemExit("Run scripts/replay_blocksworld_rap.py first (it makes the RAP run 2 files).")
     ids = [l.strip() for l in ids_file.read_text(encoding="utf-8").splitlines() if l.strip()]
     d = pd.read_csv(replay).set_index("problem_id").loc[ids]
     d["valid_bool"] = as_bool(d["valid"])
-    frames[("RAP", "run 2 (partial)")] = (d, "rap_s1/ via rap_run2_replay.csv", "adapted")
+    frames[("RAP", "run 2 (partial)")] = (d, f"rap_s1/ via rap_run2_replay{SFX}.csv", "adapted")
     return frames, ids
 
 
 def main():
+    global SFX
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--suffix", default="")
+    SFX = ap.parse_args().suffix
     OUT.mkdir(parents=True, exist_ok=True)
     frames, run2_ids = load_runs()
     # Shortest plan length per problem = BFS plan length of the oracle reference (all 502 valid).
@@ -81,7 +92,7 @@ def main():
                      "valid": int(d["valid_bool"].sum()), "denominator": len(d),
                      "valid_rate": round(d["valid_bool"].mean(), 4)})
     by_run = pd.DataFrame(rows)
-    by_run.to_csv(OUT / "summary_by_run.csv", index=False)
+    by_run.to_csv(OUT / f"summary_by_run{SFX}.csv", index=False)
 
     rep = []
     for group in ["ToS published functions", "ToS fresh (GPT-6 Luna)", "CoT zero-shot", "CoT 4-shot"]:
@@ -99,7 +110,7 @@ def main():
                 "mean_rate": "", "sample_sd_rate": "",
                 "note": "Not averaged: run 1 is complete (502), run 2 is partial (different denominator)"})
     repeated = pd.DataFrame(rep)
-    repeated.to_csv(OUT / "summary_repeated.csv", index=False)
+    repeated.to_csv(OUT / f"summary_repeated{SFX}.csv", index=False)
 
     lengths = sorted(shortest.unique())
     bl = []
@@ -110,7 +121,7 @@ def main():
             row[f"len_{L}"] = f"{int(d.loc[ids, 'valid_bool'].sum())}/{len(ids)}"
         bl.append(row)
     by_len = pd.DataFrame(bl)
-    by_len.to_csv(OUT / "by_plan_length.csv", index=False)
+    by_len.to_csv(OUT / f"by_plan_length{SFX}.csv", index=False)
 
     same = []
     for (group, label), (d, _, kind) in frames.items():
@@ -118,7 +129,7 @@ def main():
         same.append({"method": group, "run": label, "label": kind,
                      "valid_on_rap_run2_ids": int(sub["valid_bool"].sum()), "denominator": len(sub)})
     same = pd.DataFrame(same)
-    same.to_csv(OUT / "rap_run2_same_ids.csv", index=False)
+    same.to_csv(OUT / f"rap_run2_same_ids{SFX}.csv", index=False)
 
     def md(df):
         cols = list(df.columns)
@@ -156,7 +167,7 @@ RAP run 1 exactly). Only problems with every model reply saved are counted.
 
 {md(same)}
 """
-    (OUT / "report_tables.md").write_text(text, encoding="utf-8")
+    (OUT / f"report_tables{SFX}.md").write_text(text, encoding="utf-8")
     print(by_run.to_string(index=False))
     print(repeated.to_string(index=False))
     print(same.to_string(index=False))

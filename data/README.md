@@ -7,6 +7,7 @@ We use these existing datasets for our Thought of Search project. Source files a
 | game24 | Puzzles from the official ToT repository | 1,362 rows |
 | crosswords | ToT clues and answer grids; AutoToS candidate lists | 20 puzzles |
 | blocksworld | AutoToS PDDL problems and domain | 502 problems: 447 four-block and 55 five-block |
+| blocksworld_hard | 850 PDDL problems, `domain_bw.pddl`, `prompts.json` (from Haleema's Archive.zip, 2026-11-21; **source and citation still a TODO**) | 850 problems: 50 for each size from 4 to 20 blocks |
 | prontoqa | AutoToS example_pool.json | 4,000 examples |
 
 ## Important details
@@ -15,6 +16,8 @@ We use these existing datasets for our Thought of Search project. Source files a
 - The 20-puzzle crossword file is deliberately used instead of the larger mini0505.json file.
 - BlocksWorld files are byte-identical to RAP's generated_basic collection. The domain definition is supplied alongside blocks_instances/.
 - The PrOntoQA pool exactly matches the 4,000 in-context examples in RAP's data/prontoqa/345hop_random_true.json, in order. It is not RAP's separate 500 test examples. Do not use evaluation questions as prompt demonstrations.
+- blocksworld_hard/ is used by `notebooks/04_haleema_blocksworld_hard100.ipynb`. `manifest_sha256.json` lists the SHA-256 of all 852 files, and `scripts/verify_datasets.py` checks them, plus: 50 problems per size (IDs 1-50 = 4 blocks, ..., 801-850 = 20 blocks), consistent states, no duplicates, goals with only `on` facts (1-18 per problem, median 9), 850/850 prompts matching the PDDL, and the seed-2026 pilot IDs. Where the dataset comes from is not recorded yet; do not cite it until Haleema adds the source.
+- Known inconsistency in blocksworld_hard/, left unchanged: `domain_bw.pddl` uses `on-table`, `arm-empty`, `pickup` and `putdown`, but the problem files use `ontable` and `handempty` (and the notebook uses `pick-up` and `put-down`). A PDDL planner given both files as they are would reject them. The notebook never reads `domain_bw.pddl`; its own action rules and validator define the domain.
 - AutoToS is a follow-up method, not the original ToS implementation. Borrowing its data does not mean we are reproducing AutoToS.
 - These files need no API key. New LLM calls require separate model access.
 - Dataset integrity checks are not a claim that we have reproduced the paper's solver results.

@@ -3058,5 +3058,26 @@
     "sha256": "cd2d341de1d3781e993e9859b1a36e8bfe12c84507c0a52f21c0220743af475b",
     "source": "https://github.com/princeton-nlp/tree-of-thought-llm/blob/8050e67d0e3a0fddc424d7fa5801538722a4c4cc/LICENSE",
     "source_commit": "8050e67d0e3a0fddc424d7fa5801538722a4c4cc"
+  },
+  {
+    "path": "data/blocksworld_hard/domain_bw.pddl",
+    "sha256": "e973aeb04a9137d510bde7019d6f18057d7984187994a79c06629f8c1fb040bd",
+    "source": "TODO(Haleema): original source and citation of this 850-problem dataset are not recorded. Received as Archive.zip from Haleema on 2026-11-21. Do not guess; fill in the URL, commit or paper.",
+    "source_commit": null,
+    "note": "Known inconsistency, left unchanged: domain_bw.pddl (domain blocksworld-4ops) uses the predicates on-table / arm-empty and actions pickup / putdown, but the problem files use ontable / handempty and the notebook uses pick-up / put-down. A PDDL planner given both files as they are would reject them. The notebook does not read domain_bw.pddl: its own bw_apply rules and validator define the domain."
+  },
+  {
+    "path": "data/blocksworld_hard/prompts.json",
+    "sha256": "32f35503892b74bafe8f0b2c355cbd422a17e9a873667518319eb3499a5e113c",
+    "source": "TODO(Haleema): original source and citation of this 850-problem dataset are not recorded. Received as Archive.zip from Haleema on 2026-11-21. Do not guess; fill in the URL, commit or paper.",
+    "source_commit": null,
+    "note": "850 entries {instance_id, prompt}; 850/850 match their PDDL file."
+  },
+  {
+    "path": "data/blocksworld_hard/manifest_sha256.json",
+    "sha256": "1add130bf34a4ff3428605a30877a4023bcc8e4723f7b3064e4916b822b52a94",
+    "source": "TODO(Haleema): original source and citation of this 850-problem dataset are not recorded. Received as Archive.zip from Haleema on 2026-11-21. Do not guess; fill in the URL, commit or paper.",
+    "source_commit": null,
+    "note": "SHA-256 of all 852 dataset files (850 ground_truth/instance-*.pddl, domain, prompts)."
   }
 ]

@@ -1,0 +1,15 @@
+method,2-step,4-step,6-step,8-12 steps,13-24 steps
+"CoT (paper, LLaMA-33B, 4-shot)",0.17,0.02,0.00,-,-
+"CoT pass@10 (paper, LLaMA-33B)",0.23,0.07,0.00,-,-
+"CoT (paper, GPT-4)",0.50,0.63,0.40,-,-
+"RAP(10) (paper, LLaMA-33B, 10 iters)",1.00,0.86,0.26,-,-
+"RAP(20) (paper, LLaMA-33B, 20 iters)",1.00,0.88,0.42,-,-
+problems per group (paper),30,57,114,-,-
+"CoT-4shot (ours, mean of 3 runs)",0.97,0.98,0.96,0.97,1.00
+"CoT-0shot (ours, mean of 3 runs)",1.00,0.99,0.96,0.96,1.00
+"RAP (ours, 1 run)",1.00,0.96,0.93,0.81,1.00
+"ToS (paper code) (ours, mean of 5 runs)",1.00,1.00,1.00,1.00,1.00
+"ToS (our model's code), attempt 1 (ours, 1 run)",1.00,1.00,1.00,1.00,1.00
+"ToS (our model's code), attempt 2 (ours, 1 run)",0.00,0.00,0.00,0.00,0.00
+"ToS (our model's code), attempt 3 (ours, 1 run)",1.00,1.00,1.00,1.00,1.00
+problems per group (ours),30,57,114,299,2

@@ -33,7 +33,7 @@ We never mix exact and adapted numbers in one table row without a label. `result
 | `scripts/` | Runners, validators, audits and offline checks used by the notebooks. |
 | `data/` | Datasets (with SHA-256 values in `data/SOURCES.json`). |
 | `results/` | Saved evidence: every model reply, result CSV and manifest. **Treat as read-only.** |
-| `results/_derived/` | Tables we rebuilt later from the saved files (for example the BlocksWorld summary). |
+| `results/_derived/` | Tables we rebuilt later from the saved files (for example the BlocksWorld summary). The hard-set tables, plots and settings table go to `results/_derived/blocksworld_hard/`. |
 | `results/INDEX.md` | One table with every experiment and its headline number. |
 | `reports/` | Markdown reports with the details of each part. |
 | `docs & reports/` | PDF reports and the task plan; `drafts/` has an old Word draft. |
@@ -72,6 +72,7 @@ With both `False` (the default), **Restart & Run All replays the saved results o
 - Cells starting with `%%paid` can call the Azure API (or need the key). They are skipped.
 - Cells starting with `%%rerun` would re-run a local search and rewrite saved files. They are skipped.
 - Cells starting with `%%needs_local_archive` need raw API logs that we keep out of Git (they are large). On a fresh clone they are skipped with a message; the summary files they produced are in Git.
+- Cells starting with `%%needs_saved` (hard-set notebook only) need saved result files that are not in Git yet. They are skipped with a message until those files are in the repo.
 - `results/` is read-only for the notebook while offline (only `results/_derived/` can be written), so a replay can never overwrite evidence.
 
 | Notebook | `%%paid` cells | `%%rerun` cells | `%%needs_local_archive` cells |
@@ -82,10 +83,11 @@ With both `False` (the default), **Restart & Run All replays the saved results o
 | `02_maryam_prontoqa_cot.ipynb` | 12 | 0 | 0 |
 | `02_maryam_prontoqa_tos.ipynb` | 7 | 16 | 0 |
 | `02_maryam_satlib_tos.ipynb` | 6 | 15 | 0 |
-| `03_haleema_blocksworld_completed_v5.ipynb` | 9 | 3 | 0 |
+| `03_haleema_blocksworld_completed_v6.ipynb` | 11 | 3 | 1 |
+| `04_haleema_blocksworld_hard100.ipynb` | 9 | 2 | 0 (+7 `%%needs_saved`) |
 | `04_boxoban_tos_extension.ipynb` | 1 | 0 | 0 |
 
-The code for this is in `scripts/offline_mode.py`. We checked that all eight notebooks run from a fresh kernel with no `.env` and no errors (see `REPAIR_REPORT_2026-11-16.md`).
+The code for this is in `scripts/offline_mode.py`. We checked that all eight notebooks run from a fresh kernel with no `.env` and no errors (see `REPAIR_REPORT_2026-11-16.md`). On 2026-11-21 we checked the two BlocksWorld notebooks again in the same way, with `openai` blocked (see `REPAIR_REPORT_2026-11-21.md`).
 
 ## Notebook order and the data each one needs
 
@@ -97,7 +99,8 @@ The code for this is in `scripts/offline_mode.py`. We checked that all eight not
 | 2b | `02_maryam_prontoqa_cot.ipynb` | same | In Git. |
 | 2c | `02_maryam_prontoqa.ipynb` | same | In Git. This is the full PrOntoQA notebook (ToS + CoT + RAP); 2a and 2b are its ToS and CoT parts. |
 | 2d | `02_maryam_satlib_tos.ipynb` | `data/satlib/*.tar.gz` | In Git. If an archive is missing, run `python scripts/fetch_satlib.py` (downloads from the official SATLIB page and checks the SHA-256 against our manifest). |
-| 3 | `03_haleema_blocksworld_completed_v5.ipynb` | `data/blocksworld/` | In Git. |
+| 3 | `03_haleema_blocksworld_completed_v6.ipynb` | `data/blocksworld/` | In Git. (The repaired v5 is in `archive/blocksworld_v5_repaired/`; Haleema's original v6 is in `archive/haleema_2026-11-21/`.) |
+| 3b | `04_haleema_blocksworld_hard100.ipynb` | `data/blocksworld_hard/` (850 problems, 4-20 blocks) | Data in Git (source and citation still a TODO, see `data/SOURCES.json`). Results (`results/blocksworld_hard/`) are **not in Git yet**: until Haleema pushes them, the results cells are skipped. |
 | 4 | `04_boxoban_tos_extension.ipynb` | `data/boxoban/raw/`, `data/boxoban/audit.sqlite` | Not in Git (about 365 MB). The section A cell downloads the pinned DeepMind archive and checks every file hash (free, no API). |
 
 ## Useful scripts
@@ -110,7 +113,9 @@ The code for this is in `scripts/offline_mode.py`. We checked that all eight not
 | `scripts/replay_blocksworld_rap.py` | Replays RAP from the saved cache to find which problems RAP run 2 finished. |
 | `scripts/audit_blocksworld_usage.py` | Compares BlocksWorld call/token counts with the saved responses. |
 | `scripts/check_blocksworld_fresh_goal.py` | Tests the three saved fresh BlocksWorld goal functions. |
+| `scripts/check_blocksworld_hard_ours_goal.py` | Same goal-function test for the 5 ToS-ours attempts on the hard set. |
+| `scripts/audit_blocksworld_hard_usage.py` | Paid usage of the hard set from its response cache (run it where `results/blocksworld_hard/llm_cache/` is). |
 
 ## AI use
 
-We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `REPAIR_REPORT_2026-11-16.md`. We ran the experiments ourselves and kept every saved output.
+We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `REPAIR_REPORT_2026-11-16.md`. Merging Haleema's v6 and hard-set notebooks on 2026-11-21 was also done with Claude Code (`REPAIR_REPORT_2026-11-21.md`). We ran the experiments ourselves and kept every saved output.
