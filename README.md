@@ -1,21 +1,33 @@
 # Thought of Search: reproduction and comparison with CoT, ToT and RAP
 
+- **Team:** Awwab Khalil (60105648), Maryam Alsendi (60322591), Haleema Sadia (60328150).
+- **Course:** AICC5102 Principles of AI, Section 3, Fall 2026. Instructor: Dr. Elyor Kodirov.
+- **Paper reproduced:** Katz, Kokel, Srinivas and Sohrabi, *Thought of Search: Planning with Language Models Through the Lens of Efficiency*, NeurIPS 2024 ([arXiv 2404.11833](https://arxiv.org/abs/2404.11833)).
+
 Group project for **AICC5102 Principles of AI**. We reproduce *Thought of Search* (ToS, Katz et al., NeurIPS 2024) and compare it with Chain of Thought (CoT), Tree of Thoughts (ToT) and RAP. Our model is Azure **GPT-6 Luna**.
 
 - ToS: the LLM writes a successor function and a goal test once; a normal search (BFS/DFS) then solves every problem with no more LLM calls.
 - CoT, ToT and RAP call the LLM for every problem (CoT once, ToT and RAP many times).
 
-We ran the four domains of the paper (Game of 24, Mini Crosswords, PrOntoQA, BlocksWorld) and two extensions (Boxoban and SATLIB). **All results are listed in [results/INDEX.md](results/INDEX.md)**, with the folder and the notebook that replays each one.
+We ran the four domains of the paper (Game of 24, Mini Crosswords, PrOntoQA, BlocksWorld) and five extensions:
+
+- crossword candidate removal;
+- Game of 24 numerical precision;
+- Boxoban;
+- SATLIB, with BFS, DFS, DPLL and CDCL over the same generated functions;
+- harder BlocksWorld (100 problems, 4–20 blocks).
+
+**All results are listed in [results/INDEX.md](results/INDEX.md)**, with the folder and the notebook that replays each one.
 
 Paper: [Thought of Search](https://arxiv.org/abs/2404.11833) · [AutoToS code](https://github.com/IBM/AutoToS) · [Tree of Thoughts](https://arxiv.org/abs/2305.10601) ([code](https://github.com/princeton-nlp/tree-of-thought-llm)) · [RAP](https://arxiv.org/abs/2305.14992)
 
 ## Who did what
 
-| Member | Work |
-| --- | --- |
-| Awwab Khalil | Game of 24 and Mini Crosswords (ToS, CoT, ToT), the crossword candidate-removal and Game24 precision extensions, and the Boxoban extension |
-| Maryam Alsendi | PrOntoQA (ToS, CoT, RAP), the SATLIB extension, and the shared setup (Azure connection, `.env` handling) |
-| Haleema Sadia | BlocksWorld (ToS, CoT, RAP) and the combined results |
+- **Awwab Khalil:** Game of 24 and Mini Crosswords (ToS, CoT, both ToT versions), the crossword candidate-removal and numerical-precision experiments, the Boxoban extension, seeded ToS runs, and paper integration.
+- **Maryam Alsendi:** PrOntoQA (published and fresh ToS, structured CoT on three question sets, RAP), the SATLIB extension, and shared setup.
+- **Haleema Sadia:** BlocksWorld (published ToS, the reachable-state soundness check, CoT zero- and four-shot, RAP), the hard BlocksWorld extension (ToS with BFS, GBFS and model-written heuristics, CoT, RAP) and combined results.
+
+All members reviewed results and the paper.
 
 ## Exact reproduction vs adapted runs (labelling rule)
 
@@ -58,6 +70,39 @@ You **do not need an API key** to replay our results. Only for new paid calls: c
 
 Line endings: `.gitattributes` keeps the exact bytes of data and evidence files, so the SHA-256 checks pass on Windows, macOS and Linux.
 
+## Commands to reproduce the paper's numbers (offline, no API key)
+
+Run from the repository root with the virtual environment active. Each command executes a notebook with `RUN_PAID = False` and `RERUN_LOCAL = False` (the defaults), so it only replays saved results. The executed copies go to `_replay/` (ignored by Git); the originals in `notebooks/` are not changed.
+
+```powershell
+python scripts/verify_datasets.py                 # dataset SHA-256 checks
+python scripts/rebuild_blocksworld_summary.py     # BlocksWorld summary tables (Table 1, Table 3)
+
+jupyter nbconvert --to notebook --execute notebooks/01_awwab_game24_crosswords.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+jupyter nbconvert --to notebook --execute notebooks/02_maryam_prontoqa_tos.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+jupyter nbconvert --to notebook --execute notebooks/02_maryam_prontoqa_cot.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+jupyter nbconvert --to notebook --execute notebooks/02_maryam_prontoqa.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+jupyter nbconvert --to notebook --execute notebooks/02_maryam_satlib_tos.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+jupyter nbconvert --to notebook --execute notebooks/03_haleema_blocksworld_completed_v6.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+jupyter nbconvert --to notebook --execute notebooks/04_haleema_blocksworld_hard100.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+jupyter nbconvert --to notebook --execute notebooks/04_boxoban_tos_extension.ipynb --output-dir _replay --ExecutePreprocessor.timeout=1800
+```
+
+`00_test_azure_api.ipynb` is left out: it only tests the Azure connection and every cell is paid.
+
+| Notebook | Paper table / section it reproduces |
+| --- | --- |
+| `01_awwab_game24_crosswords.ipynb` | Table 1 (Game of 24, Mini Crosswords), Table 2 (code defects), Section 4.2 (crossword candidate removal, Game of 24 numerical precision), Table 3 (CoT, both ToT versions), Appendix B (seeded and paper-prompt ToS runs) |
+| `02_maryam_prontoqa_tos.ipynb` | Table 1 (PrOntoQA ToS), Table 2 (code defects) |
+| `02_maryam_prontoqa_cot.ipynb` | Table 3 (structured CoT, sets A–C) |
+| `02_maryam_prontoqa.ipynb` | Table 1 and Table 3 (full PrOntoQA notebook: ToS, CoT, RAP) |
+| `02_maryam_satlib_tos.ipynb` | Section 4.2 (SATLIB: BFS, DFS, DPLL, CDCL) |
+| `03_haleema_blocksworld_completed_v6.ipynb` | Table 1 (BlocksWorld ToS), Table 2 (code defects), Table 3 (CoT, RAP), Appendix B (reachable-state soundness check) |
+| `04_haleema_blocksworld_hard100.ipynb` | Section 4.2 (hard BlocksWorld) |
+| `04_boxoban_tos_extension.ipynb` | Section 4.2 (Boxoban) |
+
+`scripts/verify_datasets.py` checks the inputs of every table; `scripts/rebuild_blocksworld_summary.py` rebuilds the BlocksWorld rows of Table 1 and Table 3 in `results/_derived/blocksworld/`.
+
 ## Offline mode: `RUN_PAID = False`
 
 The first code cell of every notebook sets:
@@ -72,7 +117,7 @@ With both `False` (the default), **Restart & Run All replays the saved results o
 - Cells starting with `%%paid` can call the Azure API (or need the key). They are skipped.
 - Cells starting with `%%rerun` would re-run a local search and rewrite saved files. They are skipped.
 - Cells starting with `%%needs_local_archive` need raw API logs that we keep out of Git (they are large). On a fresh clone they are skipped with a message; the summary files they produced are in Git.
-- Cells starting with `%%needs_saved` (hard-set notebook only) need saved result files that are not in Git yet. They are skipped with a message until those files are in the repo.
+- Cells starting with `%%needs_saved` (hard-set notebook only) need the hard-set per-problem result files, which are not included. They are skipped with a message; the hard-set numbers come from the saved outputs of the executed notebook.
 - `results/` is read-only for the notebook while offline (only `results/_derived/` can be written), so a replay can never overwrite evidence.
 
 | Notebook | `%%paid` cells | `%%rerun` cells | `%%needs_local_archive` cells |
@@ -100,7 +145,7 @@ The code for this is in `scripts/offline_mode.py`. We checked that all eight not
 | 2c | `02_maryam_prontoqa.ipynb` | same | In Git. This is the full PrOntoQA notebook (ToS + CoT + RAP); 2a and 2b are its ToS and CoT parts. |
 | 2d | `02_maryam_satlib_tos.ipynb` | `data/satlib/*.tar.gz` | In Git. If an archive is missing, run `python scripts/fetch_satlib.py` (downloads from the official SATLIB page and checks the SHA-256 against our manifest). |
 | 3 | `03_haleema_blocksworld_completed_v6.ipynb` | `data/blocksworld/` | In Git. (The repaired v5 is in `archive/blocksworld_v5_repaired/`; Haleema's original v6 is in `archive/haleema_2026-11-21/`.) |
-| 3b | `04_haleema_blocksworld_hard100.ipynb` | `data/blocksworld_hard/` (850 problems, 4-20 blocks) | Data in Git (source and citation still a TODO, see `data/SOURCES.json`). Results (`results/blocksworld_hard/`) are **not in Git yet**: until Haleema pushes them, the results cells are skipped. |
+| 3b | `04_haleema_blocksworld_hard100.ipynb` | `data/blocksworld_hard/` (850 problems, 4-20 blocks) | Data in Git (source and citation still a TODO, see `data/SOURCES.json`). The hard-set per-problem result files are not included; its numbers come from the saved outputs of the executed notebook, and the `%%needs_saved` cells are skipped with a message. |
 | 4 | `04_boxoban_tos_extension.ipynb` | `data/boxoban/raw/`, `data/boxoban/audit.sqlite` | Not in Git (about 365 MB). The section A cell downloads the pinned DeepMind archive and checks every file hash (free, no API). |
 
 ## Useful scripts
@@ -118,4 +163,4 @@ The code for this is in `scripts/offline_mode.py`. We checked that all eight not
 
 ## AI use
 
-We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `REPAIR_REPORT_2026-11-16.md`. Merging Haleema's v6 and hard-set notebooks on 2026-11-21 was also done with Claude Code (`REPAIR_REPORT_2026-11-21.md`). We ran the experiments ourselves and kept every saved output.
+We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `REPAIR_REPORT_2026-11-16.md`. Merging Haleema's v6 and hard-set notebooks on 2026-11-21 was also done with Claude Code (`REPAIR_REPORT_2026-11-21.md`), as was the final submission clean-up on 2026-11-25 (`REPAIR_REPORT_2026-11-25.md`). Awwab used Codex for code changes from written specifications, and reviewed the diffs. Claude was used to review the repository and to draft the paper text, tables and figures from our saved result files; every number was checked against those files. We ran the experiments ourselves and kept every saved output.

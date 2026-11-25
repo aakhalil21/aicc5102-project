@@ -46,8 +46,8 @@ We never put exact and adapted numbers in the same row. "Notebook" means the cel
 | PrOntoQA | Structured CoT, set A, runs 1–3 | adapted | `prontoqa/cot_comparison_seed42*/` | answers 100/100 each run; valid proofs 88, 88, 88 /100 | `02_maryam_prontoqa_cot.ipynb` |
 | PrOntoQA | Structured CoT, set B, runs 1–3 | adapted | `prontoqa/cot_additional_set_b*/` | answers 100/100 each run; valid proofs 89, 89, 90 /100 | `02_maryam_prontoqa_cot.ipynb` |
 | PrOntoQA | Structured CoT, set C, runs 1–3 | adapted | `prontoqa/cot_additional_set_c*/` | answers 100/100 each run; valid proofs 94, 93, 93 /100 | `02_maryam_prontoqa_cot.ipynb` |
-| PrOntoQA | RAP-MCTS v2, set A, run 1 | adapted | `prontoqa/rap_mcts_set_a_run01/` | 93/100 correct (93 valid proofs) | `02_maryam_prontoqa.ipynb` |
-| PrOntoQA | RAP-MCTS v2, set A, run 2 | adapted | `prontoqa/rap_mcts_set_a_run02/` | 97/100 correct (97 valid proofs) | `02_maryam_prontoqa.ipynb` |
+| PrOntoQA | RAP-MCTS v2, set A, run 1 | adapted (our own adaptation, no token probabilities) | `prontoqa/rap_mcts_set_a_run01/` | 93/100 correct (93 valid proofs) | `02_maryam_prontoqa.ipynb` |
+| PrOntoQA | RAP-MCTS v2, set A, run 2 | adapted (our own adaptation, no token probabilities) | `prontoqa/rap_mcts_set_a_run02/` | 97/100 correct (97 valid proofs) | `02_maryam_prontoqa.ipynb` |
 
 ## BlocksWorld (502 problems)
 
@@ -58,22 +58,22 @@ We never put exact and adapted numbers in the same row. "Notebook" means the cel
 | BlocksWorld | Fresh ToS (GPT-6 Luna), attempts 1–3 | adapted | `blocksworld/tos_fresh0{1,2,3}_all502.csv`, `blocksworld/fresh_tos/` | per attempt (not a mean): 502/502, 0/502, 502/502 (attempt 2 goal test `state == goal_state` is wrong; see `_derived/blocksworld/fresh_goal_check.csv`) | `03_haleema_blocksworld_completed_v6.ipynb`, `scripts/check_blocksworld_fresh_goal.py` |
 | BlocksWorld | CoT zero-shot, repeats 1–3 | adapted | `blocksworld/cot0_s{0,1,2}_results.csv` | 485, 482, 486 /502 (mean 484.33, sample SD 2.08) | `03_haleema_blocksworld_completed_v6.ipynb`, `scripts/rebuild_blocksworld_summary.py` |
 | BlocksWorld | CoT 4-shot, repeats 1–3 | adapted | `blocksworld/cot4_s{0,1,2}_results.csv` | 490, 486, 486 /502 (mean 487.33, sample SD 2.31) | same |
-| BlocksWorld | RAP, run 1 (complete) | adapted | `blocksworld/rap_s0_results.csv` | 435/502 | same |
-| BlocksWorld | RAP, run 2 (partial, stopped by keyboard interrupt) | adapted | `blocksworld/rap_s1/` (cache only), `_derived/blocksworld/rap_run2_*` | 283/325 on the 325 problems it finished (found by `scripts/replay_blocksworld_rap.py`); on the same 325 IDs: published ToS 325, RAP run 1 284, CoT0 318/317/317, CoT4 315/313/316 | `scripts/replay_blocksworld_rap.py`, `scripts/rebuild_blocksworld_summary.py` |
+| BlocksWorld | RAP, run 1 (complete) | adapted (our own adaptation, no token probabilities) | `blocksworld/rap_s0_results.csv` | 435/502 | same |
+| BlocksWorld | RAP, run 2 (partial, stopped by keyboard interrupt) | adapted (our own adaptation, no token probabilities) | `blocksworld/rap_s1/` (cache only), `_derived/blocksworld/rap_run2_*` | 283/325 on the 325 problems it finished (found by `scripts/replay_blocksworld_rap.py`); on the same 325 IDs: published ToS 325, RAP run 1 284, CoT0 318/317/317, CoT4 315/313/316 | `scripts/replay_blocksworld_rap.py`, `scripts/rebuild_blocksworld_summary.py` |
 
 API use note: the RAP run 1 CSV counts 20,464 calls and 10.03M tokens, but these include repeated prompts served from the cache. There are 10,205 unique saved responses with 5.75M tokens (`_derived/blocksworld_usage_audit.csv`). The notebook now labels the CSV numbers "method calls (incl. cache reuse)" and shows the paid responses next to them.
 
 RAP run 2 note (2026-11-21): Haleema's v6 notebook shows that RAP run 2 was resumed with paid calls **after** the repair (`349 problems already done (checkpoint), 153 to go`, then at least `[360/502]` before another stop). Her laptop has 6,923 `rap_s1` cache files; the repo has 6,238. Until her new cache files and `checkpoints/rap_s1.jsonl` are in the repo, **283/325 stays the reported number** (it is also the number in the paper and slides). See `REPAIR_REPORT_2026-11-21.md`.
 
-## BlocksWorld hard set (100 problems, 4–20 blocks) — preliminary
+## BlocksWorld hard set (100 problems, 4–20 blocks)
 
 Data: `data/blocksworld_hard/` (850 problems, 50 per size; checked by `scripts/verify_datasets.py`; source/citation still a TODO). Sample: 100 problems, seed 2026. Notebook: `04_haleema_blocksworld_hard100.ipynb`.
 
-**The result files (`results/blocksworld_hard/`) are not in the repo yet.** The numbers below are read from the saved outputs of Haleema's executed notebook. They become final only when the files are pushed and sections 8–11 are re-run offline. Derived tables will go to `results/_derived/blocksworld_hard/`.
+The hard-set per-problem result files are not included; its numbers come from the saved outputs of the executed notebook, and the `%%needs_saved` cells are skipped with a message.
 
 Only **ToS-paper BFS** is close to the paper. Every other row is **adapted** (GBFS, the LLM heuristic, the new CoT examples, and the RAP time cap, depth, token limit and reasoning effort are ours).
 
-| Domain | Run | Label | Result folder (when pushed) | Headline number (preliminary) | Replay |
+| Domain | Run | Label | Result folder (not included) | Headline number | Replay |
 | --- | --- | --- | --- | --- | --- |
 | BW hard | Published ToS functions + BFS, runs 1–5 (= the 5 published function pairs, not 5 repeats) | exact reproduction | `blocksworld_hard/tos_run{1..5}_bfs_results.csv` | 25/100 for each run; nothing above 8 blocks solved | `04_haleema_blocksworld_hard100.ipynb` |
 | BW hard | Published ToS functions + GBFS (goal-count heuristic), runs 1–5 | adapted (GBFS is our extension) | `blocksworld_hard/tos_run{1..5}_gbfs_results.csv` | 77, 83, 83, 78, 83 /100 | same |
@@ -82,8 +82,8 @@ Only **ToS-paper BFS** is close to the paper. Every other row is **adapted** (GB
 | BW hard | CoT zero-shot, runs 1–5 | adapted | `blocksworld_hard/cot0_s{0..4}_results.csv` | 87, 90, 81, 85, 87 /100 | same |
 | BW hard | CoT 4-shot (new examples, blocks u–z), runs 1–5 | adapted | `blocksworld_hard/cot4_s{0..4}_results.csv` | 93, 92, 89, 91, 92 /100 | same |
 | BW hard | CoT zero-shot, dataset text (colour names), runs 1–5 | adapted | `blocksworld_hard/cotnl_s{0..4}_results.csv` | 88, 80, 85, 72, 81 /100 | same |
-| BW hard | RAP, runs 0 and 1 (complete) | adapted | `blocksworld_hard/rap_s{0,1}_results.csv` | 30/100, 31/100 (many failures stop at the 1,200 s cap) | same |
-| BW hard | RAP, run 2 (partial, stopped by keyboard interrupt) | adapted | `blocksworld_hard/checkpoints/rap_s2.jsonl` | not counted as a run; about 30 problems finished (exact count when the checkpoint is pushed) | same |
+| BW hard | RAP, runs 0 and 1 (complete) | adapted (our own adaptation, no token probabilities) | `blocksworld_hard/rap_s{0,1}_results.csv` | 30/100, 31/100 (many failures stop at the 1,200 s cap) | same |
+| BW hard | RAP, run 2 (partial, stopped by keyboard interrupt) | adapted (our own adaptation, no token probabilities) | `blocksworld_hard/checkpoints/rap_s2.jsonl` | not counted as a run; about 30 problems finished (exact count when the checkpoint is pushed) | same |
 
 ## Boxoban (extension, 60 held-out boards)
 
