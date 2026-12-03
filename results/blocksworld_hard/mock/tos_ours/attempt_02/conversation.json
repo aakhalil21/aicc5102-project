@@ -1,0 +1,59 @@
+{
+ "messages": [
+  {
+   "role": "user",
+   "content": "I am playing with a set of blocks where I need to arrange the blocks into stacks. Here are the actions I can do\nPick up a block\nUnstack a block from on top of another block\nPut down a block\nStack a block on top of another block\nI have the following restrictions on my actions:\nI can only pick up or unstack one block at a time.\nI can only pick up or unstack a block if my hand is empty.\nI can only pick up a block if the block is on the table and the block is clear. A block is clear if the block has no other blocks on top of it and if the block is not picked up.\nI can only unstack a block from on top of another block if the block I am unstacking was really on top of the other block.\nI can only unstack a block from on top of another block if the block I am unstacking is clear.\nOnce I pick up or unstack a block, I am holding the block.\nI can only put down a block that I am holding.\nI can only stack a block on top of another block if I am holding the block being stacked.\nI can only stack a block on top of another block if the block onto which I am stacking the block is clear.\nOnce I put down or stack a block, my hand becomes empty.\nIf a state is defined by a list of following predicates \"clear block\", \"on-table block\", \"arm-empty\", \"holding block\", and \"on block1 block2\", how are successor states defined? Provide only the python code that returns a list of successor states for a state.\nRepresent a state as a Python set of strings, for example {\"clear a\", \"on-table a\", \"on b a\", \"arm-empty\"}, and return each successor as a new set of strings."
+  },
+  {
+   "role": "assistant",
+   "content": "```python\ndef successor_states(state):\n    clear = {p.split()[1] for p in state if p.startswith(\"clear \")}\n    table = {p.split()[1] for p in state if p.startswith(\"on-table \")}\n    held = [p.split()[1] for p in state if p.startswith(\"holding \")]\n    on = [(p.split()[1], p.split()[2]) for p in state if p.startswith(\"on \")]\n    out = []\n    if \"arm-empty\" in state:\n        for b in clear & table:\n            s = set(state); s -= {f\"clear {b}\", f\"on-table {b}\", \"arm-empty\"}; s.add(f\"holding {b}\"); out.append(s)\n        for t, u in on:\n            if t in clear:\n                s = set(state); s -= {f\"on {t} {u}\", f\"clear {t}\", \"arm-empty\"}; s |= {f\"holding {t}\", f\"clear {u}\"}; out.append(s)\n    for h in held:\n        s = set(state); s.discard(f\"holding {h}\"); s |= {\"arm-empty\", f\"clear {h}\", f\"on-table {h}\"}; out.append(s)\n        for u in clear:\n            if u != h:\n                s = set(state); s -= {f\"holding {h}\", f\"clear {u}\"}; s |= {\"arm-empty\", f\"on {h} {u}\"}; out.append(s)\n    return out\n```"
+  },
+  {
+   "role": "user",
+   "content": "Provide only the python code that tests whether a state is a goal state. Assume that the goal configuration is provided in the same format. The function must be called is_goal_state(state, goal_state)."
+  },
+  {
+   "role": "assistant",
+   "content": "```python\ndef is_goal_state(state, goal_state):\n    return set(goal_state) <= set(state)\n```"
+  },
+  {
+   "role": "user",
+   "content": "FEEDBACK: for state ['clear a', 'clear b', 'clear c', 'holding d', 'on-table a', 'on-table b', 'on-table c'] your function returns 4 successors but the rules allow 4. Wrong successors returned: [['clear a', 'clear b', 'arm-empty', 'on d c', 'on-table a', 'on-table b', 'on-table c'], ['clear a', 'clear c', 'arm-empty', 'on d b', 'on-table a', 'on-table b', 'on-table c'], ['clear b', 'clear c', 'arm-empty', 'on d a', 'on-table a', 'on-table b', 'on-table c']]. Missing successors: [['clear a', 'clear b', 'clear d', 'arm-empty', 'on d c', 'on-table a', 'on-table b', 'on-table c'], ['clear a', 'clear c', 'clear d', 'arm-empty', 'on d b', 'on-table a', 'on-table b', 'on-table c'], ['clear b', 'clear c', 'clear d', 'arm-empty', 'on d a', 'on-table a', 'on-table b', 'on-table c']]. Please rewrite the successor function. Provide only the python code."
+  },
+  {
+   "role": "assistant",
+   "content": "```python\ndef successor_states(state):\n    clear = {p.split()[1] for p in state if p.startswith(\"clear \")}\n    table = {p.split()[1] for p in state if p.startswith(\"on-table \")}\n    held = [p.split()[1] for p in state if p.startswith(\"holding \")]\n    on = [(p.split()[1], p.split()[2]) for p in state if p.startswith(\"on \")]\n    out = []\n    if \"arm-empty\" in state:\n        for b in clear & table:\n            s = set(state); s -= {f\"clear {b}\", f\"on-table {b}\", \"arm-empty\"}; s.add(f\"holding {b}\"); out.append(s)\n        for t, u in on:\n            if t in clear:\n                s = set(state); s -= {f\"on {t} {u}\", f\"clear {t}\", \"arm-empty\"}; s |= {f\"holding {t}\", f\"clear {u}\"}; out.append(s)\n    for h in held:\n        s = set(state); s.discard(f\"holding {h}\"); s |= {\"arm-empty\", f\"clear {h}\", f\"on-table {h}\"}; out.append(s)\n        for u in clear:\n            if u != h:\n                s = set(state); s -= {f\"holding {h}\", f\"clear {u}\"}; s |= {\"arm-empty\", f\"clear {h}\", f\"on {h} {u}\"}; out.append(s)\n    return out\n```"
+  },
+  {
+   "role": "user",
+   "content": "The search problems can be large (up to 20 blocks), so breadth-first search is too slow. Provide only the python code of a heuristic function heuristic(state, goal_state) that estimates the number of actions needed to reach a state that satisfies goal_state from state (same representation; goal_state may list only some \"on\" facts). It will be used by greedy best-first search, so it should be informative and fast; it does not have to be admissible. Return a non-negative number."
+  },
+  {
+   "role": "assistant",
+   "content": "```python\ndef heuristic(state, goal_state):\n    on = {}\n    for p in state:\n        w = p.split()\n        if w[0] == \"on\": on[w[1]] = w[2]\n        elif w[0] == \"on-table\": on[w[1]] = \"table\"\n    goal_on = {}\n    for p in goal_state:\n        w = p.split()\n        if w[0] == \"on\": goal_on[w[1]] = w[2]\n    above = {v: k for k, v in goal_on.items()}\n    memo = {}\n    def placed(b):\n        if b in memo: return memo[b]\n        memo[b] = False\n        if b not in on: return False\n        s = on[b]\n        ok = (s == goal_on[b]) if b in goal_on else True\n        if ok and s != \"table\":\n            ok = not (s in above and above[s] != b) and placed(s)\n        memo[b] = ok\n        return ok\n    blocks = set(on) | {p.split()[1] for p in state if p.startswith(\"holding\")}\n    return sum(2 for b in blocks if not placed(b))\n```"
+  }
+ ],
+ "test_history": [
+  {
+   "part": "successor",
+   "round": 0,
+   "unsound": 764,
+   "incomplete": 764,
+   "crashed": 0,
+   "ok": false
+  },
+  {
+   "part": "successor",
+   "round": 1,
+   "unsound": 0,
+   "incomplete": 0,
+   "crashed": 0,
+   "ok": true
+  },
+  {
+   "part": "heuristic",
+   "round": 0,
+   "ok": true
+  }
+ ]
+}

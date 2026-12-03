@@ -1,0 +1,4 @@
+row,dataset,model,runs,accuracy,LLM calls per run,"total search time, all problems"
+ToS paper (reported),502 (4-5 blocks),GPT-4,5,100% (all 5 runs),3.8,0.56 - 9.7 s
+ToS-paper BFS (ours),100 hard (4-20 blocks),paper's GPT-4 code,5,"25.0% (runs: 25, 25, 25, 25, 25)",0 (paper's code reused),61.8 - 112.5 s
+ToS-paper GBFS (goal count) (ours),100 hard (4-20 blocks),paper's GPT-4 code,5,"80.6% (runs: 77, 83, 83, 80, 80)",0 (paper's code reused),410.9 - 599.6 s
