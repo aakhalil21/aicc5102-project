@@ -20,7 +20,7 @@ results/**/*.py -text
 # Exceptions: these results files were hashed on Windows as CRLF, but Git
 # stored them as LF. "eol=crlf" makes every checkout (Windows, macOS, Linux)
 # write CRLF again, which gives back the exact bytes that were hashed. The
-# committed files themselves are not changed. See REPAIR_REPORT_2026-11-16.md.
+# committed files themselves are not changed. See reports/REPAIR_REPORT_2026-11-16.md.
 results/boxoban/tos_seeded_v1/deadlock_check.json text eol=crlf
 results/boxoban/tos_seeded_v1/development_checks.json text eol=crlf
 results/boxoban/tos_seeded_v1/environment.json text eol=crlf
@@ -69,3 +69,19 @@ scripts/** -text
 
 # Haleema's notebooks as received on 2026-11-21 (evidence; SHA-256 in archive/haleema_2026-11-21/README.md).
 archive/haleema_2026-11-21/*.ipynb -text
+
+# Archived on 2026-12-17 (reports/REPOSITORY_CLEANUP.md): keep the exact committed bytes.
+archive/haleema_2026-12-01_second_execution/** -text
+archive/blocksworld_hard_other_execution_2/** -text
+
+# Added 2026-12-17 (reports/REPOSITORY_CLEANUP.md): these 8 files are stored with LF in Git, but their
+# CRLF bytes are what other files pin (SHA-256 in manifests/run records) or copy byte for byte.
+# Checking them out as CRLF makes a fresh clone reproduce the pinned bytes. Bytes in Git are unchanged.
+results/blocksworld/fresh_tos/attempt_01/successor_final.py text eol=crlf
+results/blocksworld/fresh_tos/attempt_02/successor_final.py text eol=crlf
+results/blocksworld/fresh_tos/attempt_03/successor_final.py text eol=crlf
+results/boxoban/tos_state_budget_500k_v1/manifest.json text eol=crlf
+results/boxoban/tos_state_budget_500k_v1/runs/reference.jsonl text eol=crlf
+results/boxoban/tos_state_budget_500k_v1/runs/seed_11.jsonl text eol=crlf
+results/boxoban/tos_state_budget_500k_v1/runs/seed_22.jsonl text eol=crlf
+results/boxoban/tos_state_budget_500k_v1/runs/seed_33.jsonl text eol=crlf

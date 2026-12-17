@@ -4,7 +4,9 @@
 - **Course:** AICC5102 Principles of AI, Section 3, Fall 2026. Instructor: Dr. Elyor Kodirov.
 - **Paper reproduced:** Katz, Kokel, Srinivas and Sohrabi, *Thought of Search: Planning with Language Models Through the Lens of Efficiency*, NeurIPS 2024 ([arXiv 2404.11833](https://arxiv.org/abs/2404.11833)).
 
-Group project for **AICC5102 Principles of AI**. We reproduce *Thought of Search* (ToS, Katz et al., NeurIPS 2024) and compare it with Chain of Thought (CoT), Tree of Thoughts (ToT) and RAP. Our model is Azure **GPT-6 Luna**.
+Group project for **AICC5102 Principles of AI**. We reproduce *Thought of Search* (ToS, Katz et al., NeurIPS 2024) and compare it with Chain of Thought (CoT), Tree of Thoughts (ToT) and RAP. Our model is Azure **GPT-6 Luna**. This repository holds the code, data and saved evidence behind the paper *Beyond 100%: When Thought of Search Breaks* (IEEE AIIT 2027).
+
+**Research goal.** On the paper's four benchmarks ToS reaches 100% accuracy with a few LLM calls. We check whether that holds when we re-run the published functions, when a newer model writes the functions, and when the problems get harder or the search budget, the data or the algorithm changes. We also look at what breaks when it does (wrong goal tests, successor defects, state and time limits).
 
 - ToS: the LLM writes a successor function and a goal test once; a normal search (BFS/DFS) then solves every problem with no more LLM calls.
 - CoT, ToT and RAP call the LLM for every problem (CoT once, ToT and RAP many times).
@@ -46,11 +48,12 @@ We never mix exact and adapted numbers in one table row without a label. `result
 | `data/` | Datasets (with SHA-256 values in `data/SOURCES.json`). |
 | `results/` | Saved evidence: every model reply, result CSV and manifest. **Treat as read-only.** |
 | `results/_derived/` | Tables we rebuilt later from the saved files (for example the BlocksWorld summary). The hard-set tables, plots and settings table go to `results/_derived/blocksworld_hard/`. |
-| `results/INDEX.md` | One table with every experiment and its headline number. |
-| `reports/` | Markdown reports with the details of each part. |
-| `docs & reports/` | PDF reports and the task plan; `drafts/` has an old Word draft. |
-| `third_party/` | Pinned copies of the upstream code we used (ToT, AutoToS, RAP licences). |
-| `archive/` | Old notebooks and stale derived files (kept for the record, not used). |
+| `results/INDEX.md` | **The single results index**: every experiment with dataset, search, function origin, size, headline number, folder, notebook, whether it needs the API, and run type. |
+| `reports/` | Markdown reports with the details of each part, the repair reports (`reports/REPAIR_REPORT_2026-11-16.md`, `reports/REPAIR_REPORT_2026-11-21.md`, `reports/REPAIR_REPORT_2026-11-25.md`) and the clean-up report (`reports/REPOSITORY_CLEANUP.md`). |
+| `docs & reports/` | Final course reports (PDF) and the task plan; `drafts/` has an old Word draft. |
+| `Presentation/` | The final course presentation (HTML). |
+| `third_party/` | Pinned copies of the upstream code we used, with their licences (see "Third-party code" below). |
+| `archive/` | Kept for the record, not used: old notebooks (`initial_tests/`, `blocksworld_v5_repaired/`, `haleema_2026-11-21/`), Haleema's second hard-set execution (`haleema_2026-12-01_second_execution/`), another hard-set execution (`blocksworld_hard_other_execution_2/`), stale derived files (`stale_derived/`) and a superseded paper draft (`paper_drafts/`). Each has a README or PROVENANCE file. |
 
 ## Setup
 
@@ -117,7 +120,7 @@ With both `False` (the default), **Restart & Run All replays the saved results o
 - Cells starting with `%%paid` can call the Azure API (or need the key). They are skipped.
 - Cells starting with `%%rerun` would re-run a local search and rewrite saved files. They are skipped.
 - Cells starting with `%%needs_local_archive` need raw API logs that we keep out of Git (they are large). On a fresh clone they are skipped with a message; the summary files they produced are in Git.
-- Cells starting with `%%needs_saved` (hard-set notebook only) need the hard-set per-problem result files, which are not included. They are skipped with a message; the hard-set numbers come from the saved outputs of the executed notebook.
+- Cells starting with `%%needs_saved` (hard-set notebook only) run only if the hard-set result file they name exists. The per-problem files of the paper's hard-set run were never committed, so the paper's hard-set numbers come from the saved outputs of the executed notebook. Since 2026-12-03, `results/blocksworld_hard/` holds the CSVs of a **second execution** (published-function GBFS mean 80.6 instead of the paper's 80.8), so on a replay these cells now run on those CSVs and write their tables to `results/_derived/blocksworld_hard/notebook/`. See `results/blocksworld_hard/PROVENANCE.md`.
 - `results/` is read-only for the notebook while offline (only `results/_derived/` can be written), so a replay can never overwrite evidence.
 
 | Notebook | `%%paid` cells | `%%rerun` cells | `%%needs_local_archive` cells |
@@ -132,7 +135,7 @@ With both `False` (the default), **Restart & Run All replays the saved results o
 | `04_haleema_blocksworld_hard100.ipynb` | 9 | 2 | 0 (+7 `%%needs_saved`) |
 | `04_boxoban_tos_extension.ipynb` | 1 | 0 | 0 |
 
-The code for this is in `scripts/offline_mode.py`. We checked that all eight notebooks run from a fresh kernel with no `.env` and no errors (see `REPAIR_REPORT_2026-11-16.md`). On 2026-11-21 we checked the two BlocksWorld notebooks again in the same way, with `openai` blocked (see `REPAIR_REPORT_2026-11-21.md`).
+The code for this is in `scripts/offline_mode.py`. We checked that all eight notebooks run from a fresh kernel with no `.env` and no errors (see [`reports/REPAIR_REPORT_2026-11-16.md`](reports/REPAIR_REPORT_2026-11-16.md)). On 2026-11-21 we checked the two BlocksWorld notebooks again in the same way, with `openai` blocked (see [`reports/REPAIR_REPORT_2026-11-21.md`](reports/REPAIR_REPORT_2026-11-21.md)). These checks predate the 2026-12-03 hard-set files described above; the notebooks were not re-run during the 2026-12-17 clean-up.
 
 ## Notebook order and the data each one needs
 
@@ -145,7 +148,7 @@ The code for this is in `scripts/offline_mode.py`. We checked that all eight not
 | 2c | `02_maryam_prontoqa.ipynb` | same | In Git. This is the full PrOntoQA notebook (ToS + CoT + RAP); 2a and 2b are its ToS and CoT parts. |
 | 2d | `02_maryam_satlib_tos.ipynb` | `data/satlib/*.tar.gz` | In Git. If an archive is missing, run `python scripts/fetch_satlib.py` (downloads from the official SATLIB page and checks the SHA-256 against our manifest). |
 | 3 | `03_haleema_blocksworld_completed_v6.ipynb` | `data/blocksworld/` | In Git. (The repaired v5 is in `archive/blocksworld_v5_repaired/`; Haleema's original v6 is in `archive/haleema_2026-11-21/`.) |
-| 3b | `04_haleema_blocksworld_hard100.ipynb` | `data/blocksworld_hard/` (850 problems, 4-20 blocks) | Data in Git (source and citation still a TODO, see `data/SOURCES.json`). The hard-set per-problem result files are not included; its numbers come from the saved outputs of the executed notebook, and the `%%needs_saved` cells are skipped with a message. |
+| 3b | `04_haleema_blocksworld_hard100.ipynb` | `data/blocksworld_hard/` (850 problems, 4-20 blocks) | Data in Git: the BlocksWorld part of BLR-850 on Zenodo, cited as v2, DOI [10.5281/zenodo.23014070](https://doi.org/10.5281/zenodo.23014070) (byte-identical to v1, [10.5281/zenodo.20094411](https://doi.org/10.5281/zenodo.20094411)), CC BY 4.0; see `data/SOURCES.json`. The per-problem files of the paper's hard-set run were never committed, so its numbers come from the saved outputs of the executed notebook. CSVs from two other executions are kept: `results/blocksworld_hard/` (second execution) and `archive/blocksworld_hard_other_execution_2/` (see `results/blocksworld_hard/PROVENANCE.md`). The paid CoT and RAP per-problem files are not in the repository. |
 | 4 | `04_boxoban_tos_extension.ipynb` | `data/boxoban/raw/`, `data/boxoban/audit.sqlite` | Not in Git (about 365 MB). The section A cell downloads the pinned DeepMind archive and checks every file hash (free, no API). |
 
 ## Useful scripts
@@ -159,7 +162,7 @@ The code for this is in `scripts/offline_mode.py`. We checked that all eight not
 | `scripts/audit_blocksworld_usage.py` | Compares BlocksWorld call/token counts with the saved responses. |
 | `scripts/check_blocksworld_fresh_goal.py` | Tests the three saved fresh BlocksWorld goal functions. |
 | `scripts/check_blocksworld_hard_ours_goal.py` | Same goal-function test for the 5 ToS-ours attempts on the hard set. |
-| `scripts/audit_blocksworld_hard_usage.py` | Paid usage of the hard set from its response cache (run it where `results/blocksworld_hard/llm_cache/` is). |
+| `scripts/audit_blocksworld_hard_usage.py` | Paid usage of the hard set from its response cache (run it where `results/blocksworld_hard/llm_cache/` is). That cache is **not in this repository**, so full token usage of the hard-set CoT and RAP runs is not recorded here. |
 
 ### Boxoban state-budget follow-ups (local BFS, no API)
 
@@ -232,6 +235,85 @@ python -m unittest discover -s scripts/crossword_tot_upstream -p "test_*.py"
 
 29 tests. On a fresh clone, 6 of them skip with "needs local archive" (they read `cache_after.json` files that are kept out of Git; see `reports/evidence_archive_handoff.md`). With the local raw-log archive, all 29 run.
 
+## Where the data comes from
+
+All datasets are in `data/` and are checked by `python scripts/verify_datasets.py` (513 SHA-256 values in `data/SOURCES.json`, plus the SATLIB and Boxoban manifests). Details: [`data/README.md`](data/README.md).
+
+| Benchmark | Source |
+| --- | --- |
+| Game of 24 (1,362 puzzles) | Tree of Thoughts repository, commit `8050e67` |
+| Mini Crosswords (20 puzzles) | Tree of Thoughts repository (clues, grids) and AutoToS (`crossworld.csv` candidate lists), commit `0c47349` |
+| PrOntoQA (4,000 examples) | AutoToS `example_pool.json` (the same 4,000 examples as RAP's `345hop_random_true.json`) |
+| BlocksWorld (502 problems) | AutoToS `blocks_instances/` and `domain.pddl` (byte-identical to RAP's `generated_basic`) |
+| Hard BlocksWorld (850 problems, 4–20 blocks) | BLR-850 on Zenodo, BlocksWorld part, cited as v2, DOI [10.5281/zenodo.23014070](https://doi.org/10.5281/zenodo.23014070); byte-identical to v1, DOI [10.5281/zenodo.20094411](https://doi.org/10.5281/zenodo.20094411); CC BY 4.0 |
+| SATLIB (100 instances, seed 42) | Official SATLIB archives in `data/satlib/`; the sample is `results/satlib_tos/satlib_sample_seed42.json` (`scripts/fetch_satlib.py` re-downloads missing archives and checks them) |
+| Boxoban (60 held-out boards) | DeepMind [`boxoban-levels`](https://github.com/google-deepmind/boxoban-levels), commit `78011d8` (`data/boxoban/file_manifest.json`). `data/boxoban/raw/` is ignored by Git and re-downloaded and hash-checked by the notebook's section A. |
+
+## What runs offline, and what needs the API or the local archive
+
+| You want to | Needs |
+| --- | --- |
+| See every reported number | Nothing: `results/INDEX.md`, the saved result files, and the saved notebook outputs. |
+| Replay notebooks, run the unit tests, `verify_datasets.py`, or the summary scripts | A fresh clone, `requirements.txt`, `RUN_PAID = False`. No `.env`, no API key. |
+| Re-run local searches (ToS, BFS/GBFS/DFS, DPLL/CDCL, Boxoban, rebuilds) | `RERUN_LOCAL = True` or the script commands above. No API, but some take hours and the time-limited ones depend on the machine (see below). |
+| Replay **every raw reply** of Game of 24 CoT, Game of 24 ToT (pinned code v5) and the crossword value-format DFS and its recovery, or resume those runs | **Our local raw-log archive**, which is not in Git (`.gitignore`; `reports/evidence_archive_handoff.md`). The `%%needs_local_archive` cells and 6 crossword tests skip without it. Their summary and result files are in Git. |
+| Make new generations (any `%%paid` cell, `generate` scripts) | Paid Azure calls: copy `.env.example` to `.env` with our Azure settings and set `RUN_PAID = True`. Not needed to check our results. |
+
+## Where the authoritative results are
+
+[`results/INDEX.md`](results/INDEX.md) is the single index. For each condition it gives the folder (or "notebook outputs only"), the notebook or script, whether it needs the API, and the run type. Where a number exists **only** in saved notebook outputs (for example the hard BlocksWorld published-function GBFS 77, 83, 83, 78, 83 and its CoT and RAP runs), the index says so.
+
+## Regenerating tables and figures
+
+- `python scripts/rebuild_blocksworld_summary.py` rebuilds the BlocksWorld 502 tables in `results/_derived/blocksworld/`.
+- The notebook replays above write their tables and plots to `results/_derived/` (never into the evidence folders while offline).
+- The `summary` steps of the rebuild and repair scripts (`scripts.blocksworld_hard_rebuild.rebuild`, `...goal_repair`, `scripts.blocksworld_goal_repair_502.repair`, `scripts.boxoban_tos.state_budget_summary`, `...state_budget_large_summary`) and `scripts.blocksworld_hard_rebuild.expansion_compare` **rewrite the summary files and READMEs in their own result folders**. To compare them with the committed files, run them on a separate clone.
+- `python scripts/seeded_tos_runner.py show <domain>` prints the seeded ToS summaries without writing.
+
+## Original runs, repairs, recovery runs and rebuilds
+
+These are kept in separate folders and never merged with the original runs.
+
+| Run type | Meaning | Examples |
+| --- | --- | --- |
+| Original run | The first run of a condition. This is the reported number. | most folders in `results/` |
+| Post-hoc repair | One feedback round on a failed generated goal test, after we saw it fail. A diagnostic, not a held-out result. | `results/blocksworld_goal_repair_502_v1/`, `results/blocksworld_hard_goal_repair_v1/`, `results/crosswords/tos_paper_reproduction_v1/attempt_05_feedback_revision_01/` |
+| Recovery run | A second pass over the problems that failed for operational reasons. | `results/game24/tot/comparison_tot100_recovery_v1/`, `results/crosswords/tot/upstream_dfs_value_format_recovery_v1/` |
+| Rebuild | The same code re-run offline later, on another machine. | `results/blocksworld_hard_rebuild_v1/` (Awwab's Windows desktop: i5-13400F, 32 GB, Python 3.12.10) |
+| Derived | Tables re-computed from saved files. | `results/_derived/` |
+| Notebook outputs only | The number is printed in a saved notebook output; its per-problem files are not in the repository. | hard BlocksWorld paper run (ToS GBFS, CoT, RAP); BlocksWorld reachable-state check |
+
+## Time-limited and machine-dependent results
+
+Results that hit a **wall-clock** limit depend on the machine, its load, the Python hash seed and the successor order. They can differ between executions even with the same code.
+
+- **Hard BlocksWorld** (original runs on Haleema's macOS laptop, Apple M1): GBFS 20 s and BFS 30 s per problem, RAP 1,200 s per problem, and the A* reference plans. The published-function GBFS gave 80.8 (paper run), 80.6 and 78.2 (two other executions) and 74.6 in the offline rebuild (83.0 with a 600 s cap). Every miss is a time or state limit; no plan is invalid. See `results/blocksworld_hard/PROVENANCE.md`.
+- **SATLIB** DFS, DPLL and CDCL: 25,000 expansions and 40 s per instance (CDCL's 2 unknowns are time limits).
+- **Boxoban**: 100k and 500k states with 30 s and 1 GiB per search; 1M and 3M states with 900 s and 8 GiB per search. Every miss in every Boxoban run was a state limit, so no result depends on the time limit.
+- All model outputs (CoT, ToT, RAP and the generated ToS functions) vary between calls; repeated runs are listed separately.
+
+## Differences from the paper's implementations
+
+The labels in `results/INDEX.md` mark every difference. The main ones:
+
+- Model: Azure GPT-6 Luna, not GPT-4.
+- Game of 24 ToT with the pinned original code: Azure rejected the original `temperature` and token cap, so they were removed. This gives 0/100; see `reports/game24_tot_v5_offline_diagnosis.md`. The adapted ToT runner is our own implementation.
+- Crossword ToT with the original DFS: the pilot was blocked by its format gate and the batch was never started. The value-format arm is a separate adaptation.
+- RAP (PrOntoQA, BlocksWorld) is our own adaptation without token probabilities.
+- Hard BlocksWorld: GBFS, the goal-count and model-written heuristics, the new CoT examples, and the RAP time cap, depth, token limit and reasoning effort are ours. Only published-function BFS is close to the paper's setup.
+
+## Third-party code
+
+`third_party/` holds pinned upstream code and licence notices, all MIT: Tree of Thoughts (`tree_of_thought_llm_8050e67/` pinned source and `tree-of-thought-llm/LICENSE`, © Shunyu Yao), AutoToS (`AutoToS/LICENSE`, © IBM) and RAP (`RAP/LICENSE`). `third_party/tos_paper/SOURCES.md` explains how to download the ToS paper source used by two crossword tests (not committed). The datasets keep their own licences (see `data/README.md`). No licence is assigned to this repository.
+
+## Known limitation on a fresh clone
+
+Seven result files were hashed as CRLF on Windows after the 2026-11-16 line-ending repair, but Git stores them as LF. A fresh clone therefore gives bytes whose SHA-256 differs from the recorded value: the Boxoban 500k `manifest.json` and `runs/*.jsonl` (recorded in the 1M and 3M manifests), and BlocksWorld fresh attempts 1 and 3 `successor_final.py` (recorded in the goal-repair harness logs). The content is the same apart from line endings. See `reports/REPOSITORY_CLEANUP.md`.
+
+## Repository clean-up (2026-12-17)
+
+Duplicate folders were removed, other executions were moved to `archive/` with provenance notes, and the missing repair reports were restored to `reports/`. Every change, with its hash evidence, is in [`reports/REPOSITORY_CLEANUP.md`](reports/REPOSITORY_CLEANUP.md).
+
 ## AI use
 
-We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `REPAIR_REPORT_2026-11-16.md`. Merging Haleema's v6 and hard-set notebooks on 2026-11-21 was also done with Claude Code (`REPAIR_REPORT_2026-11-21.md`), as was the final submission clean-up on 2026-11-25 (`REPAIR_REPORT_2026-11-25.md`). Awwab used Codex for code changes from written specifications, and reviewed the diffs. Claude was used to review the repository and to draft the paper text, tables and figures from our saved result files; every number was checked against those files. We ran the experiments ourselves and kept every saved output.
+We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `reports/REPAIR_REPORT_2026-11-16.md`. Merging Haleema's v6 and hard-set notebooks on 2026-11-21 was also done with Claude Code (`reports/REPAIR_REPORT_2026-11-21.md`), as was the final submission clean-up on 2026-11-25 (`reports/REPAIR_REPORT_2026-11-25.md`) and the pre-publication repository clean-up on 2026-12-17 (`reports/REPOSITORY_CLEANUP.md`). Awwab used Codex for code changes from written specifications, and reviewed the diffs. Claude was used to review the repository and to draft the paper text, tables and figures from our saved result files; every number was checked against those files. We ran the experiments ourselves and kept every saved output.
