@@ -1,0 +1,10 @@
+method,4-step,6-step,8-12 steps,13-24 steps,25+ steps
+"CoT (paper, LLaMA-33B, 4-shot)",0.02,0.00,-,-,-
+"CoT pass@10 (paper, LLaMA-33B)",0.07,0.00,-,-,-
+"CoT (paper, GPT-4)",0.63,0.40,-,-,-
+"RAP(10) (paper, LLaMA-33B, 10 iters)",0.86,0.26,-,-,-
+"RAP(20) (paper, LLaMA-33B, 20 iters)",0.88,0.42,-,-,-
+problems per group (paper),57,114,-,-,-
+"ToS-paper BFS (ours, mean of 5 runs)",1.00,1.00,1.00,0.30,0.00
+"ToS-paper GBFS (goal count) (ours, mean of 5 runs)",1.00,1.00,1.00,0.95,0.68
+problems per group (ours),2,3,12,27,56

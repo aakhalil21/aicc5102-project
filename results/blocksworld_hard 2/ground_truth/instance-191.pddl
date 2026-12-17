@@ -1,0 +1,22 @@
+(define (problem BW-rand-7)
+(:domain blocksworld-4ops)
+(:objects a b c d e f g )
+(:init
+(handempty)
+(on a e)
+(on b g)
+(on c d)
+(on d f)
+(on e b)
+(ontable f)
+(ontable g)
+(clear a)
+(clear c)
+)
+(:goal
+(and
+(on b c)
+(on f a)
+(on g b))
+)
+)
