@@ -1,0 +1,26 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu_model": "13th Gen Intel(R) Core(TM) i5-13400F",
+  "cpu_identifier": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "physical_cores": 10,
+  "logical_cpus": 16,
+  "physical_ram_bytes": 34164101120,
+  "physical_ram_gib": 31.82,
+  "python": "3.12.10",
+  "psutil": "7.2.2",
+  "matplotlib": "3.11.2",
+  "worker_mode": "Windows Job Object process-memory cap; external wall timer; internal discovered-state cap; one search at a time",
+  "evaluation_order": {
+    "budgets": [
+      "1000k",
+      "3000k"
+    ],
+    "implementations": [
+      "reference",
+      "seed_11",
+      "seed_22",
+      "seed_33"
+    ]
+  }
+}

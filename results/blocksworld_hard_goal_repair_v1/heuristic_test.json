@@ -1,0 +1,16 @@
+{
+ "attempt_01": {
+  "ok": true,
+  "example": null,
+  "seconds": 0.02,
+  "goal_code_used": "def is_goal_state(state, goal_state):\n    return goal_state.issubset(state)\n",
+  "pythonhashseed": "0"
+ },
+ "attempt_05": {
+  "ok": true,
+  "example": null,
+  "seconds": 0.03,
+  "goal_code_used": "def is_goal_state(state, goal_state):\n    return goal_state <= state\n",
+  "pythonhashseed": "0"
+ }
+}

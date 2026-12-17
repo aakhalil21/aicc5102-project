@@ -1,0 +1,101 @@
+problem_id,method,variant,algo,sample,blocks,status,valid,reason,plan_length,plan,expanded,generated,search_seconds,llm_calls,input_tokens,output_tokens,reasoning_tokens,llm_seconds,truncated
+instance-1,ToS-paper BFS,run5,bfs,run5,4,GOAL_FOUND,True,,10,"[[""unstack"", ""b"", ""c""], [""put-down"", ""b""], [""unstack"", ""c"", ""d""], [""put-down"", ""c""], [""unstack"", ""d"", ""a""], [""put-down"", ""d""], [""pick-up"", ""a""], [""stack"", ""a"", ""c""], [""pick-up"", ""d""], [""stack"", ""d"", ""a""]]",85,212,0.0027,0,0,0,0,0.0,0
+instance-6,ToS-paper BFS,run5,bfs,run5,4,GOAL_FOUND,True,,8,"[[""unstack"", ""b"", ""c""], [""put-down"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""c""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""], [""pick-up"", ""a""], [""stack"", ""a"", ""b""]]",121,268,0.0034,0,0,0,0,0.0,0
+instance-16,ToS-paper BFS,run5,bfs,run5,4,GOAL_FOUND,True,,4,"[[""pick-up"", ""a""], [""stack"", ""a"", ""b""], [""unstack"", ""c"", ""d""], [""stack"", ""c"", ""a""]]",27,75,0.0009,0,0,0,0,0.0,0
+instance-29,ToS-paper BFS,run5,bfs,run5,4,GOAL_FOUND,True,,8,"[[""unstack"", ""a"", ""c""], [""put-down"", ""a""], [""pick-up"", ""b""], [""stack"", ""b"", ""a""], [""pick-up"", ""d""], [""stack"", ""d"", ""b""], [""pick-up"", ""c""], [""stack"", ""c"", ""d""]]",120,267,0.0033,0,0,0,0,0.0,0
+instance-40,ToS-paper BFS,run5,bfs,run5,4,GOAL_FOUND,True,,8,"[[""unstack"", ""a"", ""b""], [""put-down"", ""a""], [""pick-up"", ""c""], [""stack"", ""c"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""c""], [""pick-up"", ""a""], [""stack"", ""a"", ""d""]]",112,259,0.0032,0,0,0,0,0.0,0
+instance-51,ToS-paper BFS,run5,bfs,run5,5,GOAL_FOUND,True,,4,"[[""unstack"", ""d"", ""b""], [""put-down"", ""d""], [""pick-up"", ""b""], [""stack"", ""b"", ""c""]]",34,112,0.0013,0,0,0,0,0.0,0
+instance-57,ToS-paper BFS,run5,bfs,run5,5,GOAL_FOUND,True,,6,"[[""pick-up"", ""e""], [""stack"", ""e"", ""c""], [""unstack"", ""b"", ""a""], [""stack"", ""b"", ""e""], [""pick-up"", ""d""], [""stack"", ""d"", ""a""]]",258,818,0.0104,0,0,0,0,0.0,0
+instance-58,ToS-paper BFS,run5,bfs,run5,5,GOAL_FOUND,True,,14,"[[""unstack"", ""d"", ""a""], [""put-down"", ""d""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""unstack"", ""c"", ""b""], [""put-down"", ""c""], [""pick-up"", ""b""], [""stack"", ""b"", ""c""], [""pick-up"", ""e""], [""stack"", ""e"", ""b""], [""pick-up"", ""a""], [""stack"", ""a"", ""e""]]",620,1692,0.023,0,0,0,0,0.0,0
+instance-69,ToS-paper BFS,run5,bfs,run5,5,GOAL_FOUND,True,,10,"[[""pick-up"", ""c""], [""stack"", ""c"", ""a""], [""unstack"", ""e"", ""b""], [""put-down"", ""e""], [""unstack"", ""b"", ""d""], [""put-down"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""e""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""]]",580,1624,0.0211,0,0,0,0,0.0,0
+instance-79,ToS-paper BFS,run5,bfs,run5,5,GOAL_FOUND,True,,8,"[[""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""pick-up"", ""d""], [""stack"", ""d"", ""c""], [""pick-up"", ""a""], [""stack"", ""a"", ""d""], [""pick-up"", ""b""], [""stack"", ""b"", ""a""]]",667,1788,0.0239,0,0,0,0,0.0,0
+instance-94,ToS-paper BFS,run5,bfs,run5,5,GOAL_FOUND,True,,6,"[[""pick-up"", ""b""], [""stack"", ""b"", ""d""], [""unstack"", ""e"", ""a""], [""put-down"", ""e""], [""pick-up"", ""a""], [""stack"", ""a"", ""b""]]",264,834,0.0102,0,0,0,0,0.0,0
+instance-114,ToS-paper BFS,run5,bfs,run5,6,GOAL_FOUND,True,,12,"[[""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""unstack"", ""c"", ""d""], [""put-down"", ""c""], [""unstack"", ""a"", ""b""], [""put-down"", ""a""], [""unstack"", ""d"", ""f""], [""stack"", ""d"", ""b""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""], [""pick-up"", ""a""], [""stack"", ""a"", ""d""]]",2225,7519,0.112,0,0,0,0,0.0,0
+instance-117,ToS-paper BFS,run5,bfs,run5,6,GOAL_FOUND,True,,6,"[[""unstack"", ""d"", ""e""], [""put-down"", ""d""], [""pick-up"", ""c""], [""stack"", ""c"", ""d""], [""unstack"", ""a"", ""b""], [""stack"", ""a"", ""e""]]",218,760,0.01,0,0,0,0,0.0,0
+instance-121,ToS-paper BFS,run5,bfs,run5,6,GOAL_FOUND,True,,16,"[[""unstack"", ""d"", ""f""], [""put-down"", ""d""], [""unstack"", ""f"", ""e""], [""put-down"", ""f""], [""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""unstack"", ""c"", ""b""], [""put-down"", ""c""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""], [""pick-up"", ""e""], [""stack"", ""e"", ""f""], [""pick-up"", ""d""], [""stack"", ""d"", ""e""], [""unstack"", ""b"", ""a""], [""stack"", ""b"", ""d""]]",3582,11330,0.1587,0,0,0,0,0.0,0
+instance-126,ToS-paper BFS,run5,bfs,run5,6,GOAL_FOUND,True,,8,"[[""unstack"", ""e"", ""d""], [""put-down"", ""e""], [""unstack"", ""b"", ""a""], [""put-down"", ""b""], [""unstack"", ""a"", ""f""], [""stack"", ""a"", ""e""], [""unstack"", ""d"", ""c""], [""stack"", ""d"", ""f""]]",327,1116,0.0148,0,0,0,0,0.0,0
+instance-132,ToS-paper BFS,run5,bfs,run5,6,GOAL_FOUND,True,,8,"[[""unstack"", ""f"", ""b""], [""put-down"", ""f""], [""unstack"", ""b"", ""c""], [""put-down"", ""b""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""], [""pick-up"", ""b""], [""stack"", ""b"", ""f""]]",100,340,0.0043,0,0,0,0,0.0,0
+instance-144,ToS-paper BFS,run5,bfs,run5,6,GOAL_FOUND,True,,8,"[[""unstack"", ""a"", ""d""], [""put-down"", ""a""], [""unstack"", ""f"", ""b""], [""put-down"", ""f""], [""unstack"", ""d"", ""c""], [""stack"", ""d"", ""f""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""]]",675,2411,0.0319,0,0,0,0,0.0,0
+instance-155,ToS-paper BFS,run5,bfs,run5,7,GOAL_FOUND,True,,16,"[[""unstack"", ""c"", ""f""], [""put-down"", ""c""], [""unstack"", ""b"", ""d""], [""stack"", ""b"", ""c""], [""unstack"", ""f"", ""a""], [""put-down"", ""f""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""unstack"", ""e"", ""g""], [""stack"", ""e"", ""a""], [""pick-up"", ""g""], [""stack"", ""g"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""e""], [""pick-up"", ""f""], [""stack"", ""f"", ""d""]]",32769,110746,1.8472,0,0,0,0,0.0,0
+instance-173,ToS-paper BFS,run5,bfs,run5,7,GOAL_FOUND,True,,14,"[[""unstack"", ""g"", ""a""], [""put-down"", ""g""], [""unstack"", ""d"", ""e""], [""put-down"", ""d""], [""unstack"", ""e"", ""b""], [""put-down"", ""e""], [""unstack"", ""b"", ""c""], [""stack"", ""b"", ""g""], [""pick-up"", ""e""], [""stack"", ""e"", ""c""], [""unstack"", ""a"", ""f""], [""put-down"", ""a""], [""pick-up"", ""f""], [""stack"", ""f"", ""e""]]",13641,51336,0.9453,0,0,0,0,0.0,0
+instance-175,ToS-paper BFS,run5,bfs,run5,7,GOAL_FOUND,True,,12,"[[""unstack"", ""a"", ""d""], [""put-down"", ""a""], [""unstack"", ""d"", ""c""], [""stack"", ""d"", ""a""], [""unstack"", ""f"", ""b""], [""stack"", ""f"", ""d""], [""pick-up"", ""e""], [""stack"", ""e"", ""b""], [""pick-up"", ""g""], [""stack"", ""g"", ""e""], [""pick-up"", ""c""], [""stack"", ""c"", ""g""]]",30492,104054,2.0248,0,0,0,0,0.0,0
+instance-183,ToS-paper BFS,run5,bfs,run5,7,GOAL_FOUND,True,,12,"[[""pick-up"", ""e""], [""stack"", ""e"", ""c""], [""unstack"", ""f"", ""d""], [""put-down"", ""f""], [""unstack"", ""d"", ""g""], [""put-down"", ""d""], [""unstack"", ""g"", ""b""], [""stack"", ""g"", ""d""], [""pick-up"", ""f""], [""stack"", ""f"", ""b""], [""pick-up"", ""a""], [""stack"", ""a"", ""f""]]",19509,71302,1.3619,0,0,0,0,0.0,0
+instance-191,ToS-paper BFS,run5,bfs,run5,7,GOAL_FOUND,True,,14,"[[""unstack"", ""c"", ""d""], [""put-down"", ""c""], [""unstack"", ""d"", ""f""], [""put-down"", ""d""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""pick-up"", ""f""], [""stack"", ""f"", ""a""], [""unstack"", ""e"", ""b""], [""put-down"", ""e""], [""unstack"", ""b"", ""g""], [""stack"", ""b"", ""c""], [""pick-up"", ""g""], [""stack"", ""g"", ""b""]]",13545,50497,1.0836,0,0,0,0,0.0,0
+instance-200,ToS-paper BFS,run5,bfs,run5,7,GOAL_FOUND,True,,22,"[[""unstack"", ""b"", ""g""], [""put-down"", ""b""], [""unstack"", ""g"", ""c""], [""put-down"", ""g""], [""unstack"", ""c"", ""e""], [""put-down"", ""c""], [""unstack"", ""e"", ""a""], [""put-down"", ""e""], [""pick-up"", ""g""], [""stack"", ""g"", ""e""], [""unstack"", ""a"", ""d""], [""put-down"", ""a""], [""unstack"", ""d"", ""f""], [""stack"", ""d"", ""g""], [""pick-up"", ""c""], [""stack"", ""c"", ""d""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""], [""pick-up"", ""a""], [""stack"", ""a"", ""f""], [""pick-up"", ""b""], [""stack"", ""b"", ""a""]]",56153,170585,3.6437,0,0,0,0,0.0,0
+instance-206,ToS-paper BFS,run5,bfs,run5,8,GOAL_FOUND,True,,14,"[[""unstack"", ""f"", ""a""], [""put-down"", ""f""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""unstack"", ""g"", ""d""], [""stack"", ""g"", ""e""], [""unstack"", ""d"", ""h""], [""stack"", ""d"", ""g""], [""unstack"", ""h"", ""b""], [""stack"", ""h"", ""a""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""], [""pick-up"", ""f""], [""stack"", ""f"", ""h""]]",45367,181232,3.7764,0,0,0,0,0.0,0
+instance-219,ToS-paper BFS,run5,bfs,run5,8,GOAL_FOUND,True,,14,"[[""unstack"", ""f"", ""e""], [""put-down"", ""f""], [""unstack"", ""e"", ""h""], [""put-down"", ""e""], [""unstack"", ""h"", ""d""], [""put-down"", ""h""], [""pick-up"", ""f""], [""stack"", ""f"", ""d""], [""pick-up"", ""e""], [""stack"", ""e"", ""f""], [""unstack"", ""a"", ""c""], [""stack"", ""a"", ""e""], [""pick-up"", ""h""], [""stack"", ""h"", ""a""]]",100368,401506,8.6284,0,0,0,0,0.0,0
+instance-222,ToS-paper BFS,run5,bfs,run5,8,STATE_LIMIT,False,STATE_LIMIT,,null,201376,775005,16.5442,0,0,0,0,0.0,0
+instance-235,ToS-paper BFS,run5,bfs,run5,8,STATE_LIMIT,False,STATE_LIMIT,,null,200842,777182,15.0052,0,0,0,0,0.0,0
+instance-236,ToS-paper BFS,run5,bfs,run5,8,STATE_LIMIT,False,STATE_LIMIT,,null,216025,807438,16.2786,0,0,0,0,0.0,0
+instance-247,ToS-paper BFS,run5,bfs,run5,8,STATE_LIMIT,False,STATE_LIMIT,,null,203482,779001,16.2288,0,0,0,0,0.0,0
+instance-260,ToS-paper BFS,run5,bfs,run5,9,STATE_LIMIT,False,STATE_LIMIT,,null,139771,645325,13.5636,0,0,0,0,0.0,0
+instance-269,ToS-paper BFS,run5,bfs,run5,9,STATE_LIMIT,False,STATE_LIMIT,,null,143261,656087,14.5604,0,0,0,0,0.0,0
+instance-280,ToS-paper BFS,run5,bfs,run5,9,STATE_LIMIT,False,STATE_LIMIT,,null,140325,649122,14.0612,0,0,0,0,0.0,0
+instance-287,ToS-paper BFS,run5,bfs,run5,9,STATE_LIMIT,False,STATE_LIMIT,,null,145593,662048,14.0269,0,0,0,0,0.0,0
+instance-292,ToS-paper BFS,run5,bfs,run5,9,STATE_LIMIT,False,STATE_LIMIT,,null,140438,656187,14.4083,0,0,0,0,0.0,0
+instance-296,ToS-paper BFS,run5,bfs,run5,9,STATE_LIMIT,False,STATE_LIMIT,,null,145559,659905,13.6638,0,0,0,0,0.0,0
+instance-302,ToS-paper BFS,run5,bfs,run5,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-320,ToS-paper BFS,run5,bfs,run5,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-324,ToS-paper BFS,run5,bfs,run5,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-330,ToS-paper BFS,run5,bfs,run5,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-346,ToS-paper BFS,run5,bfs,run5,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-347,ToS-paper BFS,run5,bfs,run5,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-356,ToS-paper BFS,run5,bfs,run5,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-376,ToS-paper BFS,run5,bfs,run5,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-378,ToS-paper BFS,run5,bfs,run5,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-382,ToS-paper BFS,run5,bfs,run5,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-386,ToS-paper BFS,run5,bfs,run5,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-388,ToS-paper BFS,run5,bfs,run5,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-408,ToS-paper BFS,run5,bfs,run5,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-426,ToS-paper BFS,run5,bfs,run5,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-428,ToS-paper BFS,run5,bfs,run5,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-432,ToS-paper BFS,run5,bfs,run5,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-433,ToS-paper BFS,run5,bfs,run5,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-439,ToS-paper BFS,run5,bfs,run5,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-467,ToS-paper BFS,run5,bfs,run5,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-477,ToS-paper BFS,run5,bfs,run5,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-481,ToS-paper BFS,run5,bfs,run5,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-483,ToS-paper BFS,run5,bfs,run5,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-484,ToS-paper BFS,run5,bfs,run5,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-487,ToS-paper BFS,run5,bfs,run5,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-502,ToS-paper BFS,run5,bfs,run5,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-504,ToS-paper BFS,run5,bfs,run5,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-509,ToS-paper BFS,run5,bfs,run5,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-515,ToS-paper BFS,run5,bfs,run5,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-534,ToS-paper BFS,run5,bfs,run5,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-537,ToS-paper BFS,run5,bfs,run5,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-557,ToS-paper BFS,run5,bfs,run5,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-584,ToS-paper BFS,run5,bfs,run5,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-590,ToS-paper BFS,run5,bfs,run5,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-593,ToS-paper BFS,run5,bfs,run5,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-596,ToS-paper BFS,run5,bfs,run5,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-608,ToS-paper BFS,run5,bfs,run5,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-610,ToS-paper BFS,run5,bfs,run5,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-615,ToS-paper BFS,run5,bfs,run5,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-628,ToS-paper BFS,run5,bfs,run5,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-631,ToS-paper BFS,run5,bfs,run5,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-649,ToS-paper BFS,run5,bfs,run5,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-680,ToS-paper BFS,run5,bfs,run5,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-681,ToS-paper BFS,run5,bfs,run5,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-685,ToS-paper BFS,run5,bfs,run5,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-691,ToS-paper BFS,run5,bfs,run5,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-694,ToS-paper BFS,run5,bfs,run5,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-695,ToS-paper BFS,run5,bfs,run5,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-717,ToS-paper BFS,run5,bfs,run5,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-720,ToS-paper BFS,run5,bfs,run5,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-726,ToS-paper BFS,run5,bfs,run5,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-736,ToS-paper BFS,run5,bfs,run5,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-743,ToS-paper BFS,run5,bfs,run5,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-749,ToS-paper BFS,run5,bfs,run5,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-776,ToS-paper BFS,run5,bfs,run5,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-778,ToS-paper BFS,run5,bfs,run5,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-781,ToS-paper BFS,run5,bfs,run5,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-783,ToS-paper BFS,run5,bfs,run5,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-792,ToS-paper BFS,run5,bfs,run5,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-795,ToS-paper BFS,run5,bfs,run5,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-801,ToS-paper BFS,run5,bfs,run5,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-803,ToS-paper BFS,run5,bfs,run5,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-810,ToS-paper BFS,run5,bfs,run5,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-813,ToS-paper BFS,run5,bfs,run5,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-818,ToS-paper BFS,run5,bfs,run5,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-819,ToS-paper BFS,run5,bfs,run5,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0

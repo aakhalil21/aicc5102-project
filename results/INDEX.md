@@ -7,6 +7,7 @@ One row per experiment. Every number comes from the saved files in `results/` (o
 - **exact reproduction**: the paper's own published code or functions, run unchanged (only our runner/validator around them).
 - **adapted**: our own run of a method from a paper (our model GPT-6 Luna, our prompts or our implementation). Not the paper's exact setup.
 - **extension**: a new experiment that is not in the ToS paper.
+- **post-hoc repair**: a fix of a first run's generated code, made after we saw it fail. The first-run result stays the reported number. The repair is a diagnostic, not a held-out evaluation.
 
 We never put exact and adapted numbers in the same row. "Notebook" means the cell section in that notebook replays the saved result with `RUN_PAID = False`.
 
@@ -56,6 +57,7 @@ We never put exact and adapted numbers in the same row. "Notebook" means the cel
 | BlocksWorld | Published ToS functions, runs 1–5 | exact reproduction | `blocksworld/tos_run{1..5}_all502.csv` | 502/502 valid for each run | `03_haleema_blocksworld_completed_v6.ipynb` |
 | BlocksWorld | Reachable-state soundness check of the published successors | exact reproduction (check) | saved notebook output (cross-check cell) | 0 unsound, 0 missing transitions for runs 1–5 over 991 (objects, state) pairs; 125 / 866 reachable states for 4 / 5 blocks (as in the paper) | `03_haleema_blocksworld_completed_v6.ipynb` |
 | BlocksWorld | Fresh ToS (GPT-6 Luna), attempts 1–3 | adapted | `blocksworld/tos_fresh0{1,2,3}_all502.csv`, `blocksworld/fresh_tos/` | per attempt (not a mean): 502/502, 0/502, 502/502 (attempt 2 goal test `state == goal_state` is wrong; see `_derived/blocksworld/fresh_goal_check.csv`) | `03_haleema_blocksworld_completed_v6.ipynb`, `scripts/check_blocksworld_fresh_goal.py` |
+| BlocksWorld | Fresh ToS attempt 2: goal unit test + one feedback message on the goal test, continuing its saved conversation (successor unchanged), 1 paid call; BFS on all 502, seed 0. The repair unit tests used states from the evaluated 502 problems, so this is a diagnostic, not a held-out evaluation | Post-hoc repair (goal test, 502 set) | `blocksworld_goal_repair_502_v1/` | 502/502 valid, 502/502 shortest (originally 0/502; attempts 1 and 3: 502/502) | `python -m scripts.blocksworld_goal_repair_502.repair summary` |
 | BlocksWorld | CoT zero-shot, repeats 1–3 | adapted | `blocksworld/cot0_s{0,1,2}_results.csv` | 485, 482, 486 /502 (mean 484.33, sample SD 2.08) | `03_haleema_blocksworld_completed_v6.ipynb`, `scripts/rebuild_blocksworld_summary.py` |
 | BlocksWorld | CoT 4-shot, repeats 1–3 | adapted | `blocksworld/cot4_s{0,1,2}_results.csv` | 490, 486, 486 /502 (mean 487.33, sample SD 2.31) | same |
 | BlocksWorld | RAP, run 1 (complete) | adapted (our own adaptation, no token probabilities) | `blocksworld/rap_s0_results.csv` | 435/502 | same |
@@ -67,9 +69,9 @@ RAP run 2 note (2026-11-21): Haleema's v6 notebook shows that RAP run 2 was resu
 
 ## BlocksWorld hard set (100 problems, 4–20 blocks)
 
-Data: `data/blocksworld_hard/` (850 problems, 50 per size; checked by `scripts/verify_datasets.py`; source/citation still a TODO). Sample: 100 problems, seed 2026. Notebook: `04_haleema_blocksworld_hard100.ipynb`.
+Data: `data/blocksworld_hard/` (850 problems, 50 per size; checked by `scripts/verify_datasets.py`; source: BLR-850 on Zenodo, BlocksWorld part, cited as v2, DOI 10.5281/zenodo.23014070, byte-identical to v1, CC BY 4.0). Sample: 100 problems, seed 2026. Notebook: `04_haleema_blocksworld_hard100.ipynb`.
 
-The hard-set per-problem result files are not included; its numbers come from the saved outputs of the executed notebook, and the `%%needs_saved` cells are skipped with a message.
+The original hard-set per-problem result files were not kept. The original numbers come from the saved outputs of the executed notebook, and the `%%needs_saved` cells are skipped with a message. The ToS search runs (not the paid CoT and RAP runs) were rebuilt offline in `blocksworld_hard_rebuild_v1/` from the generated code printed in the notebook.
 
 Only **ToS-paper BFS** is close to the paper. Every other row is **adapted** (GBFS, the LLM heuristic, the new CoT examples, and the RAP time cap, depth, token limit and reasoning effort are ours).
 
@@ -79,6 +81,9 @@ Only **ToS-paper BFS** is close to the paper. Every other row is **adapted** (GB
 | BW hard | Published ToS functions + GBFS (goal-count heuristic), runs 1–5 | adapted (GBFS is our extension) | `blocksworld_hard/tos_run{1..5}_gbfs_results.csv` | 77, 83, 83, 78, 83 /100 | same |
 | BW hard | ToS with our model (successor, goal test, heuristic), attempts 1–5, BFS | adapted | `blocksworld_hard/tos_ours0{1..5}_bfs_results.csv` | per attempt: 0, 25, 25, 25, 0 /100 | same |
 | BW hard | Same, GBFS with the LLM heuristic | adapted | `blocksworld_hard/tos_ours0{1..5}_gbfs_results.csv` | per attempt: 0, 100, 100, 100, 0 /100. Attempts 1 and 5 use `state == goal_state` (`_derived/blocksworld_hard/ours_goal_check.csv`) | same, `scripts/check_blocksworld_hard_ours_goal.py` |
+| BW hard | Offline rebuild (no API) of published ToS functions + BFS, runs 1–5: same code, sample and limits; seed 0 for runs 1–5, seeds 1–2 for runs 2–5 | exact reproduction | `blocksworld_hard_rebuild_v1/` (included) | 25/100 for each run on every seed (paper 25/100 each) | `python -m scripts.blocksworld_hard_rebuild.rebuild summary` |
+| BW hard | Offline rebuild (no API) of published ToS functions + GBFS (goal count) and of ToS with our model, attempts 1–5, BFS and GBFS: same code, sample and limits; seed 0 for all, seeds 1–2 for pairs 2–5 and attempts 2–4 | adapted | `blocksworld_hard_rebuild_v1/` (included) | Ours BFS 0, 25, 25, 25, 0 and ours GBFS 0, 100, 100, 100, 0 on every seed (= paper). Published GBFS is lower: seed 0 71, 78, 74, 72, 78 (paper 77, 83, 83, 78, 83). Every miss stopped at the 20 s time cap; with the cap raised to 600 s, seed 0 gives 79, 84, 82, 86, 84 | same |
+| BW hard | ToS with our model, attempts 1 and 5: goal unit test + model feedback on the goal test only (successor and heuristic unchanged), 2 paid calls; BFS and GBFS, seed 0. The repair unit tests used states from the evaluated 100 problems, so this is a diagnostic, not a held-out evaluation | Post-hoc repair (goal test) | `blocksworld_hard_goal_repair_v1/` (included) | BFS 25/100 and 25/100, GBFS 86/100 and 95/100 (originally 0/100 for all four; attempts 2–4: BFS 25, GBFS 100). Every GBFS miss stopped at the 20 s time cap | `python -m scripts.blocksworld_hard_rebuild.goal_repair summary` |
 | BW hard | CoT zero-shot, runs 1–5 | adapted | `blocksworld_hard/cot0_s{0..4}_results.csv` | 87, 90, 81, 85, 87 /100 | same |
 | BW hard | CoT 4-shot (new examples, blocks u–z), runs 1–5 | adapted | `blocksworld_hard/cot4_s{0..4}_results.csv` | 93, 92, 89, 91, 92 /100 | same |
 | BW hard | CoT zero-shot, dataset text (colour names), runs 1–5 | adapted | `blocksworld_hard/cotnl_s{0..4}_results.csv` | 88, 80, 85, 72, 81 /100 | same |
@@ -91,6 +96,7 @@ Only **ToS-paper BFS** is close to the paper. Every other row is **adapted** (GB
 | --- | --- | --- | --- | --- | --- |
 | Boxoban | ToS, reference + seeds 11/22/33, 100,000-state limit | extension | `boxoban/tos_seeded_v1/` | 13/60 valid for each implementation (47 stopped by the state limit) | `04_boxoban_tos_extension.ipynb` |
 | Boxoban | Same boards, 500,000-state limit | extension | `boxoban/tos_state_budget_500k_v1/` | 38/60 valid for each implementation (13 solved at both, 25 newly solved, 22 still limited) | `04_boxoban_tos_extension.ipynb` |
+| Boxoban | Same boards, 1,000,000 and 3,000,000-state limits (900 s, 8 GiB per search) | Extension | `boxoban/tos_state_budget_large_v1/` | 49/60 at 1M and 60/60 at 3M valid for each implementation (no time/memory limits; seeds identical to reference); hardest board 2,498,917 discovered states | `04_boxoban_tos_extension.ipynb` (cells J–L) |
 
 ## SATLIB (extension, 100 instances)
 

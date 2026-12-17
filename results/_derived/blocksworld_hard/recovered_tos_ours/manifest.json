@@ -1,0 +1,301 @@
+{
+ "source": "notebooks/04_haleema_blocksworld_hard100.ipynb, cell 68 (RUN CELL 4), saved stdout; not executed",
+ "notebook_sha256": "c447b80f9ddfe17560eafcb4b40aa701941805566bdff6b68737f99b9ebf23ff",
+ "attempts": {
+  "attempt_01": {
+   "successor_feedback_rounds": 0,
+   "successor_passes_unit_test": true,
+   "heuristic_feedback_rounds": 2,
+   "heuristic_passes_test": false,
+   "model_calls_implied_by_tos_generate": 5,
+   "saved_search_output": {
+    "bfs": "valid 0/100 | largest solved: 0 blocks | limit/skip 100 | 0s -> tos_ours01_bfs_results.csv",
+    "gbfs": "valid 0/100 | largest solved: 0 blocks | limit/skip 100 | 1531s -> tos_ours01_gbfs_results.csv"
+   },
+   "files": {
+    "successor.py": {
+     "sha256": "ccf1e40592ef7b80737860cc122f076896af5a2697e160a675d928dc5e0bab3b",
+     "bytes": 2586,
+     "lines": 61,
+     "parses": true,
+     "top_level_functions": [
+      "successor_states"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "successor_states",
+     "every_function_ends_with_return": true,
+     "last_line": "return successors"
+    },
+    "goal.py": {
+     "sha256": "3665592f0038c9212dcc3c3cbf0fc4fdc803d64917d7804060e3e5562c719af1",
+     "bytes": 68,
+     "lines": 2,
+     "parses": true,
+     "top_level_functions": [
+      "is_goal_state"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "is_goal_state",
+     "every_function_ends_with_return": true,
+     "last_line": "return state == goal_state"
+    },
+    "heuristic.py": {
+     "sha256": "1b821286afcbfea0348d6e99b2502f9b14a05941700ae192e5554c6ff707e20e",
+     "bytes": 1790,
+     "lines": 56,
+     "parses": true,
+     "top_level_functions": [
+      "heuristic"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "heuristic",
+     "every_function_ends_with_return": true,
+     "last_line": "return estimate"
+    }
+   },
+   "goal_return_expressions": [
+    "state == goal_state"
+   ],
+   "goal_uses_state_equals_goal_state": true
+  },
+  "attempt_02": {
+   "successor_feedback_rounds": 0,
+   "successor_passes_unit_test": true,
+   "heuristic_feedback_rounds": 0,
+   "heuristic_passes_test": true,
+   "model_calls_implied_by_tos_generate": 3,
+   "saved_search_output": {
+    "bfs": "valid 25/100 | largest solved: 8 blocks | limit/skip 75 | 71s -> tos_ours02_bfs_results.csv",
+    "gbfs": "valid 100/100 | largest solved: 20 blocks | limit/skip 0 | 2s -> tos_ours02_gbfs_results.csv"
+   },
+   "files": {
+    "successor.py": {
+     "sha256": "cb75a006190fcd5cefdf2209aa3fc5f2936622cb61370c26ab06a5ed100f356d",
+     "bytes": 2640,
+     "lines": 68,
+     "parses": true,
+     "top_level_functions": [
+      "successor_states"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "successor_states",
+     "every_function_ends_with_return": true,
+     "last_line": "return successors"
+    },
+    "goal.py": {
+     "sha256": "e92632b767acfa9fb7bb7953885b2165ed3f297896b815a2eccf4fe454dfa7d7",
+     "bytes": 80,
+     "lines": 2,
+     "parses": true,
+     "top_level_functions": [
+      "is_goal_state"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "is_goal_state",
+     "every_function_ends_with_return": true,
+     "last_line": "return set(goal_state).issubset(state)"
+    },
+    "heuristic.py": {
+     "sha256": "d722fcce76347c08033b53fcddfe5e17bb32c769353742aff3b04991edc9ad47",
+     "bytes": 1129,
+     "lines": 33,
+     "parses": true,
+     "top_level_functions": [
+      "heuristic"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "heuristic",
+     "every_function_ends_with_return": true,
+     "last_line": "return 2 * len(misplaced) + 2 * len(blockers)"
+    }
+   },
+   "goal_return_expressions": [
+    "set(goal_state).issubset(state)"
+   ],
+   "goal_uses_state_equals_goal_state": false
+  },
+  "attempt_03": {
+   "successor_feedback_rounds": 0,
+   "successor_passes_unit_test": true,
+   "heuristic_feedback_rounds": 0,
+   "heuristic_passes_test": true,
+   "model_calls_implied_by_tos_generate": 3,
+   "saved_search_output": {
+    "bfs": "valid 25/100 | largest solved: 8 blocks | limit/skip 75 | 63s -> tos_ours03_bfs_results.csv",
+    "gbfs": "valid 100/100 | largest solved: 20 blocks | limit/skip 0 | 3s -> tos_ours03_gbfs_results.csv"
+   },
+   "files": {
+    "successor.py": {
+     "sha256": "7469f84a63b662391a81b424df1eac8b86818aa3e438b19b2d671651115de7a9",
+     "bytes": 1750,
+     "lines": 49,
+     "parses": true,
+     "top_level_functions": [
+      "successors"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "successors",
+     "every_function_ends_with_return": true,
+     "last_line": "return result"
+    },
+    "goal.py": {
+     "sha256": "eabc6a1108821fc223b8fa5cde2d3d3805c9bf8c8464cbbf44d39539dd4f6837",
+     "bytes": 75,
+     "lines": 2,
+     "parses": true,
+     "top_level_functions": [
+      "is_goal_state"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "is_goal_state",
+     "every_function_ends_with_return": true,
+     "last_line": "return goal_state.issubset(state)"
+    },
+    "heuristic.py": {
+     "sha256": "12cacbc9bc77faf62275b9e283deb24e470dac4742fbd19edadb72c8d2f4192d",
+     "bytes": 2021,
+     "lines": 57,
+     "parses": true,
+     "top_level_functions": [
+      "heuristic"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "heuristic",
+     "every_function_ends_with_return": true,
+     "last_line": "return score + 2 * len(blockers_to_move)"
+    }
+   },
+   "goal_return_expressions": [
+    "goal_state.issubset(state)"
+   ],
+   "goal_uses_state_equals_goal_state": false
+  },
+  "attempt_04": {
+   "successor_feedback_rounds": 0,
+   "successor_passes_unit_test": true,
+   "heuristic_feedback_rounds": 0,
+   "heuristic_passes_test": true,
+   "model_calls_implied_by_tos_generate": 3,
+   "saved_search_output": {
+    "bfs": "valid 25/100 | largest solved: 8 blocks | limit/skip 75 | 65s -> tos_ours04_bfs_results.csv",
+    "gbfs": "valid 100/100 | largest solved: 20 blocks | limit/skip 0 | 1s -> tos_ours04_gbfs_results.csv"
+   },
+   "files": {
+    "successor.py": {
+     "sha256": "d5c1233b31404c4feab365365663de59f0ae0ad92e5b8ac458fbba9bf3948e6e",
+     "bytes": 1952,
+     "lines": 63,
+     "parses": true,
+     "top_level_functions": [
+      "successors"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "successors",
+     "every_function_ends_with_return": true,
+     "last_line": "return result"
+    },
+    "goal.py": {
+     "sha256": "eabc6a1108821fc223b8fa5cde2d3d3805c9bf8c8464cbbf44d39539dd4f6837",
+     "bytes": 75,
+     "lines": 2,
+     "parses": true,
+     "top_level_functions": [
+      "is_goal_state"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "is_goal_state",
+     "every_function_ends_with_return": true,
+     "last_line": "return goal_state.issubset(state)"
+    },
+    "heuristic.py": {
+     "sha256": "8e0b89d88f37d41fca2be2b85000f9b99bc1061648276857e22d1cac2cef2391",
+     "bytes": 950,
+     "lines": 30,
+     "parses": true,
+     "top_level_functions": [
+      "heuristic"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "heuristic",
+     "every_function_ends_with_return": true,
+     "last_line": "return max(0, score + len(blockers) * 2)"
+    }
+   },
+   "goal_return_expressions": [
+    "goal_state.issubset(state)"
+   ],
+   "goal_uses_state_equals_goal_state": false
+  },
+  "attempt_05": {
+   "successor_feedback_rounds": 0,
+   "successor_passes_unit_test": true,
+   "heuristic_feedback_rounds": 2,
+   "heuristic_passes_test": false,
+   "model_calls_implied_by_tos_generate": 5,
+   "saved_search_output": {
+    "bfs": "valid 0/100 | largest solved: 0 blocks | limit/skip 100 | 0s -> tos_ours05_bfs_results.csv",
+    "gbfs": "valid 0/100 | largest solved: 0 blocks | limit/skip 100 | 1486s -> tos_ours05_gbfs_results.csv"
+   },
+   "files": {
+    "successor.py": {
+     "sha256": "cbc169b9299bba837bed320cfbefdfbb9e821263b53c16a4ef131074b416761a",
+     "bytes": 2423,
+     "lines": 59,
+     "parses": true,
+     "top_level_functions": [
+      "successors"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "successors",
+     "every_function_ends_with_return": true,
+     "last_line": "return result"
+    },
+    "goal.py": {
+     "sha256": "3665592f0038c9212dcc3c3cbf0fc4fdc803d64917d7804060e3e5562c719af1",
+     "bytes": 68,
+     "lines": 2,
+     "parses": true,
+     "top_level_functions": [
+      "is_goal_state"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "is_goal_state",
+     "every_function_ends_with_return": true,
+     "last_line": "return state == goal_state"
+    },
+    "heuristic.py": {
+     "sha256": "bfb22c09b30de1c909e444373bbae9cb078bb52d3f311bed9ec5ee20e4b3674a",
+     "bytes": 1358,
+     "lines": 45,
+     "parses": true,
+     "top_level_functions": [
+      "heuristic"
+     ],
+     "other_top_level": [],
+     "imports": [],
+     "entry_function": "heuristic",
+     "every_function_ends_with_return": true,
+     "last_line": "return estimate"
+    }
+   },
+   "goal_return_expressions": [
+    "state == goal_state"
+   ],
+   "goal_uses_state_equals_goal_state": true
+  }
+ }
+}

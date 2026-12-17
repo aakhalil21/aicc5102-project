@@ -3062,16 +3062,36 @@
   {
     "path": "data/blocksworld_hard/domain_bw.pddl",
     "sha256": "e973aeb04a9137d510bde7019d6f18057d7984187994a79c06629f8c1fb040bd",
-    "source": "TODO(Haleema): original source and citation of this 850-problem dataset are not recorded. Received as Archive.zip from Haleema on 2026-11-21. Do not guess; fill in the URL, commit or paper.",
+    "source": "https://zenodo.org/records/23014070 (data.zip: data/blocksworld/domain_bw.pddl)",
     "source_commit": null,
-    "note": "Known inconsistency, left unchanged: domain_bw.pddl (domain blocksworld-4ops) uses the predicates on-table / arm-empty and actions pickup / putdown, but the problem files use ontable / handempty and the notebook uses pick-up / put-down. A PDDL planner given both files as they are would reject them. The notebook does not read domain_bw.pddl: its own bw_apply rules and validator define the domain."
+    "dataset": "BLR-850: 850 Blocksworld, 850 Logistics and 850 Rovers PDDL Problems and Natural Language Prompts (BlocksWorld part)",
+    "version": "Zenodo v2, record 23014070, published 2026-09-28. The BlocksWorld files are byte-identical in v1, record 20094411 (DOI 10.5281/zenodo.20094411, https://zenodo.org/records/20094411, published 2026-05-08).",
+    "doi": "10.5281/zenodo.23014070",
+    "concept_doi": "10.5281/zenodo.20094410",
+    "license": "CC-BY-4.0",
+    "creators": [
+      "Anonymous Authors"
+    ],
+    "generation": "Problems and prompts generated with PlanBench's generator (per the Zenodo v2 description).",
+    "checksum_evidence": "Zenodo API md5 of data.zip: v2 cadd181b77de537f622ff891d8292ca7 (download SHA-256 7304d83cc8b9d65f08da8e3e898e18484a5dc7a6188e5355a29f2a62cc9cc1e6), v1 b9d9755115fb66531f23cd14c4c47b60 (download SHA-256 80a5994366665a1e899ee45a1724778e1cbe27481a42ff73b8d26b3eb2c096c3); both downloads matched the API. All 852 files in data/blocksworld_hard/ are byte-identical to data/blocksworld/ in both versions (checked 2026-12-14, results/_derived/blocksworld_hard/dataset_provenance_check.json).",
+    "note": "Received as Archive.zip from Haleema on 2026-11-21. Known inconsistency, present in the published dataset (the domain file is byte-identical to both Zenodo versions) and left unchanged: domain_bw.pddl (domain blocksworld-4ops) uses the predicates on-table / arm-empty and actions pickup / putdown, but the problem files use ontable / handempty and the notebook uses pick-up / put-down. A PDDL planner given both files as they are would reject them. The notebook does not read domain_bw.pddl: its own bw_apply rules and validator define the domain."
   },
   {
     "path": "data/blocksworld_hard/prompts.json",
     "sha256": "32f35503892b74bafe8f0b2c355cbd422a17e9a873667518319eb3499a5e113c",
-    "source": "TODO(Haleema): original source and citation of this 850-problem dataset are not recorded. Received as Archive.zip from Haleema on 2026-11-21. Do not guess; fill in the URL, commit or paper.",
+    "source": "https://zenodo.org/records/23014070 (data.zip: data/blocksworld/prompts.json)",
     "source_commit": null,
-    "note": "850 entries {instance_id, prompt}; 850/850 match their PDDL file."
+    "dataset": "BLR-850: 850 Blocksworld, 850 Logistics and 850 Rovers PDDL Problems and Natural Language Prompts (BlocksWorld part)",
+    "version": "Zenodo v2, record 23014070, published 2026-09-28. The BlocksWorld files are byte-identical in v1, record 20094411 (DOI 10.5281/zenodo.20094411, https://zenodo.org/records/20094411, published 2026-05-08).",
+    "doi": "10.5281/zenodo.23014070",
+    "concept_doi": "10.5281/zenodo.20094410",
+    "license": "CC-BY-4.0",
+    "creators": [
+      "Anonymous Authors"
+    ],
+    "generation": "Problems and prompts generated with PlanBench's generator (per the Zenodo v2 description).",
+    "checksum_evidence": "Byte-identical to both Zenodo versions; see the data/blocksworld_hard/domain_bw.pddl entry.",
+    "note": "850 entries {instance_id, prompt}; 850/850 match their PDDL file. Natural-language requests from PlanBench's templated generator, text after its STATEMENT marker (per the Zenodo v2 description). The 850 problem files are covered by data/blocksworld_hard/manifest_sha256.json."
   },
   {
     "path": "data/blocksworld_hard/manifest_sha256.json",

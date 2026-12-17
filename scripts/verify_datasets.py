@@ -8,7 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # ---- BlocksWorld hard set (added 2026-11-21) -------------------------------------------------
 # data/blocksworld_hard/: 850 PDDL problems (4-20 blocks), domain_bw.pddl and prompts.json from
-# Haleema's Archive.zip. The source/citation is still a TODO in SOURCES.json.
+# Haleema's Archive.zip. Source: the BlocksWorld part of BLR-850 on Zenodo, cited as v2
+# (DOI 10.5281/zenodo.23014070, CC BY 4.0); byte-identical to v1 (DOI 10.5281/zenodo.20094411). See SOURCES.json.
 HARD_PROMPTS_SHA256 = "32f35503892b74bafe8f0b2c355cbd422a17e9a873667518319eb3499a5e113c"
 HARD_PILOT = ["instance-1", "instance-126", "instance-206", "instance-302", "instance-439",
               "instance-509", "instance-628", "instance-749", "instance-803"]

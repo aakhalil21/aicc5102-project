@@ -1,0 +1,5 @@
+attempt,stage,goal_code,goal_tests_pass,heuristic_test_pass,bfs_solved,gbfs_solved,model_calls,model_calls_total,input_tokens,output_tokens,reasoning_tokens
+1,"before (original generation, rebuild seed 0)",return state == goal_state,False,False,0,0,5,5,not saved,not saved,not saved
+1,"after (goal-test repair, seed 0)",return goal_state.issubset(state),True,True,25,86,1,6,204,58,26
+5,"before (original generation, rebuild seed 0)",return state == goal_state,False,False,0,0,5,5,not saved,not saved,not saved
+5,"after (goal-test repair, seed 0)",return goal_state <= state,True,True,25,95,1,6,204,42,13

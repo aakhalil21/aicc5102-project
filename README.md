@@ -161,6 +161,77 @@ The code for this is in `scripts/offline_mode.py`. We checked that all eight not
 | `scripts/check_blocksworld_hard_ours_goal.py` | Same goal-function test for the 5 ToS-ours attempts on the hard set. |
 | `scripts/audit_blocksworld_hard_usage.py` | Paid usage of the hard set from its response cache (run it where `results/blocksworld_hard/llm_cache/` is). |
 
+### Boxoban state-budget follow-ups (local BFS, no API)
+
+Same 60 boards and saved components as `results/boxoban/tos_seeded_v1/` (100k states). `evaluate` reuses matching saved records, so on a full clone it runs no new search.
+
+```powershell
+# 500k states (results/boxoban/tos_state_budget_500k_v1/; notebook cells G–I)
+python -m scripts.boxoban_tos.state_budget prepare
+python -m scripts.boxoban_tos.state_budget evaluate
+python -m scripts.boxoban_tos.state_budget validate
+python -m scripts.boxoban_tos.state_budget_summary
+
+# 1M and 3M states, 900 s and 8 GiB per search (results/boxoban/tos_state_budget_large_v1/; notebook cells J–L)
+python -m scripts.boxoban_tos.state_budget_large prepare
+python -m scripts.boxoban_tos.state_budget_large evaluate     # 1M then 3M; about an hour if nothing is saved
+python -m scripts.boxoban_tos.state_budget_large validate
+python -m scripts.boxoban_tos.state_budget_large_summary
+```
+
+### Hard BlocksWorld ToS rebuild (local search, no API)
+
+Re-runs the hard-set ToS conditions (published pairs 1–5 and model-written attempts 1–5, BFS and GBFS) with the notebook's own code, copied verbatim into `scripts/blocksworld_hard_rebuild/nbcode.py`. Results go to `results/blocksworld_hard_rebuild_v1/`. `evaluate` reuses matching saved conditions, so on a full clone it runs no new search; from nothing it takes about 4 hours.
+
+```powershell
+python -m scripts.blocksworld_hard_rebuild.rebuild prepare     # verify data, recovered code and sample; write manifest
+python -m scripts.blocksworld_hard_rebuild.rebuild evaluate    # main pass (seed 0), time-cap diagnostic, spread pass (seeds 1, 2)
+python -m scripts.blocksworld_hard_rebuild.rebuild validate
+python -m scripts.blocksworld_hard_rebuild.rebuild summary     # summary.csv, aggregate.json, README.md
+python -m scripts.blocksworld_hard_rebuild.attempt_1_5_check   # why attempts 1 and 5 solve 0/100
+python -m unittest scripts.blocksworld_hard_rebuild.test_rebuild_offline
+```
+
+Goal-test repair for model-written attempts 1 and 5 (post-hoc repair; `results/blocksworld_hard_goal_repair_v1/`). Only `goal_repair_generate` calls the model (2 calls were made; it skips attempts that are already done):
+
+```powershell
+python -m scripts.blocksworld_hard_rebuild.goal_tests                      # goal unit tests on the 5 recovered goal tests
+python -m scripts.blocksworld_hard_rebuild.goal_repair_generate --dry-run  # print the feedback request, no call
+python -m scripts.blocksworld_hard_rebuild.goal_repair heuristic           # cell 40 heuristic test with the repaired goal test
+python -m scripts.blocksworld_hard_rebuild.goal_repair search              # BFS + GBFS, PYTHONHASHSEED=0, one at a time
+python -m scripts.blocksworld_hard_rebuild.goal_repair summary
+python -m unittest scripts.blocksworld_hard_rebuild.test_goal_repair_offline
+```
+
+GBFS expansions of attempts 1 and 5 (after the repair) against attempts 2–4, on the 83 problems all five solved (`results/_derived/blocksworld_hard/gbfs_expansion_compare.{csv,json}`). It only reads the saved run files; no search:
+
+```powershell
+python -m scripts.blocksworld_hard_rebuild.expansion_compare                          # 83 problems; ratios 36.7 and 104.3
+python -m unittest scripts.blocksworld_hard_rebuild.test_expansion_compare_offline
+```
+
+### BlocksWorld 502: goal-test repair of fresh attempt 2 (post-hoc repair)
+
+Results go to `results/blocksworld_goal_repair_502_v1/`. Only `generate` calls the model (1 call was made; it skips if done). The searches run locally; `harness` and `search` reuse saved runs.
+
+```powershell
+python -m scripts.blocksworld_goal_repair_502.repair harness       # attempts 1-3 as saved vs the saved CSVs
+python -m scripts.blocksworld_goal_repair_502.repair goal-tests
+python -m scripts.blocksworld_goal_repair_502.generate --dry-run   # needs .env (reads the deployment name); no call
+python -m scripts.blocksworld_goal_repair_502.generate             # PAID, needs .env and Azure; at most 2 calls; skips if done
+python -m scripts.blocksworld_goal_repair_502.repair search
+python -m scripts.blocksworld_goal_repair_502.repair summary
+python -m unittest scripts.blocksworld_goal_repair_502.test_repair_offline
+```
+
+### Crossword ToT offline tests (mocked API, no calls)
+
+```powershell
+python -m unittest discover -s scripts/crossword_tot_upstream -p "test_*.py"
+```
+
+29 tests. On a fresh clone, 6 of them skip with "needs local archive" (they read `cache_after.json` files that are kept out of Git; see `reports/evidence_archive_handoff.md`). With the local raw-log archive, all 29 run.
+
 ## AI use
 
 We used ChatGPT Astra to help plan the comparison, revise the proposal and README, and prepare scripts. The offline-reproducibility repair on 2026-11-16 (offline mode, line endings, rebuilt summaries, this README) was done with Claude Code; every change is listed in `REPAIR_REPORT_2026-11-16.md`. Merging Haleema's v6 and hard-set notebooks on 2026-11-21 was also done with Claude Code (`REPAIR_REPORT_2026-11-21.md`), as was the final submission clean-up on 2026-11-25 (`REPAIR_REPORT_2026-11-25.md`). Awwab used Codex for code changes from written specifications, and reviewed the diffs. Claude was used to review the repository and to draft the paper text, tables and figures from our saved result files; every number was checked against those files. We ran the experiments ourselves and kept every saved output.

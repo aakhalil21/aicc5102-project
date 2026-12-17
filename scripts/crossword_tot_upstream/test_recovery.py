@@ -57,8 +57,37 @@ def fake_source(gpt):
     return FakeEnv, {"dfs": dfs, "parse_response": lambda text: [("h1. aaaaa", 0.5)]}
 
 
+def require_local_archive(test, paths):
+    """Skip (not fail) when a file that is excluded from Git by design is missing, the same idea as the notebooks'
+    %%needs_local_archive. These files live in the local raw-log archive (reports/evidence_archive_handoff.md)."""
+    missing = [Path(p) for p in paths if not Path(p).exists()]
+    if missing:
+        first = missing[0].relative_to(recovery.upstream.ROOT).as_posix()
+        more = f" (and {len(missing) - 1} more)" if len(missing) > 1 else ""
+        test.skipTest(f"needs local archive: {first}{more}; see reports/evidence_archive_handoff.md")
+
+
+# recovery.summary() combines the recovery results with the real initial run (format_adaptation.summary), which
+# checks puzzle 2's prompt-rejection continuation against the SHA-256 of its excluded cache_after.json.
+CONTINUATION_CACHE = recovery.INITIAL / "puzzle_02" / "cache_after.json"
+
+
+def real_initial_run_files():
+    """Excluded files that diagnose() and audit_initial_prefix() need from the real initial run (the per-call
+    response files are read only where they exist; puzzles 11, 16 and 17 failed on their first call)."""
+    paths = []
+    for puzzle_id in range(20):
+        folder = recovery.INITIAL / f"puzzle_{puzzle_id:02d}"
+        if recovery.upstream.read_json(folder / "result.json")["status"] != "SEARCH_COMPLETED":
+            paths += [folder / "stdout_trace.txt", folder / "cache_after.json"]
+    for puzzle_id in recovery.ELIGIBLE_IDS:                       # the audit starts from the previous puzzle's cache
+        paths.append(recovery.INITIAL / f"puzzle_{puzzle_id - 1:02d}" / "cache_after.json")
+    return paths
+
+
 class RecoveryOffline(unittest.TestCase):
     def test_real_saved_failures_and_network_disabled_prefixes(self):
+        require_local_archive(self, real_initial_run_files())
         rows = recovery.diagnose()
         self.assertEqual(len(rows), 10)
         self.assertEqual([r["puzzle_id"] for r in rows if r["eligible_for_recovery"]],
@@ -147,6 +176,7 @@ class RecoveryOffline(unittest.TestCase):
                 patch.object(recovery.upstream, "_install_sources", side_effect=fake_source))
 
     def test_saved_success_replay_then_one_new_call_and_resume_without_cost_duplication(self):
+        require_local_archive(self, [CONTINUATION_CACHE])
         with tempfile.TemporaryDirectory() as temporary:
             initial, output, config = self._fixture(Path(temporary))
             client, calls = self._client([None])
@@ -189,6 +219,7 @@ class RecoveryOffline(unittest.TestCase):
                 self.assertEqual(len(calls), 0)
 
     def test_bounded_timeout_or_server_retry_then_next_puzzle(self):
+        require_local_archive(self, [CONTINUATION_CACHE])
         class ServerError(Exception):
             status_code = 503
 
@@ -209,6 +240,7 @@ class RecoveryOffline(unittest.TestCase):
                     self.assertEqual(recovery.summary()["recovery_new_cost"]["api_attempts"], 4)
 
     def test_server_failure_then_successful_second_attempt(self):
+        require_local_archive(self, [CONTINUATION_CACHE])
         class ServerError(Exception):
             status_code = 503
 
@@ -226,6 +258,7 @@ class RecoveryOffline(unittest.TestCase):
                 self.assertEqual(recovery.summary()["recovery_new_cost"]["api_attempts"], 2)
 
     def test_provider_rejection_during_recovery_is_not_retried(self):
+        require_local_archive(self, [CONTINUATION_CACHE])
         class PromptError(Exception):
             status_code = 400
             body = {"type": "invalid_request_error", "code": "invalid_prompt"}

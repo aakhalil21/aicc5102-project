@@ -1,0 +1,3 @@
+attempt,stage,goal_code,goal_tests_pass,bfs_solved,valid,shortest,model_calls,model_calls_total,input_tokens,output_tokens,reasoning_tokens
+2,before (original generation; Step 1 re-run = saved CSV),return state == goal_state,False,0,0,0,2,2,1297,920,408
+2,after (goal-test repair),return goal_state.issubset(state),True,502,502,502,1,3,1035,45,17

@@ -1,0 +1,282 @@
+{
+ "checked_on": "2026-12-14",
+ "method": "Zenodo REST API metadata; data.zip downloaded from zenodo.org to a scratch folder outside the repo; MD5 checked against the API; files compared with data/blocksworld_hard/ by name (byte-identical, identical after CRLF->LF and trailing-whitespace normalisation, or different).",
+ "ours": {
+  "folder": "data/blocksworld_hard/",
+  "facts": {
+   "count": 850,
+   "problems_per_size": {
+    "4": 50,
+    "5": 50,
+    "6": 50,
+    "7": 50,
+    "8": 50,
+    "9": 50,
+    "10": 50,
+    "11": 50,
+    "12": 50,
+    "13": 50,
+    "14": 50,
+    "15": 50,
+    "16": 50,
+    "17": 50,
+    "18": 50,
+    "19": 50,
+    "20": 50
+   },
+   "ids_1_50_is_4_blocks_to_801_850_is_20": true,
+   "goal_predicates": {
+    "on": 7369
+   },
+   "goals_only_on": true,
+   "goals_with_other_predicates": [],
+   "init_predicates": {
+    "handempty": 850,
+    "ontable": 2834,
+    "on": 7366,
+    "clear": 2834
+   },
+   "domain_predicates": [
+    "arm-empty",
+    "clear",
+    "holding",
+    "on",
+    "on-table"
+   ],
+   "domain_actions": [
+    "pickup",
+    "putdown",
+    "stack",
+    "unstack"
+   ],
+   "domain_name": "blocksworld-4ops",
+   "prompts_entries": 1,
+   "prompts_type": "dict"
+  },
+  "manifest": {
+   "entries": 852,
+   "files_on_disk": 852,
+   "mismatches": [],
+   "on_disk_not_in_manifest": []
+  },
+  "prompts_sha256": "32f35503892b74bafe8f0b2c355cbd422a17e9a873667518319eb3499a5e113c",
+  "line_endings": {
+   "lf": 852
+  }
+ },
+ "zenodo": {
+  "v1": {
+   "record": "20094411",
+   "doi": "10.5281/zenodo.20094411",
+   "concept_doi": "10.5281/zenodo.20094410",
+   "url": "https://zenodo.org/records/20094411",
+   "title": "BLR-850: 850 Blocksworld, 850 Logistics and 850 Rovers PDDL Problems and Natural Language Prompts",
+   "version_field": null,
+   "publication_date": "2026-05-08",
+   "creators": [
+    "Anonymous Authors"
+   ],
+   "license": "cc-by-4.0",
+   "keywords": null,
+   "description_present": false,
+   "description": null,
+   "files": [
+    {
+     "key": "data.zip",
+     "size": 3331330,
+     "checksum": "md5:b9d9755115fb66531f23cd14c4c47b60"
+    }
+   ],
+   "download": {
+    "md5": "b9d9755115fb66531f23cd14c4c47b60",
+    "md5_matches_api": true,
+    "size_matches_api": true,
+    "sha256": "80a5994366665a1e899ee45a1724778e1cbe27481a42ff73b8d26b3eb2c096c3"
+   },
+   "comparison": {
+    "counts_all": {
+     "byte_identical": 852
+    },
+    "ground_truth_counts": {
+     "byte_identical": 850
+    },
+    "prompts_json": "byte_identical",
+    "domain_bw.pddl": "byte_identical",
+    "prompts_sha256": "32f35503892b74bafe8f0b2c355cbd422a17e9a873667518319eb3499a5e113c",
+    "domain_sha256": "e973aeb04a9137d510bde7019d6f18057d7984187994a79c06629f8c1fb040bd",
+    "line_endings": {
+     "lf": 852
+    },
+    "first_diffs": []
+   },
+   "facts": {
+    "count": 850,
+    "problems_per_size": {
+     "4": 50,
+     "5": 50,
+     "6": 50,
+     "7": 50,
+     "8": 50,
+     "9": 50,
+     "10": 50,
+     "11": 50,
+     "12": 50,
+     "13": 50,
+     "14": 50,
+     "15": 50,
+     "16": 50,
+     "17": 50,
+     "18": 50,
+     "19": 50,
+     "20": 50
+    },
+    "ids_1_50_is_4_blocks_to_801_850_is_20": true,
+    "goal_predicates": {
+     "on": 7369
+    },
+    "goals_only_on": true,
+    "goals_with_other_predicates": [],
+    "init_predicates": {
+     "handempty": 850,
+     "ontable": 2834,
+     "on": 7366,
+     "clear": 2834
+    },
+    "domain_predicates": [
+     "arm-empty",
+     "clear",
+     "holding",
+     "on",
+     "on-table"
+    ],
+    "domain_actions": [
+     "pickup",
+     "putdown",
+     "stack",
+     "unstack"
+    ],
+    "domain_name": "blocksworld-4ops",
+    "prompts_entries": 1,
+    "prompts_type": "dict"
+   }
+  },
+  "v2": {
+   "record": "23014070",
+   "doi": "10.5281/zenodo.23014070",
+   "concept_doi": "10.5281/zenodo.20094410",
+   "url": "https://zenodo.org/records/23014070",
+   "title": "BLR-850: 850 Blocksworld, 850 Logistics and 850 Rovers PDDL Problems and Natural Language Prompts",
+   "version_field": null,
+   "publication_date": "2026-09-28",
+   "creators": [
+    "Anonymous Authors"
+   ],
+   "license": "cc-by-4.0",
+   "keywords": [
+    "Neuro-Symbolic AI",
+    "LLMs for Planning"
+   ],
+   "description_present": true,
+   "description": "<p><strong>Benchmark corpus</strong> for the manuscript \"Grounding Large Language Models in a Symbolic Formalization Environment for Natural-Language Planning\".</p>\n<p>The corpus contains 2,550 natural-language planning requests with their ground-truth PDDL problems. It covers 850 problems in each of three International Planning Competition (IPC) domains, which form a graded progression in formalization demand.</p>\n<ul>\n<li><strong>Blocksworld</strong> requires only binary relations between objects.</li>\n<li><strong>Logistics</strong> adds object categories and a spatial, hierarchical structure expressed through predicates of arity greater than two.</li>\n<li><strong>Rovers</strong> requires typed objects with properties, numeric fluents for traverse distances, and an optimization metric. It is the IPC 2005 numeric variant, without its temporal aspect.</li>\n</ul>\n<p><strong>How the data was created.</strong> Blocksworld and Logistics problems were generated with the generator distributed with PlanBench, and Rovers problems with the IPC 2005 generator. Problem size is defined as the number of objects, initial conditions, goals and metrics in the ground-truth problem. For Logistics and Rovers, this size replaced solution difficulty as the generators' sampling criterion, and in Blocksworld the size level follows the number of blocks (4 to 20). Each domain is stratified into 17 size levels of 50 problems each. Hashing confirmed that no two problems coincide, and degenerate problems, whose goals were tautological or already satisfied in the initial state, were discarded.</p>\n<p>The natural-language requests for Blocksworld and Logistics were produced with PlanBench's templated generator, keeping only the text after its STATEMENT marker. Each request therefore states an initial situation and a goal in an \"I have / I want\" format, and contains neither domain information nor examples. The same method was adapted to produce more natural-sounding Rovers requests. Object names in a request may differ from those in the ground-truth problem, so formalizations should be compared up to object renaming.</p>\n<p>Contents:</p>\n<ul>\n<li><code>blocksworld/</code>, <code>logistics/</code>, <code>rovers/</code>: each folder contains the domain PDDL file, <code>ground_truth/</code> with 850 PDDL problems (<code>instance-1.pddl</code> to <code>instance-850.pddl</code>), and <code>prompts.json</code> with the natural-language request for each instance.</li>\n<li><code>instances.csv</code>: the domain, instance number, ground-truth file, size level and declaration count of every instance. The Rovers declaration counts include some initial conditions that the IPC generator writes twice, as the stratification did.</li>\n<li><code>LICENSE</code>: Creative Commons Attribution 4.0 International (CC BY 4.0).</li>\n</ul>",
+   "files": [
+    {
+     "key": "data.zip",
+     "size": 2242989,
+     "checksum": "md5:cadd181b77de537f622ff891d8292ca7"
+    }
+   ],
+   "download": {
+    "md5": "cadd181b77de537f622ff891d8292ca7",
+    "md5_matches_api": true,
+    "size_matches_api": true,
+    "sha256": "7304d83cc8b9d65f08da8e3e898e18484a5dc7a6188e5355a29f2a62cc9cc1e6"
+   },
+   "comparison": {
+    "counts_all": {
+     "byte_identical": 852
+    },
+    "ground_truth_counts": {
+     "byte_identical": 850
+    },
+    "prompts_json": "byte_identical",
+    "domain_bw.pddl": "byte_identical",
+    "prompts_sha256": "32f35503892b74bafe8f0b2c355cbd422a17e9a873667518319eb3499a5e113c",
+    "domain_sha256": "e973aeb04a9137d510bde7019d6f18057d7984187994a79c06629f8c1fb040bd",
+    "line_endings": {
+     "lf": 852
+    },
+    "first_diffs": []
+   },
+   "facts": {
+    "count": 850,
+    "problems_per_size": {
+     "4": 50,
+     "5": 50,
+     "6": 50,
+     "7": 50,
+     "8": 50,
+     "9": 50,
+     "10": 50,
+     "11": 50,
+     "12": 50,
+     "13": 50,
+     "14": 50,
+     "15": 50,
+     "16": 50,
+     "17": 50,
+     "18": 50,
+     "19": 50,
+     "20": 50
+    },
+    "ids_1_50_is_4_blocks_to_801_850_is_20": true,
+    "goal_predicates": {
+     "on": 7369
+    },
+    "goals_only_on": true,
+    "goals_with_other_predicates": [],
+    "init_predicates": {
+     "handempty": 850,
+     "ontable": 2834,
+     "on": 7366,
+     "clear": 2834
+    },
+    "domain_predicates": [
+     "arm-empty",
+     "clear",
+     "holding",
+     "on",
+     "on-table"
+    ],
+    "domain_actions": [
+     "pickup",
+     "putdown",
+     "stack",
+     "unstack"
+    ],
+    "domain_name": "blocksworld-4ops",
+    "prompts_entries": 1,
+    "prompts_type": "dict"
+   }
+  },
+  "v1_vs_v2": {
+   "all_three_domain_folders_identical": true,
+   "only_in_v1": [
+    ".DS_Store",
+    "__MACOSX/ (macOS metadata)"
+   ],
+   "only_in_v2": [
+    "LICENSE",
+    "instances.csv"
+   ]
+  }
+ },
+ "verdict": {
+  "v1": "byte-identical (852/852 files: prompts.json, domain_bw.pddl, 850 ground_truth problems)",
+  "v2": "byte-identical (852/852 files: prompts.json, domain_bw.pddl, 850 ground_truth problems)",
+  "which_version_we_received": "Cannot be determined from the files: the BlocksWorld folder is identical in v1 and v2."
+ },
+ "domain_predicate_mismatch": {
+  "in_original": true,
+  "detail": "domain_bw.pddl (domain blocksworld-4ops) declares on-table / arm-empty and actions pickup / putdown; every problem file uses ontable / handempty in :init. Our domain file is byte-identical to both Zenodo versions, so the mismatch is in the published dataset, not introduced by us."
+ }
+}

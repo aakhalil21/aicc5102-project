@@ -1,0 +1,196 @@
+{
+ "static_proof": {
+  "proved": true,
+  "sampled_problems": 100,
+  "init_has_handempty_all_100": true,
+  "init_has_a_clear_fact_all_100": true,
+  "goals_only_on_all_100": true,
+  "encoded_goals_only_on_strings_all_100": true,
+  "encoding": {
+   "arm-empty -> atom": [
+    [
+     "handempty"
+    ]
+   ],
+   "holding a -> atom": [
+    [
+     "holding",
+     "a"
+    ]
+   ],
+   "atoms -> strings": [
+    "arm-empty",
+    "holding a"
+   ]
+  },
+  "domain_rule_hand_fact_after_each_action": {
+   "pick-up a": [
+    "holding a"
+   ],
+   "unstack a b": [
+    "holding a"
+   ],
+   "put-down a": [
+    "handempty"
+   ],
+   "stack a b": [
+    "handempty"
+   ]
+  },
+  "model_successors": {
+   "attempt_01": {
+    "goal_code": "def is_goal_state(state, goal_state):\n    return state == goal_state",
+    "every_successor_has_hand_fact": true,
+    "appends": [
+     {
+      "line": 45,
+      "appends": "successor",
+      "last_hand_fact_operation": [
+       "add",
+       "'arm-empty'"
+      ],
+      "ok": true
+     },
+     {
+      "line": 19,
+      "appends": "successor",
+      "last_hand_fact_operation": [
+       "add",
+       "f'holding {block}'"
+      ],
+      "ok": true
+     },
+     {
+      "line": 33,
+      "appends": "successor",
+      "last_hand_fact_operation": [
+       "add",
+       "f'holding {block}'"
+      ],
+      "ok": true
+     },
+     {
+      "line": 59,
+      "appends": "successor",
+      "last_hand_fact_operation": [
+       "add",
+       "'arm-empty'"
+      ],
+      "ok": true
+     }
+    ]
+   },
+   "attempt_05": {
+    "goal_code": "def is_goal_state(state, goal_state):\n    return state == goal_state",
+    "every_successor_has_hand_fact": true,
+    "appends": [
+     {
+      "line": 43,
+      "appends": "new_state",
+      "last_hand_fact_operation": [
+       "add",
+       "'arm-empty'"
+      ],
+      "ok": true
+     },
+     {
+      "line": 16,
+      "appends": "new_state",
+      "last_hand_fact_operation": [
+       "add",
+       "f'holding {block}'"
+      ],
+      "ok": true
+     },
+     {
+      "line": 30,
+      "appends": "new_state",
+      "last_hand_fact_operation": [
+       "add",
+       "f'holding {block}'"
+      ],
+      "ok": true
+     },
+     {
+      "line": 57,
+      "appends": "new_state",
+      "last_hand_fact_operation": [
+       "add",
+       "'arm-empty'"
+      ],
+      "ok": true
+     }
+    ]
+   }
+  }
+ },
+ "heuristic_unit_test": {
+  "subset_goal_used_for_b": "def is_goal_state(state, goal_state):\n    return set(goal_state).issubset(state)",
+  "pythonhashseed": 0,
+  "attempt_01": {
+   "a_as_generated": {
+    "ok": false,
+    "example": "greedy best-first search with your heuristic did not solve 10 of 10 small test problems within 5 seconds"
+   },
+   "a_seconds": 1.5,
+   "b_goal_replaced_by_subset_test": {
+    "ok": true,
+    "example": null
+   },
+   "b_seconds": 0.0,
+   "feedback_message_the_notebook_would_send": "FEEDBACK: greedy best-first search with your heuristic did not solve 10 of 10 small test problems within 5 seconds Please rewrite the heuristic function. Provide only the python code."
+  },
+  "attempt_05": {
+   "a_as_generated": {
+    "ok": false,
+    "example": "greedy best-first search with your heuristic did not solve 10 of 10 small test problems within 5 seconds"
+   },
+   "a_seconds": 1.4,
+   "b_goal_replaced_by_subset_test": {
+    "ok": true,
+    "example": null
+   },
+   "b_seconds": 0.0,
+   "feedback_message_the_notebook_would_send": "FEEDBACK: greedy best-first search with your heuristic did not solve 10 of 10 small test problems within 5 seconds Please rewrite the heuristic function. Provide only the python code."
+  }
+ },
+ "model_calls": {
+  "meter_call_lines_in_tos_generate": [
+   "r = meter.call(msgs, tag, sample, ov); succ_code = tos_extract_python(r[\"text\"])",
+   "r = meter.call(msgs, tag, sample, ov); goal_code = tos_extract_python(r[\"text\"])",
+   "r = meter.call(msgs, tag, sample, ov); msgs.append({\"role\": \"assistant\", \"content\": r[\"text\"]}); succ_code = tos_extract_python(r[\"text\"])",
+   "r = meter.call(msgs, tag, sample, ov); msgs.append({\"role\": \"assistant\", \"content\": r[\"text\"]}); h_code = tos_extract_python(r[\"text\"])",
+   "r = meter.call(msgs, tag, sample, ov); msgs.append({\"role\": \"assistant\", \"content\": r[\"text\"]}); h_code = tos_extract_python(r[\"text\"])"
+  ],
+  "rule": "2 calls (successor, goal) + 1 per successor feedback round + 1 heuristic call + 1 per heuristic feedback round = 3 + rounds",
+  "per_attempt": {
+   "attempt_01": {
+    "successor_feedback_rounds": 0,
+    "heuristic_feedback_rounds": 2,
+    "model_calls": 5
+   },
+   "attempt_02": {
+    "successor_feedback_rounds": 0,
+    "heuristic_feedback_rounds": 0,
+    "model_calls": 3
+   },
+   "attempt_03": {
+    "successor_feedback_rounds": 0,
+    "heuristic_feedback_rounds": 0,
+    "model_calls": 3
+   },
+   "attempt_04": {
+    "successor_feedback_rounds": 0,
+    "heuristic_feedback_rounds": 0,
+    "model_calls": 3
+   },
+   "attempt_05": {
+    "successor_feedback_rounds": 0,
+    "heuristic_feedback_rounds": 2,
+    "model_calls": 5
+   }
+  },
+  "rounds_source": "cell 68 saved output (status line of each attempt)"
+ },
+ "api_calls": 0
+}

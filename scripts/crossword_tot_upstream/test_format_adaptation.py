@@ -24,8 +24,23 @@ def offline_test_config(upstream_module):
         return {"AZURE_OPENAI_API_KEY": "offline-test-key-not-used", "AZURE_OPENAI_ENDPOINT": req["endpoint"],
                 "AZURE_OPENAI_DEPLOYMENT": req["payload"]["model"], "AZURE_OPENAI_API_VERSION": req["api_version"]}
 
+def require_local_archive(test, paths):
+    """Skip (not fail) when a file that is excluded from Git by design is missing, the same idea as the notebooks'
+    %%needs_local_archive. These files live in the local raw-log archive (reports/evidence_archive_handoff.md)."""
+    missing = [Path(p) for p in paths if not Path(p).exists()]
+    if missing:
+        first = missing[0].relative_to(adapted.upstream.ROOT).as_posix()
+        more = f" (and {len(missing) - 1} more)" if len(missing) > 1 else ""
+        test.skipTest(f"needs local archive: {first}{more}; see reports/evidence_archive_handoff.md")
+
+
+# puzzle 2's prompt-rejection continuation is checked against the SHA-256 of its excluded cache_after.json
+CONTINUATION_CACHE = adapted.RESULTS / "puzzle_02" / "cache_after.json"
+
+
 class FormatAdaptationOffline(unittest.TestCase):
     def test_saved_prompt_rejection_continuation_reuses_progress_without_api(self):
+        require_local_archive(self, [CONTINUATION_CACHE])
         original = adapted.upstream.read_json(adapted.RESULTS / "puzzle_02/result.json")
         self.assertEqual(original["status"], "SYSTEMATIC_STOP")
         self.assertEqual(len(original["infos"]), 92)

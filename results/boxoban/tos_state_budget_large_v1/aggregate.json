@@ -1,0 +1,81 @@
+{
+  "budgets": [
+    "100k",
+    "500k",
+    "1M",
+    "3M"
+  ],
+  "solved_by_budget": {
+    "reference": {
+      "100k": 13,
+      "500k": 38,
+      "1M": 49,
+      "3M": 60
+    },
+    "seed_11": {
+      "100k": 13,
+      "500k": 38,
+      "1M": 49,
+      "3M": 60
+    },
+    "seed_22": {
+      "100k": 13,
+      "500k": 38,
+      "1M": 49,
+      "3M": 60
+    },
+    "seed_33": {
+      "100k": 13,
+      "500k": 38,
+      "1M": 49,
+      "3M": 60
+    }
+  },
+  "independently_replayed_valid_solutions": {
+    "1M": 196,
+    "3M": 240
+  },
+  "recorded_searches": {
+    "1M": 240,
+    "3M": 240
+  },
+  "non_state_limit_stops": {
+    "1M": {},
+    "3M": {}
+  },
+  "hardest_solved_board": {
+    "id": "hard/all/001.txt:660",
+    "group": "hard",
+    "discovered": 2498917,
+    "expanded": 2469652,
+    "budget": "3M",
+    "implementations": [
+      "reference",
+      "seed_11",
+      "seed_22",
+      "seed_33"
+    ]
+  },
+  "largest_search_seconds": {
+    "id": "hard/all/001.txt:660",
+    "implementation": "reference",
+    "budget": "3M",
+    "status": "VALID_SOLUTION",
+    "search_seconds": 39.93640739999955,
+    "worker_wall_seconds": 40.10237049999978
+  },
+  "unsolved_at_3M": [],
+  "generated_identical_to_reference": {
+    "seed_11@1M": true,
+    "seed_11@3M": true,
+    "seed_22@1M": true,
+    "seed_22@3M": true,
+    "seed_33@1M": true,
+    "seed_33@3M": true
+  },
+  "summed_worker_wall_seconds": {
+    "1M": 1480.9701779999968,
+    "3M": 1714.0316500999825
+  },
+  "api_calls": 0
+}

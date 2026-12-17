@@ -1,0 +1,122 @@
+{
+ "rule": "subset check: every goal fact holds in the state (cell 37 goal_subset)",
+ "plans_from": "runs/harness_fresh01.jsonl",
+ "accept_reject_problems": [
+  "instance-0",
+  "instance-20",
+  "instance-40",
+  "instance-60",
+  "instance-80",
+  "instance-100",
+  "instance-120",
+  "instance-140",
+  "instance-160",
+  "instance-180",
+  "instance-200",
+  "instance-220",
+  "instance-240",
+  "instance-260",
+  "instance-280",
+  "instance-300",
+  "instance-320",
+  "instance-340",
+  "instance-360",
+  "instance-380",
+  "instance-400",
+  "instance-420",
+  "instance-440",
+  "instance-458",
+  "instance-478",
+  "instance-498"
+ ],
+ "initial_states_where_goal_already_holds": [],
+ "attempts": {
+  "attempt_01": {
+   "goal_code": "def is_goal_state(state, goal_state):\n    return goal_state.issubset(state)",
+   "ok": true,
+   "first_failure": null,
+   "groups": {
+    "accept": {
+     "cases": 26,
+     "failed": 0,
+     "passed": 26,
+     "expected_true": 26,
+     "first_failure": null
+    },
+    "reject": {
+     "cases": 26,
+     "failed": 0,
+     "passed": 26,
+     "expected_true": 0,
+     "first_failure": null
+    },
+    "initial": {
+     "cases": 502,
+     "failed": 0,
+     "passed": 502,
+     "expected_true": 0,
+     "first_failure": null
+    }
+   }
+  },
+  "attempt_02": {
+   "goal_code": "def is_goal_state(state, goal_state):\n    return state == goal_state",
+   "ok": false,
+   "first_failure": "is_goal_state(state, goal_state) returned False for the state {'arm-empty', 'clear a', 'clear d', 'on b c', 'on d b', 'on-table a', 'on-table c'} with goal_state {'on b c', 'on d b'}, but the state contains every goal fact. The goal only lists some facts; other true facts may also be present.",
+   "groups": {
+    "accept": {
+     "cases": 26,
+     "failed": 26,
+     "passed": 0,
+     "expected_true": 26,
+     "first_failure": {
+      "problem_id": "instance-0",
+      "message": "is_goal_state(state, goal_state) returned False for the state {'arm-empty', 'clear a', 'clear d', 'on b c', 'on d b', 'on-table a', 'on-table c'} with goal_state {'on b c', 'on d b'}, but the state contains every goal fact. The goal only lists some facts; other true facts may also be present."
+     }
+    },
+    "reject": {
+     "cases": 26,
+     "failed": 0,
+     "passed": 26,
+     "expected_true": 0,
+     "first_failure": null
+    },
+    "initial": {
+     "cases": 502,
+     "failed": 0,
+     "passed": 502,
+     "expected_true": 0,
+     "first_failure": null
+    }
+   }
+  },
+  "attempt_03": {
+   "goal_code": "def is_goal_state(state, goal_state):\n    return goal_state.issubset(state)",
+   "ok": true,
+   "first_failure": null,
+   "groups": {
+    "accept": {
+     "cases": 26,
+     "failed": 0,
+     "passed": 26,
+     "expected_true": 26,
+     "first_failure": null
+    },
+    "reject": {
+     "cases": 26,
+     "failed": 0,
+     "passed": 26,
+     "expected_true": 0,
+     "first_failure": null
+    },
+    "initial": {
+     "cases": 502,
+     "failed": 0,
+     "passed": 502,
+     "expected_true": 0,
+     "first_failure": null
+    }
+   }
+  }
+ }
+}

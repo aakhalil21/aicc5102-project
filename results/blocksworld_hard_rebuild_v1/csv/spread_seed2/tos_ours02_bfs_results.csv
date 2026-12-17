@@ -1,0 +1,101 @@
+problem_id,method,variant,algo,sample,blocks,status,valid,reason,plan_length,plan,expanded,generated,search_seconds,llm_calls,input_tokens,output_tokens,reasoning_tokens,llm_seconds,truncated
+instance-1,ToS-ours BFS,ours02,bfs,2,4,GOAL_FOUND,True,,10,"[[""unstack"", ""b"", ""c""], [""put-down"", ""b""], [""unstack"", ""c"", ""d""], [""put-down"", ""c""], [""unstack"", ""d"", ""a""], [""put-down"", ""d""], [""pick-up"", ""a""], [""stack"", ""a"", ""c""], [""pick-up"", ""d""], [""stack"", ""d"", ""a""]]",80,202,0.0026,0,0,0,0,0.0,0
+instance-6,ToS-ours BFS,ours02,bfs,2,4,GOAL_FOUND,True,,8,"[[""unstack"", ""b"", ""c""], [""put-down"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""c""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""], [""pick-up"", ""a""], [""stack"", ""a"", ""b""]]",120,267,0.0034,0,0,0,0,0.0,0
+instance-16,ToS-ours BFS,ours02,bfs,2,4,GOAL_FOUND,True,,4,"[[""pick-up"", ""a""], [""stack"", ""a"", ""b""], [""unstack"", ""c"", ""d""], [""stack"", ""c"", ""a""]]",27,75,0.0009,0,0,0,0,0.0,0
+instance-29,ToS-ours BFS,ours02,bfs,2,4,GOAL_FOUND,True,,8,"[[""unstack"", ""a"", ""c""], [""put-down"", ""a""], [""pick-up"", ""b""], [""stack"", ""b"", ""a""], [""pick-up"", ""d""], [""stack"", ""d"", ""b""], [""pick-up"", ""c""], [""stack"", ""c"", ""d""]]",113,260,0.0032,0,0,0,0,0.0,0
+instance-40,ToS-ours BFS,ours02,bfs,2,4,GOAL_FOUND,True,,8,"[[""unstack"", ""a"", ""b""], [""put-down"", ""a""], [""pick-up"", ""c""], [""stack"", ""c"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""c""], [""pick-up"", ""a""], [""stack"", ""a"", ""d""]]",117,264,0.0033,0,0,0,0,0.0,0
+instance-51,ToS-ours BFS,ours02,bfs,2,5,GOAL_FOUND,True,,4,"[[""unstack"", ""d"", ""b""], [""put-down"", ""d""], [""pick-up"", ""b""], [""stack"", ""b"", ""c""]]",32,113,0.0013,0,0,0,0,0.0,0
+instance-57,ToS-ours BFS,ours02,bfs,2,5,GOAL_FOUND,True,,6,"[[""pick-up"", ""e""], [""stack"", ""e"", ""c""], [""unstack"", ""b"", ""a""], [""stack"", ""b"", ""e""], [""pick-up"", ""d""], [""stack"", ""d"", ""a""]]",365,1092,0.0146,0,0,0,0,0.0,0
+instance-58,ToS-ours BFS,ours02,bfs,2,5,GOAL_FOUND,True,,14,"[[""unstack"", ""d"", ""a""], [""put-down"", ""d""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""unstack"", ""c"", ""b""], [""put-down"", ""c""], [""pick-up"", ""b""], [""stack"", ""b"", ""c""], [""pick-up"", ""e""], [""stack"", ""e"", ""b""], [""pick-up"", ""a""], [""stack"", ""a"", ""e""]]",591,1643,0.0221,0,0,0,0,0.0,0
+instance-69,ToS-ours BFS,ours02,bfs,2,5,GOAL_FOUND,True,,10,"[[""pick-up"", ""c""], [""stack"", ""c"", ""a""], [""unstack"", ""e"", ""b""], [""put-down"", ""e""], [""unstack"", ""b"", ""d""], [""put-down"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""e""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""]]",589,1639,0.0216,0,0,0,0,0.0,0
+instance-79,ToS-ours BFS,ours02,bfs,2,5,GOAL_FOUND,True,,8,"[[""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""pick-up"", ""d""], [""stack"", ""d"", ""c""], [""pick-up"", ""a""], [""stack"", ""a"", ""d""], [""pick-up"", ""b""], [""stack"", ""b"", ""a""]]",670,1800,0.0245,0,0,0,0,0.0,0
+instance-94,ToS-ours BFS,ours02,bfs,2,5,GOAL_FOUND,True,,6,"[[""unstack"", ""e"", ""a""], [""put-down"", ""e""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""], [""pick-up"", ""a""], [""stack"", ""a"", ""b""]]",235,773,0.0097,0,0,0,0,0.0,0
+instance-114,ToS-ours BFS,ours02,bfs,2,6,GOAL_FOUND,True,,12,"[[""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""unstack"", ""a"", ""b""], [""put-down"", ""a""], [""unstack"", ""c"", ""d""], [""put-down"", ""c""], [""unstack"", ""d"", ""f""], [""stack"", ""d"", ""b""], [""pick-up"", ""a""], [""stack"", ""a"", ""d""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""]]",2221,7520,0.1133,0,0,0,0,0.0,0
+instance-117,ToS-ours BFS,ours02,bfs,2,6,GOAL_FOUND,True,,6,"[[""unstack"", ""d"", ""e""], [""put-down"", ""d""], [""pick-up"", ""c""], [""stack"", ""c"", ""d""], [""unstack"", ""a"", ""b""], [""stack"", ""a"", ""e""]]",193,688,0.0093,0,0,0,0,0.0,0
+instance-121,ToS-ours BFS,ours02,bfs,2,6,GOAL_FOUND,True,,16,"[[""unstack"", ""d"", ""f""], [""put-down"", ""d""], [""unstack"", ""f"", ""e""], [""put-down"", ""f""], [""unstack"", ""e"", ""c""], [""put-down"", ""e""], [""unstack"", ""c"", ""b""], [""put-down"", ""c""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""], [""pick-up"", ""e""], [""stack"", ""e"", ""f""], [""pick-up"", ""d""], [""stack"", ""d"", ""e""], [""unstack"", ""b"", ""a""], [""stack"", ""b"", ""d""]]",4114,12764,0.1853,0,0,0,0,0.0,0
+instance-126,ToS-ours BFS,ours02,bfs,2,6,GOAL_FOUND,True,,8,"[[""unstack"", ""b"", ""a""], [""put-down"", ""b""], [""unstack"", ""e"", ""d""], [""put-down"", ""e""], [""unstack"", ""a"", ""f""], [""stack"", ""a"", ""e""], [""unstack"", ""d"", ""c""], [""stack"", ""d"", ""f""]]",268,934,0.0126,0,0,0,0,0.0,0
+instance-132,ToS-ours BFS,ours02,bfs,2,6,GOAL_FOUND,True,,8,"[[""unstack"", ""f"", ""b""], [""put-down"", ""f""], [""unstack"", ""b"", ""c""], [""put-down"", ""b""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""], [""pick-up"", ""b""], [""stack"", ""b"", ""f""]]",95,325,0.0044,0,0,0,0,0.0,0
+instance-144,ToS-ours BFS,ours02,bfs,2,6,GOAL_FOUND,True,,8,"[[""unstack"", ""f"", ""b""], [""put-down"", ""f""], [""unstack"", ""a"", ""d""], [""put-down"", ""a""], [""unstack"", ""d"", ""c""], [""stack"", ""d"", ""f""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""]]",613,2227,0.03,0,0,0,0,0.0,0
+instance-155,ToS-ours BFS,ours02,bfs,2,7,GOAL_FOUND,True,,16,"[[""unstack"", ""c"", ""f""], [""put-down"", ""c""], [""unstack"", ""b"", ""d""], [""stack"", ""b"", ""c""], [""unstack"", ""f"", ""a""], [""put-down"", ""f""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""unstack"", ""e"", ""g""], [""stack"", ""e"", ""a""], [""pick-up"", ""g""], [""stack"", ""g"", ""b""], [""pick-up"", ""d""], [""stack"", ""d"", ""e""], [""pick-up"", ""f""], [""stack"", ""f"", ""d""]]",33758,113027,1.9706,0,0,0,0,0.0,0
+instance-173,ToS-ours BFS,ours02,bfs,2,7,GOAL_FOUND,True,,14,"[[""unstack"", ""g"", ""a""], [""put-down"", ""g""], [""unstack"", ""d"", ""e""], [""put-down"", ""d""], [""unstack"", ""e"", ""b""], [""put-down"", ""e""], [""unstack"", ""b"", ""c""], [""stack"", ""b"", ""g""], [""pick-up"", ""e""], [""stack"", ""e"", ""c""], [""unstack"", ""a"", ""f""], [""put-down"", ""a""], [""pick-up"", ""f""], [""stack"", ""f"", ""e""]]",13643,51387,0.9554,0,0,0,0,0.0,0
+instance-175,ToS-ours BFS,ours02,bfs,2,7,GOAL_FOUND,True,,12,"[[""unstack"", ""a"", ""d""], [""put-down"", ""a""], [""unstack"", ""d"", ""c""], [""stack"", ""d"", ""a""], [""unstack"", ""f"", ""b""], [""stack"", ""f"", ""d""], [""pick-up"", ""e""], [""stack"", ""e"", ""b""], [""pick-up"", ""g""], [""stack"", ""g"", ""e""], [""pick-up"", ""c""], [""stack"", ""c"", ""g""]]",30056,103108,2.0726,0,0,0,0,0.0,0
+instance-183,ToS-ours BFS,ours02,bfs,2,7,GOAL_FOUND,True,,12,"[[""unstack"", ""f"", ""d""], [""put-down"", ""f""], [""unstack"", ""d"", ""g""], [""put-down"", ""d""], [""unstack"", ""g"", ""b""], [""stack"", ""g"", ""d""], [""pick-up"", ""f""], [""stack"", ""f"", ""b""], [""pick-up"", ""a""], [""stack"", ""a"", ""f""], [""pick-up"", ""e""], [""stack"", ""e"", ""c""]]",22575,81547,1.6871,0,0,0,0,0.0,0
+instance-191,ToS-ours BFS,ours02,bfs,2,7,GOAL_FOUND,True,,14,"[[""unstack"", ""c"", ""d""], [""put-down"", ""c""], [""unstack"", ""d"", ""f""], [""put-down"", ""d""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""pick-up"", ""f""], [""stack"", ""f"", ""a""], [""unstack"", ""e"", ""b""], [""put-down"", ""e""], [""unstack"", ""b"", ""g""], [""stack"", ""b"", ""c""], [""pick-up"", ""g""], [""stack"", ""g"", ""b""]]",13545,50490,0.926,0,0,0,0,0.0,0
+instance-200,ToS-ours BFS,ours02,bfs,2,7,GOAL_FOUND,True,,22,"[[""unstack"", ""b"", ""g""], [""put-down"", ""b""], [""unstack"", ""g"", ""c""], [""put-down"", ""g""], [""unstack"", ""c"", ""e""], [""put-down"", ""c""], [""unstack"", ""e"", ""a""], [""put-down"", ""e""], [""unstack"", ""a"", ""d""], [""put-down"", ""a""], [""pick-up"", ""g""], [""stack"", ""g"", ""e""], [""unstack"", ""d"", ""f""], [""stack"", ""d"", ""g""], [""pick-up"", ""c""], [""stack"", ""c"", ""d""], [""pick-up"", ""f""], [""stack"", ""f"", ""c""], [""pick-up"", ""a""], [""stack"", ""a"", ""f""], [""pick-up"", ""b""], [""stack"", ""b"", ""a""]]",60571,178795,3.6193,0,0,0,0,0.0,0
+instance-206,ToS-ours BFS,ours02,bfs,2,8,GOAL_FOUND,True,,14,"[[""unstack"", ""f"", ""a""], [""put-down"", ""f""], [""unstack"", ""a"", ""e""], [""put-down"", ""a""], [""unstack"", ""g"", ""d""], [""stack"", ""g"", ""e""], [""unstack"", ""d"", ""h""], [""stack"", ""d"", ""g""], [""unstack"", ""h"", ""b""], [""stack"", ""h"", ""a""], [""pick-up"", ""b""], [""stack"", ""b"", ""d""], [""pick-up"", ""f""], [""stack"", ""f"", ""h""]]",38177,155329,3.555,0,0,0,0,0.0,0
+instance-219,ToS-ours BFS,ours02,bfs,2,8,GOAL_FOUND,True,,14,"[[""unstack"", ""f"", ""e""], [""put-down"", ""f""], [""unstack"", ""e"", ""h""], [""put-down"", ""e""], [""unstack"", ""h"", ""d""], [""put-down"", ""h""], [""pick-up"", ""f""], [""stack"", ""f"", ""d""], [""pick-up"", ""e""], [""stack"", ""e"", ""f""], [""unstack"", ""a"", ""c""], [""stack"", ""a"", ""e""], [""pick-up"", ""h""], [""stack"", ""h"", ""a""]]",114003,445626,9.4748,0,0,0,0,0.0,0
+instance-222,ToS-ours BFS,ours02,bfs,2,8,STATE_LIMIT,False,STATE_LIMIT,,null,207320,789631,16.739,0,0,0,0,0.0,0
+instance-235,ToS-ours BFS,ours02,bfs,2,8,STATE_LIMIT,False,STATE_LIMIT,,null,200698,777016,16.098,0,0,0,0,0.0,0
+instance-236,ToS-ours BFS,ours02,bfs,2,8,STATE_LIMIT,False,STATE_LIMIT,,null,215187,808509,17.4532,0,0,0,0,0.0,0
+instance-247,ToS-ours BFS,ours02,bfs,2,8,STATE_LIMIT,False,STATE_LIMIT,,null,203380,781531,17.1202,0,0,0,0,0.0,0
+instance-260,ToS-ours BFS,ours02,bfs,2,9,STATE_LIMIT,False,STATE_LIMIT,,null,139649,644971,14.3455,0,0,0,0,0.0,0
+instance-269,ToS-ours BFS,ours02,bfs,2,9,STATE_LIMIT,False,STATE_LIMIT,,null,138521,635596,14.6421,0,0,0,0,0.0,0
+instance-280,ToS-ours BFS,ours02,bfs,2,9,STATE_LIMIT,False,STATE_LIMIT,,null,138377,644969,14.9412,0,0,0,0,0.0,0
+instance-287,ToS-ours BFS,ours02,bfs,2,9,STATE_LIMIT,False,STATE_LIMIT,,null,145515,661998,15.5131,0,0,0,0,0.0,0
+instance-292,ToS-ours BFS,ours02,bfs,2,9,STATE_LIMIT,False,STATE_LIMIT,,null,142204,667616,15.9742,0,0,0,0,0.0,0
+instance-296,ToS-ours BFS,ours02,bfs,2,9,STATE_LIMIT,False,STATE_LIMIT,,null,144117,656713,15.3209,0,0,0,0,0.0,0
+instance-302,ToS-ours BFS,ours02,bfs,2,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-320,ToS-ours BFS,ours02,bfs,2,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-324,ToS-ours BFS,ours02,bfs,2,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-330,ToS-ours BFS,ours02,bfs,2,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-346,ToS-ours BFS,ours02,bfs,2,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-347,ToS-ours BFS,ours02,bfs,2,10,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-356,ToS-ours BFS,ours02,bfs,2,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-376,ToS-ours BFS,ours02,bfs,2,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-378,ToS-ours BFS,ours02,bfs,2,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-382,ToS-ours BFS,ours02,bfs,2,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-386,ToS-ours BFS,ours02,bfs,2,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-388,ToS-ours BFS,ours02,bfs,2,11,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-408,ToS-ours BFS,ours02,bfs,2,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-426,ToS-ours BFS,ours02,bfs,2,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-428,ToS-ours BFS,ours02,bfs,2,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-432,ToS-ours BFS,ours02,bfs,2,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-433,ToS-ours BFS,ours02,bfs,2,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-439,ToS-ours BFS,ours02,bfs,2,12,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-467,ToS-ours BFS,ours02,bfs,2,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-477,ToS-ours BFS,ours02,bfs,2,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-481,ToS-ours BFS,ours02,bfs,2,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-483,ToS-ours BFS,ours02,bfs,2,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-484,ToS-ours BFS,ours02,bfs,2,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-487,ToS-ours BFS,ours02,bfs,2,13,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-502,ToS-ours BFS,ours02,bfs,2,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-504,ToS-ours BFS,ours02,bfs,2,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-509,ToS-ours BFS,ours02,bfs,2,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-515,ToS-ours BFS,ours02,bfs,2,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-534,ToS-ours BFS,ours02,bfs,2,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-537,ToS-ours BFS,ours02,bfs,2,14,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-557,ToS-ours BFS,ours02,bfs,2,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-584,ToS-ours BFS,ours02,bfs,2,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-590,ToS-ours BFS,ours02,bfs,2,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-593,ToS-ours BFS,ours02,bfs,2,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-596,ToS-ours BFS,ours02,bfs,2,15,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-608,ToS-ours BFS,ours02,bfs,2,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-610,ToS-ours BFS,ours02,bfs,2,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-615,ToS-ours BFS,ours02,bfs,2,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-628,ToS-ours BFS,ours02,bfs,2,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-631,ToS-ours BFS,ours02,bfs,2,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-649,ToS-ours BFS,ours02,bfs,2,16,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-680,ToS-ours BFS,ours02,bfs,2,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-681,ToS-ours BFS,ours02,bfs,2,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-685,ToS-ours BFS,ours02,bfs,2,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-691,ToS-ours BFS,ours02,bfs,2,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-694,ToS-ours BFS,ours02,bfs,2,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-695,ToS-ours BFS,ours02,bfs,2,17,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-717,ToS-ours BFS,ours02,bfs,2,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-720,ToS-ours BFS,ours02,bfs,2,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-726,ToS-ours BFS,ours02,bfs,2,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-736,ToS-ours BFS,ours02,bfs,2,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-743,ToS-ours BFS,ours02,bfs,2,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-749,ToS-ours BFS,ours02,bfs,2,18,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-776,ToS-ours BFS,ours02,bfs,2,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-778,ToS-ours BFS,ours02,bfs,2,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-781,ToS-ours BFS,ours02,bfs,2,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-783,ToS-ours BFS,ours02,bfs,2,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-792,ToS-ours BFS,ours02,bfs,2,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-795,ToS-ours BFS,ours02,bfs,2,19,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-801,ToS-ours BFS,ours02,bfs,2,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-803,ToS-ours BFS,ours02,bfs,2,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-810,ToS-ours BFS,ours02,bfs,2,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-813,ToS-ours BFS,ours02,bfs,2,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-818,ToS-ours BFS,ours02,bfs,2,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
+instance-819,ToS-ours BFS,ours02,bfs,2,20,SKIPPED_LARGER,False,SKIPPED_LARGER,,null,0,0,0.0,0,0,0,0,0.0,0
